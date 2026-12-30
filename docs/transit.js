@@ -114,6 +114,11 @@ const T=(()=>{
     const j=lower(d.starts,rel-base-.0000001);
     return (j<d.starts.length?base+d.starts[j]:base+day+d.starts[0]);
   }
+  function offsetStart(d,origin,n){
+    const base=Math.floor(origin/day)*day;
+    const i=lower(d.starts,origin-base)+n;
+    return base+Math.floor(i/d.starts.length)*day+d.starts[mod(i,d.starts.length)];
+  }
   function departures(s,now){
     return s.boards.map(({d,i})=>{
       const origin=next(d,i,now), first=origin+d.dep[i];
@@ -133,6 +138,22 @@ const T=(()=>{
     const pt=atPath(seg,d.rev?1-h:h);
     if(d.rev)pt.angle+=Math.PI;
     return {d,origin,j,at,f,...pt,eta:origin+d.arr[j+1],nxt:d.seq[j+1],prev:d.seq[j]};
+  }
+  // Track the next boardable departure at this stop, independent of the
+  // departure requested by the rider. The two clocks can differ.
+  function approach(d,i,now){
+    const origin=next(d,i,now),departure=origin+d.dep[i],arrival=origin+d.arr[i];
+    const v=vehicle(d,origin,now),atStop=now>=arrival;
+    let meters=0;
+    if(!atStop){
+      const j=v?v.j:0;
+      for(let k=j;k<i;k++){
+        const part=d.pieces[k];
+        meters+=part.len*(k===j&&v?1-easeLeg(v.f,part.frac):1);
+      }
+    }
+    return {origin,arrival,departure,v,atStop,meters:Math.round(meters),
+      stops:atStop?0:i-(v?v.j:0),minutes:Math.ceil(Math.max(0,arrival-now)/60)};
   }
   function vehicles(now,ok=()=>true){
     const result=[];
@@ -332,5 +353,5 @@ const T=(()=>{
   }
   const dayName=(t,from)=>Math.floor(t/day)>Math.floor(from/day)?' +1 day':'';
   const direction=(d,i)=>d.l.loop?d.target+' via '+d.seq[i+1].n:d.target;
-  return {S,L,code,codes,accessOptions,stations,lines,dirs,access,dist,mod,day,modes,nearest,plan,next,arriveBy,interval,clock,timeLeft,kms,duration,dayName,vehicle,vehicles,departures,direction,walk,atPath,timing,dwell};
+  return {S,L,code,codes,accessOptions,stations,lines,dirs,access,dist,mod,day,modes,nearest,plan,next,offsetStart,arriveBy,interval,clock,timeLeft,kms,duration,dayName,vehicle,vehicles,approach,departures,direction,walk,atPath,timing,dwell};
 })();

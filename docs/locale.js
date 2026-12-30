@@ -3,6 +3,34 @@ const Locale=(()=>{
  const dictionary=new Map(Object.entries(self.articlesID||{}));
  for(const l of T.lines)if(self.lineCopyID?.[l.id])dictionary.set(l.reason,lineCopyID[l.id]);
  const entries=`
+Filter departures|Saring keberangkatan
+Previous departure|Keberangkatan sebelumnya
+Next departure|Keberangkatan berikutnya
+Departures at this stop|Keberangkatan di sini
+Board here|Naik di sini
+Last stop|Tujuan akhir
+Previous stops|Perhentian sebelumnya
+Timetable|Jadwal
+Next available|Jadwal terdekat
+From|Dari
+Tomorrow|Besok
+Yesterday|Kemarin
+Departed|Sudah berangkat
+Arrived|Sudah tiba
+Recent trips|Riwayat perjalanan
+Clear all|Hapus semua
+Remove trip|Hapus perjalanan
+Boat|Kapal
+Fast boat|Kapal cepat
+Regional rail|Kereta regional
+from|dari
+Details|Rincian
+Next here|Berikutnya
+At stop|Sudah tiba
+Boarding|Naik sekarang
+Not yet departed|Belum berangkat
+This vehicle has not left its first stop yet.|Kendaraan belum berangkat dari perhentian pertama.
+Show the next vehicle on the map|Lihat kendaraan berikutnya di peta
 Bali Transit · Interactive network concept|Bali Transit · Konsep jaringan interaktif
 Interactive map of Bali. Use the arrow keys to pan, plus and minus to zoom, Home for the whole island, Enter to drop a pin.|Peta interaktif Bali. Geser dengan tombol panah, ubah skala dengan plus dan minus, tekan Home untuk seluruh Bali dan Enter untuk menandai lokasi.
 South Bali|Bali Selatan

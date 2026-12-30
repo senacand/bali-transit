@@ -693,32 +693,32 @@ JM,Lokal Jembrana,1,14,JM04,cand,Candikusuma,A1,3590,3630,Gilimanuk,B57
 JM,Lokal Jembrana,1,15,JM03,mela,Melaya,A1,3885,3925,Gilimanuk,EG B57 B82
 JM,Lokal Jembrana,1,16,JM02,sumb,Gilimanuk Selatan,A1,4320,4360,Gilimanuk,B57 B82
 JM,Lokal Jembrana,1,17,JM01,gili,Gilimanuk,A1,4535,,Gilimanuk,EG PU B44 B57 B82
-TG,Tabanan – Gianyar,0,1,TG01,pesi,Pesiapan,B2,0,0,Gianyar,TK EG JM B26 B47 B85 B87
-TG,Tabanan – Gianyar,0,2,TG02,tab,Tabanan,C2,90,145,Gianyar,TK EG JM B26 B28 B48 B85 B87 B93
-TG,Tabanan – Gianyar,0,3,TG03,ked,Kediri,C2,270,310,Gianyar,SN TK B06 B26 B93
-TG,Tabanan – Gianyar,0,4,TG04,meng,Mengwi,D2,460,515,Gianyar,BN TK EG ES BG B47 B48 B88 B89
-TG,Tabanan – Gianyar,0,5,TG05,semp,Sempidi,D3,720,775,Gianyar,BN DB B09 B53
-TG,Tabanan – Gianyar,0,6,TG06,ubung,Ubung,E3,960,1015,Gianyar,BN LD LU EG ES B13 B94
-TG,Tabanan – Gianyar,0,7,TG07,pup,Puputan Badung,E4,1155,1210,Gianyar,BA SN EG ES BT B13 B15
-TG,Tabanan – Gianyar,0,8,TG08,kam,Kamboja,F4,1290,1345,Gianyar,SD BT UB B12 B13
-TG,Tabanan – Gianyar,0,9,TG09,batu,Batubulan,H3,1535,1590,Gianyar,SM LU BT UB B36 B54
-TG,Tabanan – Gianyar,0,10,TG10,smkb,SMK Batubulan,H3,1725,1765,Gianyar,BT UB B36
-TG,Tabanan – Gianyar,0,11,TG11,suka2,Sukawati,H3,1910,1965,Gianyar,SM BT B35 B49 B54
-TG,Tabanan – Gianyar,0,12,TG12,blah,Blahbatuh,H3,2125,2165,Gianyar,BT B35 B55
-TG,Tabanan – Gianyar,0,13,TG13,gian,Gianyar,I2,2350,,Gianyar,BT BG PG B35 B50 B55 B58 B91 B92
-TG,Tabanan – Gianyar,1,1,TG13,gian,Gianyar,I2,0,0,Pesiapan,BT BG PG B35 B50 B55 B58 B91 B92
-TG,Tabanan – Gianyar,1,2,TG12,blah,Blahbatuh,H3,185,225,Pesiapan,BT B35 B55
-TG,Tabanan – Gianyar,1,3,TG11,suka2,Sukawati,H3,385,440,Pesiapan,SM BT B35 B49 B54
-TG,Tabanan – Gianyar,1,4,TG10,smkb,SMK Batubulan,H3,585,625,Pesiapan,BT UB B36
-TG,Tabanan – Gianyar,1,5,TG09,batu,Batubulan,H3,760,815,Pesiapan,SM LU BT UB B36 B54
-TG,Tabanan – Gianyar,1,6,TG08,kam,Kamboja,F4,1005,1060,Pesiapan,SD BT UB B12 B13
-TG,Tabanan – Gianyar,1,7,TG07,pup,Puputan Badung,E4,1140,1195,Pesiapan,BA SN EG ES BT B13 B15
-TG,Tabanan – Gianyar,1,8,TG06,ubung,Ubung,E3,1335,1390,Pesiapan,BN LD LU EG ES B13 B94
-TG,Tabanan – Gianyar,1,9,TG05,semp,Sempidi,D3,1575,1630,Pesiapan,BN DB B09 B53
-TG,Tabanan – Gianyar,1,10,TG04,meng,Mengwi,D2,1835,1890,Pesiapan,BN TK EG ES BG B47 B48 B88 B89
-TG,Tabanan – Gianyar,1,11,TG03,ked,Kediri,C2,2040,2080,Pesiapan,SN TK B06 B26 B93
-TG,Tabanan – Gianyar,1,12,TG02,tab,Tabanan,C2,2205,2260,Pesiapan,TK EG JM B26 B28 B48 B85 B87 B93
-TG,Tabanan – Gianyar,1,13,TG01,pesi,Pesiapan,B2,2350,,Pesiapan,TK EG JM B26 B47 B85 B87
+TG,Lintas Tengah,0,1,TG01,pesi,Pesiapan,B2,0,0,Gianyar,TK EG JM B26 B47 B85 B87
+TG,Lintas Tengah,0,2,TG02,tab,Tabanan,C2,90,145,Gianyar,TK EG JM B26 B28 B48 B85 B87 B93
+TG,Lintas Tengah,0,3,TG03,ked,Kediri,C2,270,310,Gianyar,SN TK B06 B26 B93
+TG,Lintas Tengah,0,4,TG04,meng,Mengwi,D2,460,515,Gianyar,BN TK EG ES BG B47 B48 B88 B89
+TG,Lintas Tengah,0,5,TG05,semp,Sempidi,D3,720,775,Gianyar,BN DB B09 B53
+TG,Lintas Tengah,0,6,TG06,ubung,Ubung,E3,960,1015,Gianyar,BN LD LU EG ES B13 B94
+TG,Lintas Tengah,0,7,TG07,pup,Puputan Badung,E4,1155,1210,Gianyar,BA SN EG ES BT B13 B15
+TG,Lintas Tengah,0,8,TG08,kam,Kamboja,F4,1290,1345,Gianyar,SD BT UB B12 B13
+TG,Lintas Tengah,0,9,TG09,batu,Batubulan,H3,1535,1590,Gianyar,SM LU BT UB B36 B54
+TG,Lintas Tengah,0,10,TG10,smkb,SMK Batubulan,H3,1725,1765,Gianyar,BT UB B36
+TG,Lintas Tengah,0,11,TG11,suka2,Sukawati,H3,1910,1965,Gianyar,SM BT B35 B49 B54
+TG,Lintas Tengah,0,12,TG12,blah,Blahbatuh,H3,2125,2165,Gianyar,BT B35 B55
+TG,Lintas Tengah,0,13,TG13,gian,Gianyar,I2,2350,,Gianyar,BT BG PG B35 B50 B55 B58 B91 B92
+TG,Lintas Tengah,1,1,TG13,gian,Gianyar,I2,0,0,Pesiapan,BT BG PG B35 B50 B55 B58 B91 B92
+TG,Lintas Tengah,1,2,TG12,blah,Blahbatuh,H3,185,225,Pesiapan,BT B35 B55
+TG,Lintas Tengah,1,3,TG11,suka2,Sukawati,H3,385,440,Pesiapan,SM BT B35 B49 B54
+TG,Lintas Tengah,1,4,TG10,smkb,SMK Batubulan,H3,585,625,Pesiapan,BT UB B36
+TG,Lintas Tengah,1,5,TG09,batu,Batubulan,H3,760,815,Pesiapan,SM LU BT UB B36 B54
+TG,Lintas Tengah,1,6,TG08,kam,Kamboja,F4,1005,1060,Pesiapan,SD BT UB B12 B13
+TG,Lintas Tengah,1,7,TG07,pup,Puputan Badung,E4,1140,1195,Pesiapan,BA SN EG ES BT B13 B15
+TG,Lintas Tengah,1,8,TG06,ubung,Ubung,E3,1335,1390,Pesiapan,BN LD LU EG ES B13 B94
+TG,Lintas Tengah,1,9,TG05,semp,Sempidi,D3,1575,1630,Pesiapan,BN DB B09 B53
+TG,Lintas Tengah,1,10,TG04,meng,Mengwi,D2,1835,1890,Pesiapan,BN TK EG ES BG B47 B48 B88 B89
+TG,Lintas Tengah,1,11,TG03,ked,Kediri,C2,2040,2080,Pesiapan,SN TK B06 B26 B93
+TG,Lintas Tengah,1,12,TG02,tab,Tabanan,C2,2205,2260,Pesiapan,TK EG JM B26 B28 B48 B85 B87 B93
+TG,Lintas Tengah,1,13,TG01,pesi,Pesiapan,B2,2350,,Pesiapan,TK EG JM B26 B47 B85 B87
 PG,Pesisir Gianyar,0,1,PG01,san,Pelabuhan Sanur,H4,0,0,Gianyar,SN NP NL B14 B18
 PG,Pesisir Gianyar,0,2,PG02,galak,Padang Galak,H4,105,145,Gianyar,SM B14
 PG,Pesisir Gianyar,0,3,PG03,bat2,Biaung,H4,285,325,Gianyar,B54
