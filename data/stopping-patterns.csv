@@ -1083,18 +1083,18 @@ B08,Lokal Kerobokan,0,7,,B08-4,Jl. Raya Canggu 5,,792,810,Tegal Harum,
 B08,Lokal Kerobokan,0,8,,B08-5,Jl. Raya Kerobokan,,925,943,Tegal Harum,
 B08,Lokal Kerobokan,0,9,,kaja,Kerobokan Kaja,C4,1063,1093,Tegal Harum,TK B07
 B08,Lokal Kerobokan,0,10,,tiara,Tiara Gatsu,,1188,1206,Tegal Harum,B07
-B08,Lokal Kerobokan,0,11,,B08-6,Sekolah HighScope,,1381,1399,Tegal Harum,
-B08,Lokal Kerobokan,0,12,,peta,Kerobokan Utara,,1494,1512,Tegal Harum,
-B08,Lokal Kerobokan,0,13,,gunc,Gunung Catur,D4,1562,1592,Tegal Harum,DB
-B08,Lokal Kerobokan,0,14,,B08-7,Jl. Gunung Guntur 1,,1692,1710,Tegal Harum,
-B08,Lokal Kerobokan,0,15,,B08-8,Jl. Gunung Guntur 2,,1810,1828,Tegal Harum,
-B08,Lokal Kerobokan,0,16,,sari,Sari Winangun,D4,1928,1958,Tegal Harum,SN DB
-B08,Lokal Kerobokan,0,17,,B08-9,Jl. Tangkuban Perahu,,2068,2086,Tegal Harum,
-B08,Lokal Kerobokan,0,18,,pad,Padangsambian,D4,2196,2226,Tegal Harum,SN LD
-B08,Lokal Kerobokan,0,19,,suj,Stadion Kompyang Sujana,,2341,2359,Tegal Harum,B94
-B08,Lokal Kerobokan,0,20,,mahen,Mahendradatta,D4,2474,2504,Tegal Harum,SN B10
-B08,Lokal Kerobokan,0,21,,B08-10,Jl. Mahendradatta 1,,2739,2757,Tegal Harum,
-B08,Lokal Kerobokan,0,22,,tehar,Tegal Harum,D5,2882,,Tegal Harum,DB SS B10
+B08,Lokal Kerobokan,0,11,,B08-6,Sekolah HighScope,,1341,1359,Tegal Harum,
+B08,Lokal Kerobokan,0,12,,peta,Kerobokan Utara,,1524,1542,Tegal Harum,
+B08,Lokal Kerobokan,0,13,,gunc,Gunung Catur,D4,1592,1622,Tegal Harum,DB
+B08,Lokal Kerobokan,0,14,,B08-7,Jl. Gunung Guntur 1,,1722,1740,Tegal Harum,
+B08,Lokal Kerobokan,0,15,,B08-8,Jl. Gunung Guntur 2,,1840,1858,Tegal Harum,
+B08,Lokal Kerobokan,0,16,,sari,Sari Winangun,D4,1958,1988,Tegal Harum,SN DB
+B08,Lokal Kerobokan,0,17,,B08-9,Jl. Tangkuban Perahu,,2098,2116,Tegal Harum,
+B08,Lokal Kerobokan,0,18,,pad,Padangsambian,D4,2226,2256,Tegal Harum,SN LD
+B08,Lokal Kerobokan,0,19,,suj,Stadion Kompyang Sujana,,2371,2389,Tegal Harum,B94
+B08,Lokal Kerobokan,0,20,,mahen,Mahendradatta,D4,2504,2534,Tegal Harum,SN B10
+B08,Lokal Kerobokan,0,21,,B08-10,Jl. Mahendradatta 1,,2769,2787,Tegal Harum,
+B08,Lokal Kerobokan,0,22,,tehar,Tegal Harum,D5,2912,,Tegal Harum,DB SS B10
 B08,Lokal Kerobokan,1,1,,tehar,Tegal Harum,D5,0,0,Pasar Berawa,DB SS B10
 B08,Lokal Kerobokan,1,2,,B08-10,Jl. Mahendradatta 1,,125,143,Pasar Berawa,
 B08,Lokal Kerobokan,1,3,,mahen,Mahendradatta,D4,378,408,Pasar Berawa,SN B10
@@ -1106,17 +1106,17 @@ B08,Lokal Kerobokan,1,8,,B08-8,Jl. Gunung Guntur 2,,1054,1072,Pasar Berawa,
 B08,Lokal Kerobokan,1,9,,B08-7,Jl. Gunung Guntur 1,,1172,1190,Pasar Berawa,
 B08,Lokal Kerobokan,1,10,,gunc,Gunung Catur,D4,1290,1320,Pasar Berawa,DB
 B08,Lokal Kerobokan,1,11,,peta,Kerobokan Utara,,1370,1388,Pasar Berawa,
-B08,Lokal Kerobokan,1,12,,B08-6,Sekolah HighScope,,1483,1501,Pasar Berawa,
-B08,Lokal Kerobokan,1,13,,tiara,Tiara Gatsu,,1676,1694,Pasar Berawa,B07
-B08,Lokal Kerobokan,1,14,,kaja,Kerobokan Kaja,C4,1789,1819,Pasar Berawa,TK B07
-B08,Lokal Kerobokan,1,15,,B08-5,Jl. Raya Kerobokan,,1939,1957,Pasar Berawa,
-B08,Lokal Kerobokan,1,16,,B08-4,Jl. Raya Canggu 5,,2072,2090,Pasar Berawa,
-B08,Lokal Kerobokan,1,17,,B08-3,Jl. Raya Canggu 4,,2210,2228,Pasar Berawa,
-B08,Lokal Kerobokan,1,18,,sil,Raya Canggu,,2343,2361,Pasar Berawa,
-B08,Lokal Kerobokan,1,19,,tibu,Tibubeneng,B3,2501,2531,Pasar Berawa,PK LU B07
-B08,Lokal Kerobokan,1,20,,B08-2,SiloamMedika,,2641,2659,Pasar Berawa,
-B08,Lokal Kerobokan,1,21,,B08-1,Jl. Pantai Berawa,,2759,2777,Pasar Berawa,
-B08,Lokal Kerobokan,1,22,,beri,Pasar Berawa,B4,2882,,Pasar Berawa,PK
+B08,Lokal Kerobokan,1,12,,B08-6,Sekolah HighScope,,1553,1571,Pasar Berawa,
+B08,Lokal Kerobokan,1,13,,tiara,Tiara Gatsu,,1706,1724,Pasar Berawa,B07
+B08,Lokal Kerobokan,1,14,,kaja,Kerobokan Kaja,C4,1819,1849,Pasar Berawa,TK B07
+B08,Lokal Kerobokan,1,15,,B08-5,Jl. Raya Kerobokan,,1969,1987,Pasar Berawa,
+B08,Lokal Kerobokan,1,16,,B08-4,Jl. Raya Canggu 5,,2102,2120,Pasar Berawa,
+B08,Lokal Kerobokan,1,17,,B08-3,Jl. Raya Canggu 4,,2240,2258,Pasar Berawa,
+B08,Lokal Kerobokan,1,18,,sil,Raya Canggu,,2373,2391,Pasar Berawa,
+B08,Lokal Kerobokan,1,19,,tibu,Tibubeneng,B3,2531,2561,Pasar Berawa,PK LU B07
+B08,Lokal Kerobokan,1,20,,B08-2,SiloamMedika,,2671,2689,Pasar Berawa,
+B08,Lokal Kerobokan,1,21,,B08-1,Jl. Pantai Berawa,,2789,2807,Pasar Berawa,
+B08,Lokal Kerobokan,1,22,,beri,Pasar Berawa,B4,2912,,Pasar Berawa,PK
 B09,Pengumpan Sempidi,0,1,,kapal,Kapal,D2,0,0,Lukluk,BN
 B09,Pengumpan Sempidi,0,2,,B09-1,RSUD Mangusada Badung,,150,168,Lukluk,
 B09,Pengumpan Sempidi,0,3,,guli,Abianbase,,363,381,Lukluk,
@@ -1148,7 +1148,7 @@ B09,Pengumpan Sempidi,1,13,,guli,Abianbase,,2011,2029,Kapal,
 B09,Pengumpan Sempidi,1,14,,B09-1,RSUD Mangusada Badung,,2224,2242,Kapal,
 B09,Pengumpan Sempidi,1,15,,kapal,Kapal,D2,2392,,Kapal,BN
 B10,Monang Maning,0,1,,mar,Teuku Umar Barat,D5,0,0,Pasar Badung,DB SS
-B10,Monang Maning,0,2,,B10-1,Sekolah Pelita Bangsa,,80,98,Pasar Badung,
+B10,Monang Maning,0,2,,B10-1,Gunung Talang,,80,98,Pasar Badung,
 B10,Monang Maning,0,3,,B10-2,Jl. Buana Raya,,198,216,Pasar Badung,
 B10,Monang Maning,0,4,,tehar,Tegal Harum,D5,306,336,Pasar Badung,DB SS B08
 B10,Monang Maning,0,5,,yuda,Tegal Harum Timur,,421,439,Pasar Badung,
@@ -1183,7 +1183,7 @@ B10,Monang Maning,1,14,,sek,SMPN 7 Denpasar,,1389,1407,Teuku Umar Barat,
 B10,Monang Maning,1,15,,yuda,Tegal Harum Timur,,1527,1545,Teuku Umar Barat,
 B10,Monang Maning,1,16,,tehar,Tegal Harum,D5,1630,1660,Teuku Umar Barat,DB SS B08
 B10,Monang Maning,1,17,,B10-2,Jl. Buana Raya,,1750,1768,Teuku Umar Barat,
-B10,Monang Maning,1,18,,B10-1,Sekolah Pelita Bangsa,,1868,1886,Teuku Umar Barat,
+B10,Monang Maning,1,18,,B10-1,Gunung Talang,,1868,1886,Teuku Umar Barat,
 B10,Monang Maning,1,19,,mar,Teuku Umar Barat,D5,1966,,Teuku Umar Barat,DB SS
 B11,Pengumpan Sanglah,0,1,,pasar,Pasar Badung,E4,0,0,Simpang Imam Bonjol,SN BN UB B10
 B11,Pengumpan Sanglah,0,2,,thar,Thamrin,,65,83,Simpang Imam Bonjol,
@@ -1199,34 +1199,34 @@ B11,Pengumpan Sanglah,0,11,,B11-4,Jl. Pulau Kawe 1,,1231,1249,Simpang Imam Bonjo
 B11,Pengumpan Sanglah,0,12,,prima,Prima Medika,E5,1359,1389,Simpang Imam Bonjol,BA
 B11,Pengumpan Sanglah,0,13,,B11-5,Teuku Umar 4,,1524,1542,Simpang Imam Bonjol,
 B11,Pengumpan Sanglah,0,14,,buag,Buagan,,1667,1685,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,15,,B11-6,SD Negeri 25 Pemecutan,,1800,1818,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,16,,sop,Gunung Soputan,D5,1953,1983,Simpang Imam Bonjol,DB B95
-B11,Pengumpan Sanglah,0,17,,B11-7,Abian Timbul Barat,,2098,2116,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,18,,B11-8,Simpang Soputan Timur,,2216,2234,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,19,,B11-9,Pulau Galang Barat,,2374,2392,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,20,,B11-10,Imam Bonjol Kelod 2,,2472,2490,Simpang Imam Bonjol,
-B11,Pengumpan Sanglah,0,21,,sun,Simpang Imam Bonjol,C5,2615,,Simpang Imam Bonjol,BA TK
+B11,Pengumpan Sanglah,0,15,,B11-6,SD Negeri 25 Pemecutan,,1805,1823,Simpang Imam Bonjol,
+B11,Pengumpan Sanglah,0,16,,sop,Gunung Soputan,D5,1978,2008,Simpang Imam Bonjol,DB B95
+B11,Pengumpan Sanglah,0,17,,B11-7,Abian Timbul Barat,,2123,2141,Simpang Imam Bonjol,
+B11,Pengumpan Sanglah,0,18,,B11-8,Simpang Soputan Timur,,2241,2259,Simpang Imam Bonjol,
+B11,Pengumpan Sanglah,0,19,,B11-9,Pulau Galang Barat,,2399,2417,Simpang Imam Bonjol,
+B11,Pengumpan Sanglah,0,20,,B11-10,Imam Bonjol Kelod 2,,2497,2515,Simpang Imam Bonjol,
+B11,Pengumpan Sanglah,0,21,,sun,Simpang Imam Bonjol,C5,2640,,Simpang Imam Bonjol,BA TK
 B11,Pengumpan Sanglah,1,1,,sun,Simpang Imam Bonjol,C5,0,0,Pasar Badung,BA TK
 B11,Pengumpan Sanglah,1,2,,B11-10,Imam Bonjol Kelod 2,,125,143,Pasar Badung,
 B11,Pengumpan Sanglah,1,3,,B11-9,Pulau Galang Barat,,223,241,Pasar Badung,
 B11,Pengumpan Sanglah,1,4,,B11-8,Simpang Soputan Timur,,381,399,Pasar Badung,
 B11,Pengumpan Sanglah,1,5,,B11-7,Abian Timbul Barat,,499,517,Pasar Badung,
 B11,Pengumpan Sanglah,1,6,,sop,Gunung Soputan,D5,632,662,Pasar Badung,DB B95
-B11,Pengumpan Sanglah,1,7,,B11-6,SD Negeri 25 Pemecutan,,797,815,Pasar Badung,
-B11,Pengumpan Sanglah,1,8,,buag,Buagan,,930,948,Pasar Badung,
-B11,Pengumpan Sanglah,1,9,,B11-5,Teuku Umar 4,,1073,1091,Pasar Badung,
-B11,Pengumpan Sanglah,1,10,,prima,Prima Medika,E5,1226,1256,Pasar Badung,BA
-B11,Pengumpan Sanglah,1,11,,B11-4,Jl. Pulau Kawe 1,,1366,1384,Pasar Badung,
-B11,Pengumpan Sanglah,1,12,,sangw,Pulau Nias,,1494,1512,Pasar Badung,
-B11,Pengumpan Sanglah,1,13,,sang,Sanglah,E5,1617,1647,Pasar Badung,BA BN B17
-B11,Pengumpan Sanglah,1,14,,B11-3,Prima Medika Timur,,1752,1770,Pasar Badung,
-B11,Pengumpan Sanglah,1,15,,B11-2,SD Negeri 6 Dauh Puri,,1840,1858,Pasar Badung,
-B11,Pengumpan Sanglah,1,16,,level,Level 21,,1978,1996,Pasar Badung,
-B11,Pengumpan Sanglah,1,17,,rama,Ramayana,,2101,2119,Pasar Badung,
-B11,Pengumpan Sanglah,1,18,,B11-1,Banjar Jematang,,2244,2262,Pasar Badung,
-B11,Pengumpan Sanglah,1,19,,tegal,Tegal,E5,2362,2392,Pasar Badung,BN B10
-B11,Pengumpan Sanglah,1,20,,thar,Thamrin,,2532,2550,Pasar Badung,
-B11,Pengumpan Sanglah,1,21,,pasar,Pasar Badung,E4,2615,,Pasar Badung,SN BN UB B10
+B11,Pengumpan Sanglah,1,7,,B11-6,SD Negeri 25 Pemecutan,,817,835,Pasar Badung,
+B11,Pengumpan Sanglah,1,8,,buag,Buagan,,955,973,Pasar Badung,
+B11,Pengumpan Sanglah,1,9,,B11-5,Teuku Umar 4,,1098,1116,Pasar Badung,
+B11,Pengumpan Sanglah,1,10,,prima,Prima Medika,E5,1251,1281,Pasar Badung,BA
+B11,Pengumpan Sanglah,1,11,,B11-4,Jl. Pulau Kawe 1,,1391,1409,Pasar Badung,
+B11,Pengumpan Sanglah,1,12,,sangw,Pulau Nias,,1519,1537,Pasar Badung,
+B11,Pengumpan Sanglah,1,13,,sang,Sanglah,E5,1642,1672,Pasar Badung,BA BN B17
+B11,Pengumpan Sanglah,1,14,,B11-3,Prima Medika Timur,,1777,1795,Pasar Badung,
+B11,Pengumpan Sanglah,1,15,,B11-2,SD Negeri 6 Dauh Puri,,1865,1883,Pasar Badung,
+B11,Pengumpan Sanglah,1,16,,level,Level 21,,2003,2021,Pasar Badung,
+B11,Pengumpan Sanglah,1,17,,rama,Ramayana,,2126,2144,Pasar Badung,
+B11,Pengumpan Sanglah,1,18,,B11-1,Banjar Jematang,,2269,2287,Pasar Badung,
+B11,Pengumpan Sanglah,1,19,,tegal,Tegal,E5,2387,2417,Pasar Badung,BN B10
+B11,Pengumpan Sanglah,1,20,,thar,Thamrin,,2557,2575,Pasar Badung,
+B11,Pengumpan Sanglah,1,21,,pasar,Pasar Badung,E4,2640,,Pasar Badung,SN BN UB B10
 B12,Sekolah Kamboja,0,1,,anta,Antasura,F3,0,0,WR Supratman,BA B64 B94
 B12,Sekolah Kamboja,0,2,,B12-1,Jl. Jaya Pangus,,95,113,WR Supratman,B64
 B12,Sekolah Kamboja,0,3,,B12-2,Jl. Cekomaria 1,,208,226,WR Supratman,
@@ -1396,26 +1396,26 @@ B15,Perkantoran Renon,1,21,,B15-2,Jl. Kapten Japa,,2122,2140,Puputan Badung,
 B15,Perkantoran Renon,1,22,,B15-1,Kayu Mas,,2245,2263,Puputan Badung,
 B15,Perkantoran Renon,1,23,,pup,Puputan Badung,E4,2333,,Puputan Badung,BA SN EG ES BT TG B13
 B16,Sekolah Panjer,0,1,,sudir,Udayana Sudirman,F5,0,0,Bali Mandara,BA LD SS
-B16,Sekolah Panjer,0,2,,B16-1,SD Negeri 15 Dauhpuri,,90,108,Bali Mandara,
-B16,Sekolah Panjer,0,3,,B16-2,Sekolah Islam Tawakkal,,193,211,Bali Mandara,
-B16,Sekolah Panjer,0,4,,stik,STIKOM,,301,319,Bali Mandara,
-B16,Sekolah Panjer,0,5,,B16-3,Jl. Tukad Musi,,409,427,Bali Mandara,
-B16,Sekolah Panjer,0,6,,B16-4,Jl. Tukad Yeh Aya,,517,535,Bali Mandara,
-B16,Sekolah Panjer,0,7,,pan,Panjer,G5,625,655,Bali Mandara,SD SS B15 B62
-B16,Sekolah Panjer,0,8,,B16-5,Jl. Tukad Batanghari,,745,763,Bali Mandara,
-B16,Sekolah Panjer,0,9,,B16-6,Pasar,,863,881,Bali Mandara,
-B16,Sekolah Panjer,0,10,,tukad,Tukad Badung,G5,961,991,Bali Mandara,SD SS
-B16,Sekolah Panjer,0,11,,B16-7,STIKI Indonesia,,1066,1084,Bali Mandara,
-B16,Sekolah Panjer,0,12,,paker,Tukad Pakerisan,G6,1179,1209,Bali Mandara,SD
-B16,Sekolah Panjer,0,13,,B16-8,Jl. Bedugul,,1299,1317,Bali Mandara,
-B16,Sekolah Panjer,0,14,,smk2,Jalan Pendidikan – SMKN 2,,1407,1425,Bali Mandara,
-B16,Sekolah Panjer,0,15,,sida,Sidakarya,G6,1475,1505,Bali Mandara,SD TB B19 B62
-B16,Sekolah Panjer,0,16,,sma5,SMAN 5,,1590,1608,Bali Mandara,
-B16,Sekolah Panjer,0,17,,B16-9,Jl. Merta Sari,,1708,1726,Bali Mandara,
-B16,Sekolah Panjer,0,18,,petas,Kerta Petasikan,G6,1826,1856,Bali Mandara,SD B19
-B16,Sekolah Panjer,0,19,,B16-10,Hotel Harrads,,1931,1949,Bali Mandara,
-B16,Sekolah Panjer,0,20,,B16-11,Jl. Ngurah Rai 5,,2029,2047,Bali Mandara,
-B16,Sekolah Panjer,0,21,,rsbm,Bali Mandara,H6,2127,,Bali Mandara,SD SM B19
+B16,Sekolah Panjer,0,2,,B16-1,SD Negeri 15 Dauhpuri,,110,128,Bali Mandara,
+B16,Sekolah Panjer,0,3,,B16-2,Sekolah Islam Tawakkal,,278,296,Bali Mandara,
+B16,Sekolah Panjer,0,4,,stik,STIKOM,,386,404,Bali Mandara,
+B16,Sekolah Panjer,0,5,,B16-3,Jl. Tukad Musi,,494,512,Bali Mandara,
+B16,Sekolah Panjer,0,6,,B16-4,Jl. Tukad Yeh Aya,,602,620,Bali Mandara,
+B16,Sekolah Panjer,0,7,,pan,Panjer,G5,710,740,Bali Mandara,SD SS B15 B62
+B16,Sekolah Panjer,0,8,,B16-5,Jl. Tukad Batanghari,,830,848,Bali Mandara,
+B16,Sekolah Panjer,0,9,,B16-6,Pasar,,948,966,Bali Mandara,
+B16,Sekolah Panjer,0,10,,tukad,Tukad Badung,G5,1046,1076,Bali Mandara,SD SS
+B16,Sekolah Panjer,0,11,,B16-7,STIKI Indonesia,,1151,1169,Bali Mandara,
+B16,Sekolah Panjer,0,12,,paker,Tukad Pakerisan,G6,1264,1294,Bali Mandara,SD
+B16,Sekolah Panjer,0,13,,B16-8,Jl. Bedugul,,1384,1402,Bali Mandara,
+B16,Sekolah Panjer,0,14,,smk2,Jalan Pendidikan – SMKN 2,,1492,1510,Bali Mandara,
+B16,Sekolah Panjer,0,15,,sida,Sidakarya,G6,1560,1590,Bali Mandara,SD TB B19 B62
+B16,Sekolah Panjer,0,16,,sma5,SMAN 5,,1675,1693,Bali Mandara,
+B16,Sekolah Panjer,0,17,,B16-9,Jl. Merta Sari,,1793,1811,Bali Mandara,
+B16,Sekolah Panjer,0,18,,petas,Kerta Petasikan,G6,1911,1941,Bali Mandara,SD B19
+B16,Sekolah Panjer,0,19,,B16-10,Hotel Harrads,,2016,2034,Bali Mandara,
+B16,Sekolah Panjer,0,20,,B16-11,Jl. Ngurah Rai 5,,2114,2132,Bali Mandara,
+B16,Sekolah Panjer,0,21,,rsbm,Bali Mandara,H6,2212,,Bali Mandara,SD SM B19
 B16,Sekolah Panjer,1,1,,rsbm,Bali Mandara,H6,0,0,Udayana Sudirman,SD SM B19
 B16,Sekolah Panjer,1,2,,B16-11,Jl. Ngurah Rai 5,,80,98,Udayana Sudirman,
 B16,Sekolah Panjer,1,3,,B16-10,Hotel Harrads,,178,196,Udayana Sudirman,
@@ -1435,8 +1435,8 @@ B16,Sekolah Panjer,1,16,,B16-4,Jl. Tukad Yeh Aya,,1592,1610,Udayana Sudirman,
 B16,Sekolah Panjer,1,17,,B16-3,Jl. Tukad Musi,,1700,1718,Udayana Sudirman,
 B16,Sekolah Panjer,1,18,,stik,STIKOM,,1808,1826,Udayana Sudirman,
 B16,Sekolah Panjer,1,19,,B16-2,Sekolah Islam Tawakkal,,1916,1934,Udayana Sudirman,
-B16,Sekolah Panjer,1,20,,B16-1,SD Negeri 15 Dauhpuri,,2019,2037,Udayana Sudirman,
-B16,Sekolah Panjer,1,21,,sudir,Udayana Sudirman,F5,2127,,Udayana Sudirman,BA LD SS
+B16,Sekolah Panjer,1,20,,B16-1,SD Negeri 15 Dauhpuri,,2084,2102,Udayana Sudirman,
+B16,Sekolah Panjer,1,21,,sudir,Udayana Sudirman,F5,2212,,Udayana Sudirman,BA LD SS
 B17,Lokal Pedungan,0,1,,sang,Sanglah,E5,0,0,Sesetan,BA BN B11
 B17,Lokal Pedungan,0,2,,B17-1,Jl. Pulau Satelit,,105,123,Sesetan,
 B17,Lokal Pedungan,0,3,,B17-2,Jl. Pulau Kawe 2,,228,246,Sesetan,
@@ -1942,32 +1942,32 @@ B31,Sekolah Singaraja,1,21,,B31-2,Kantor Lurah Sukasada,,2438,2456,Sukasada,
 B31,Sekolah Singaraja,1,22,,B31-1,Jl. Mayor Metra 1,,2546,2564,Sukasada,
 B31,Sekolah Singaraja,1,23,,suka,Sukasada,F1,2664,,Sukasada,SK ES B27 B76
 B32,Kampus Jinengdalem,0,1,,banyu,Banyuasri,F1,0,0,Undiksha Jinengdalem,PU BL B63 B76
-B32,Kampus Jinengdalem,0,2,,B32-1,SD Negeri 4 Banyuasri,,100,118,Undiksha Jinengdalem,B63
-B32,Kampus Jinengdalem,0,3,,B32-2,Jl. Laksamana 2,,258,276,Undiksha Jinengdalem,B63
-B32,Kampus Jinengdalem,0,4,,bakt,Baktiseraga,F1,396,426,Undiksha Jinengdalem,SK B63
-B32,Kampus Jinengdalem,0,5,,B32-3,Parikesit II,,661,679,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,6,,undi,Undiksha,F1,804,834,Undiksha Jinengdalem,SK ES BL B31
-B32,Kampus Jinengdalem,0,7,,asti,Astina,,989,1007,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,8,,B32-4,Jl. Gempol,,1127,1145,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,9,,B32-5,Balai Banjar Banyuning Timur,,1290,1308,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,10,,banyun,Banyuning,G1,1398,1428,Undiksha Jinengdalem,BL B31
-B32,Kampus Jinengdalem,0,11,,B32-6,Jl. Pulau Obi,,1563,1581,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,12,,B32-7,Jl. Surapati 3,,1716,1734,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,13,,B32-8,Jl. Surapati 5,,1869,1887,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,14,,pena,Penarukan,G1,2022,2052,Undiksha Jinengdalem,SK KA BL B31 B75
-B32,Kampus Jinengdalem,0,15,,B32-9,Jl. Raya Amlapura-Singaraja 1,,2187,2205,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,16,,B32-10,Penarukan 2,,2340,2358,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,17,,B32-11,Jl. Pura Agung Menase,,2493,2511,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,18,,sinab,Sinabun,G1,2646,2676,Undiksha Jinengdalem,SK
-B32,Kampus Jinengdalem,0,19,,B32-12,Sinabun 2,,2901,2919,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,20,,B32-13,Sinabun 1,,3039,3057,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,21,,B32-14,Jl. Samratulangi 1,,3177,3195,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,22,,B32-15,Jl. Samratulangi 2,,3315,3333,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,23,,B32-16,Sinabun 3,,3453,3471,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,24,,B32-17,Sinabun 4,,3591,3609,Undiksha Jinengdalem,
-B32,Kampus Jinengdalem,0,25,,B32-18,Sinabun 5,,3729,3747,Undiksha Jinengdalem,B76
-B32,Kampus Jinengdalem,0,26,,B32-19,Gambang,,3872,3890,Undiksha Jinengdalem,B76
-B32,Kampus Jinengdalem,0,27,,jinen,Undiksha Jinengdalem,G1,4010,,Undiksha Jinengdalem,SK B75 B76
+B32,Kampus Jinengdalem,0,2,,B32-1,SD Negeri 4 Banyuasri,,110,128,Undiksha Jinengdalem,B63
+B32,Kampus Jinengdalem,0,3,,B32-2,Jl. Laksamana 2,,303,321,Undiksha Jinengdalem,B63
+B32,Kampus Jinengdalem,0,4,,bakt,Baktiseraga,F1,441,471,Undiksha Jinengdalem,SK B63
+B32,Kampus Jinengdalem,0,5,,B32-3,Parikesit II,,706,724,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,6,,undi,Undiksha,F1,849,879,Undiksha Jinengdalem,SK ES BL B31
+B32,Kampus Jinengdalem,0,7,,asti,Astina,,1034,1052,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,8,,B32-4,Jl. Gempol,,1172,1190,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,9,,B32-5,Balai Banjar Banyuning Timur,,1335,1353,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,10,,banyun,Banyuning,G1,1443,1473,Undiksha Jinengdalem,BL B31
+B32,Kampus Jinengdalem,0,11,,B32-6,Jl. Pulau Obi,,1608,1626,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,12,,B32-7,Jl. Surapati 3,,1761,1779,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,13,,B32-8,Jl. Surapati 5,,1914,1932,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,14,,pena,Penarukan,G1,2067,2097,Undiksha Jinengdalem,SK KA BL B31 B75
+B32,Kampus Jinengdalem,0,15,,B32-9,Jl. Raya Amlapura-Singaraja 1,,2232,2250,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,16,,B32-10,Penarukan 2,,2385,2403,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,17,,B32-11,Jl. Pura Agung Menase,,2538,2556,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,18,,sinab,Sinabun,G1,2691,2721,Undiksha Jinengdalem,SK
+B32,Kampus Jinengdalem,0,19,,B32-12,Sinabun 2,,2946,2964,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,20,,B32-13,Sinabun 1,,3084,3102,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,21,,B32-14,Jl. Samratulangi 1,,3222,3240,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,22,,B32-15,Jl. Samratulangi 2,,3360,3378,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,23,,B32-16,Sinabun 3,,3498,3516,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,24,,B32-17,Sinabun 4,,3636,3654,Undiksha Jinengdalem,
+B32,Kampus Jinengdalem,0,25,,B32-18,Sinabun 5,,3774,3792,Undiksha Jinengdalem,B76
+B32,Kampus Jinengdalem,0,26,,B32-19,Gambang,,3917,3935,Undiksha Jinengdalem,B76
+B32,Kampus Jinengdalem,0,27,,jinen,Undiksha Jinengdalem,G1,4055,,Undiksha Jinengdalem,SK B75 B76
 B32,Kampus Jinengdalem,1,1,,jinen,Undiksha Jinengdalem,G1,0,0,Banyuasri,SK B75 B76
 B32,Kampus Jinengdalem,1,2,,B32-19,Gambang,,120,138,Banyuasri,B76
 B32,Kampus Jinengdalem,1,3,,B32-18,Sinabun 5,,263,281,Banyuasri,B76
@@ -1993,8 +1993,8 @@ B32,Kampus Jinengdalem,1,22,,undi,Undiksha,F1,3176,3206,Banyuasri,SK ES BL B31
 B32,Kampus Jinengdalem,1,23,,B32-3,Parikesit II,,3331,3349,Banyuasri,
 B32,Kampus Jinengdalem,1,24,,bakt,Baktiseraga,F1,3584,3614,Banyuasri,SK B63
 B32,Kampus Jinengdalem,1,25,,B32-2,Jl. Laksamana 2,,3734,3752,Banyuasri,B63
-B32,Kampus Jinengdalem,1,26,,B32-1,SD Negeri 4 Banyuasri,,3892,3910,Banyuasri,B63
-B32,Kampus Jinengdalem,1,27,,banyu,Banyuasri,F1,4010,,Banyuasri,PU BL B63 B76
+B32,Kampus Jinengdalem,1,26,,B32-1,SD Negeri 4 Banyuasri,,3927,3945,Banyuasri,B63
+B32,Kampus Jinengdalem,1,27,,banyu,Banyuasri,F1,4055,,Banyuasri,PU BL B63 B76
 B33,Seririt – Munduk,0,1,,seri,Seririt,D1,0,0,Wanagiri,PU BL B61 B78 B79 B81
 B33,Seririt – Munduk,0,2,,seri2,Seririt Selatan,,205,223,Wanagiri,B61
 B33,Seririt – Munduk,0,3,,B33-1,Rumah Sakit Santhi Graha,,483,501,Wanagiri,
@@ -2273,28 +2273,28 @@ B40,Sidemen,0,5,,B40-3,Br. Kelungah,,1484,1502,Gerbang Besakih,
 B40,Sidemen,0,6,,B40-4,Tegak 1,,1832,1850,Gerbang Besakih,
 B40,Sidemen,0,7,,side,Sidemen,,2190,2208,Gerbang Besakih,B67
 B40,Sidemen,0,8,,B40-5,Br. Sindu Islam,,2553,2571,Gerbang Besakih,
-B40,Sidemen,0,9,,B40-6,SMP Negeri 2 Selat,,2986,3004,Gerbang Besakih,
-B40,Sidemen,0,10,,sela,Selat,,3279,3297,Gerbang Besakih,
-B40,Sidemen,0,11,,B40-7,Peringsari,,3622,3640,Gerbang Besakih,
-B40,Sidemen,0,12,,B40-8,Muncan,,3955,3973,Gerbang Besakih,
-B40,Sidemen,0,13,,B40-9,Selat 2,,4388,4406,Gerbang Besakih,
-B40,Sidemen,0,14,,B40-10,Menanga,,4716,4734,Gerbang Besakih,
-B40,Sidemen,0,15,,besa,Gerbang Besakih,,5129,,Gerbang Besakih,B65
+B40,Sidemen,0,9,,B40-6,SMP Negeri 2 Selat,,3016,3034,Gerbang Besakih,
+B40,Sidemen,0,10,,sela,Selat,,3324,3342,Gerbang Besakih,
+B40,Sidemen,0,11,,B40-7,Peringsari,,3667,3685,Gerbang Besakih,
+B40,Sidemen,0,12,,B40-8,Muncan,,4000,4018,Gerbang Besakih,
+B40,Sidemen,0,13,,B40-9,Selat 2,,4433,4451,Gerbang Besakih,
+B40,Sidemen,0,14,,B40-10,Menanga,,4761,4779,Gerbang Besakih,
+B40,Sidemen,0,15,,besa,Gerbang Besakih,,5174,,Gerbang Besakih,B65
 B40,Sidemen,1,1,,besa,Gerbang Besakih,,0,0,Semarapura,B65
 B40,Sidemen,1,2,,B40-10,Menanga,,395,413,Semarapura,
 B40,Sidemen,1,3,,B40-9,Selat 2,,723,741,Semarapura,
 B40,Sidemen,1,4,,B40-8,Muncan,,1156,1174,Semarapura,
 B40,Sidemen,1,5,,B40-7,Peringsari,,1489,1507,Semarapura,
 B40,Sidemen,1,6,,sela,Selat,,1832,1850,Semarapura,
-B40,Sidemen,1,7,,B40-6,SMP Negeri 2 Selat,,2125,2143,Semarapura,
-B40,Sidemen,1,8,,B40-5,Br. Sindu Islam,,2558,2576,Semarapura,
-B40,Sidemen,1,9,,side,Sidemen,,2921,2939,Semarapura,B67
-B40,Sidemen,1,10,,B40-4,Tegak 1,,3279,3297,Semarapura,
-B40,Sidemen,1,11,,B40-3,Br. Kelungah,,3627,3645,Semarapura,
-B40,Sidemen,1,12,,B40-2,Tegak 2,,3990,4008,Semarapura,
-B40,Sidemen,1,13,,tega,Tegak,,4348,4366,Semarapura,
-B40,Sidemen,1,14,,B40-1,Akah,,4706,4724,Semarapura,
-B40,Sidemen,1,15,,klung,Semarapura,I2,5129,,Semarapura,BT B39 B55 B66 B92
+B40,Sidemen,1,7,,B40-6,SMP Negeri 2 Selat,,2140,2158,Semarapura,
+B40,Sidemen,1,8,,B40-5,Br. Sindu Islam,,2603,2621,Semarapura,
+B40,Sidemen,1,9,,side,Sidemen,,2966,2984,Semarapura,B67
+B40,Sidemen,1,10,,B40-4,Tegak 1,,3324,3342,Semarapura,
+B40,Sidemen,1,11,,B40-3,Br. Kelungah,,3672,3690,Semarapura,
+B40,Sidemen,1,12,,B40-2,Tegak 2,,4035,4053,Semarapura,
+B40,Sidemen,1,13,,tega,Tegak,,4393,4411,Semarapura,
+B40,Sidemen,1,14,,B40-1,Akah,,4751,4769,Semarapura,
+B40,Sidemen,1,15,,klung,Semarapura,I2,5174,,Semarapura,BT B39 B55 B66 B92
 B41,Amlapura Kota,0,1,,bugb,Bugbug,K3,0,0,Taman Ujung,BT B69
 B41,Amlapura Kota,0,2,,B41-1,SD Negeri 7 Bugbug,,160,178,Taman Ujung,
 B41,Amlapura Kota,0,3,,B41-2,Puskesmas Karang Asem 1,,278,296,Taman Ujung,
@@ -2303,16 +2303,16 @@ B41,Amlapura Kota,0,5,,B41-4,SD Negeri 6 Subagan,,654,672,Taman Ujung,
 B41,Amlapura Kota,0,6,,B41-5,Sanggar Kegiatan Belajar Amlapura,,797,815,Taman Ujung,
 B41,Amlapura Kota,0,7,,B41-6,Banjar Galiran Subagan,,940,958,Taman Ujung,
 B41,Amlapura Kota,0,8,,subag,Subagan,,1128,1146,Taman Ujung,
-B41,Amlapura Kota,0,9,,B41-7,SD Negeri 4 Subagan,,1286,1304,Taman Ujung,
+B41,Amlapura Kota,0,9,,B41-7,Ahmad Yani Subagan,,1286,1304,Taman Ujung,
 B41,Amlapura Kota,0,10,,karan,Terminal Karangsokong,,1394,1412,Taman Ujung,
-B41,Amlapura Kota,0,11,,B41-8,SD Negeri 7 Subagan,,1572,1590,Taman Ujung,
-B41,Amlapura Kota,0,12,,B41-9,Taman Pahlawan,,1675,1693,Taman Ujung,
-B41,Amlapura Kota,0,13,,amla,Amlapura,K3,1843,1873,Taman Ujung,BT KA B51 B67 B68
-B41,Amlapura Kota,0,14,,B41-10,Jl. Bhayangkara 2,,2023,2041,Taman Ujung,
-B41,Amlapura Kota,0,15,,B41-11,Jl. Seraya Karangasem,,2191,2209,Taman Ujung,
-B41,Amlapura Kota,0,16,,tumb,Tumbu,,2359,2377,Taman Ujung,
-B41,Amlapura Kota,0,17,,B41-12,Ujung Tengah,,2537,2555,Taman Ujung,
-B41,Amlapura Kota,0,18,,uju,Taman Ujung,,2740,,Taman Ujung,
+B41,Amlapura Kota,0,11,,B41-8,SD Negeri 7 Subagan,,1587,1605,Taman Ujung,
+B41,Amlapura Kota,0,12,,B41-9,Taman Pahlawan,,1705,1723,Taman Ujung,
+B41,Amlapura Kota,0,13,,amla,Amlapura,K3,1873,1903,Taman Ujung,BT KA B51 B67 B68
+B41,Amlapura Kota,0,14,,B41-10,Jl. Bhayangkara 2,,2053,2071,Taman Ujung,
+B41,Amlapura Kota,0,15,,B41-11,Jl. Seraya Karangasem,,2221,2239,Taman Ujung,
+B41,Amlapura Kota,0,16,,tumb,Tumbu,,2389,2407,Taman Ujung,
+B41,Amlapura Kota,0,17,,B41-12,Ujung Tengah,,2567,2585,Taman Ujung,
+B41,Amlapura Kota,0,18,,uju,Taman Ujung,,2770,,Taman Ujung,
 B41,Amlapura Kota,1,1,,uju,Taman Ujung,,0,0,Bugbug,
 B41,Amlapura Kota,1,2,,B41-12,Ujung Tengah,,185,203,Bugbug,
 B41,Amlapura Kota,1,3,,tumb,Tumbu,,363,381,Bugbug,
@@ -2320,17 +2320,17 @@ B41,Amlapura Kota,1,4,,B41-11,Jl. Seraya Karangasem,,531,549,Bugbug,
 B41,Amlapura Kota,1,5,,B41-10,Jl. Bhayangkara 2,,699,717,Bugbug,
 B41,Amlapura Kota,1,6,,amla,Amlapura,K3,867,897,Bugbug,BT KA B51 B67 B68
 B41,Amlapura Kota,1,7,,B41-9,Taman Pahlawan,,1047,1065,Bugbug,
-B41,Amlapura Kota,1,8,,B41-8,SD Negeri 7 Subagan,,1150,1168,Bugbug,
-B41,Amlapura Kota,1,9,,karan,Terminal Karangsokong,,1328,1346,Bugbug,
-B41,Amlapura Kota,1,10,,B41-7,SD Negeri 4 Subagan,,1436,1454,Bugbug,
-B41,Amlapura Kota,1,11,,subag,Subagan,,1594,1612,Bugbug,
-B41,Amlapura Kota,1,12,,B41-6,Banjar Galiran Subagan,,1782,1800,Bugbug,
-B41,Amlapura Kota,1,13,,B41-5,Sanggar Kegiatan Belajar Amlapura,,1925,1943,Bugbug,
-B41,Amlapura Kota,1,14,,B41-4,SD Negeri 6 Subagan,,2068,2086,Bugbug,
-B41,Amlapura Kota,1,15,,B41-3,Jl. Raya Manggis 4,,2251,2269,Bugbug,
-B41,Amlapura Kota,1,16,,B41-2,Puskesmas Karang Asem 1,,2444,2462,Bugbug,
-B41,Amlapura Kota,1,17,,B41-1,SD Negeri 7 Bugbug,,2562,2580,Bugbug,
-B41,Amlapura Kota,1,18,,bugb,Bugbug,K3,2740,,Bugbug,BT B69
+B41,Amlapura Kota,1,8,,B41-8,SD Negeri 7 Subagan,,1165,1183,Bugbug,
+B41,Amlapura Kota,1,9,,karan,Terminal Karangsokong,,1358,1376,Bugbug,
+B41,Amlapura Kota,1,10,,B41-7,Ahmad Yani Subagan,,1466,1484,Bugbug,
+B41,Amlapura Kota,1,11,,subag,Subagan,,1624,1642,Bugbug,
+B41,Amlapura Kota,1,12,,B41-6,Banjar Galiran Subagan,,1812,1830,Bugbug,
+B41,Amlapura Kota,1,13,,B41-5,Sanggar Kegiatan Belajar Amlapura,,1955,1973,Bugbug,
+B41,Amlapura Kota,1,14,,B41-4,SD Negeri 6 Subagan,,2098,2116,Bugbug,
+B41,Amlapura Kota,1,15,,B41-3,Jl. Raya Manggis 4,,2281,2299,Bugbug,
+B41,Amlapura Kota,1,16,,B41-2,Puskesmas Karang Asem 1,,2474,2492,Bugbug,
+B41,Amlapura Kota,1,17,,B41-1,SD Negeri 7 Bugbug,,2592,2610,Bugbug,
+B41,Amlapura Kota,1,18,,bugb,Bugbug,K3,2770,,Bugbug,BT B69
 B42,Pesisir Nusa Penida,0,1,,nyuh,Banjar Nyuh,I5,0,0,Batununggul,NP B98
 B42,Pesisir Nusa Penida,0,2,,toy,Toyapakeh,,125,143,Batununggul,
 B42,Pesisir Nusa Penida,0,3,,B42-1,Puskesmas Pembantu Toyapakeh,,308,326,Batununggul,
@@ -2575,7 +2575,7 @@ B49,Singapadu – Sukawati,0,7,,B49-4,Kebun Binatang Bali 2,,890,908,Sayan,
 B49,Singapadu – Sukawati,0,8,,B49-5,Sekolah Okto,,1033,1051,Sayan,
 B49,Singapadu – Sukawati,0,9,,singa,Singapadu,H3,1226,1256,Sayan,UB B53
 B49,Singapadu – Sukawati,0,10,,B49-6,Jl. Raya Mawang 2,,1421,1439,Sayan,
-B49,Singapadu – Sukawati,0,11,,smpu,SMPN 3 Ubud,,1604,1622,Sayan,
+B49,Singapadu – Sukawati,0,11,,smpu,Simpang SMPN 3 Ubud,,1604,1622,Sayan,
 B49,Singapadu – Sukawati,0,12,,B49-7,Jl. Raya Mawang 1,,1762,1780,Sayan,
 B49,Singapadu – Sukawati,0,13,,lodu,Lodtunduh,G3,1920,1950,Sayan,UB B34
 B49,Singapadu – Sukawati,0,14,,B49-8,Jl. Raya Kengetan,,2085,2103,Sayan,
@@ -2592,7 +2592,7 @@ B49,Singapadu – Sukawati,1,5,,B49-9,Jl. Raya Tebongkang 3,,594,612,Sukawati,
 B49,Singapadu – Sukawati,1,6,,B49-8,Jl. Raya Kengetan,,747,765,Sukawati,
 B49,Singapadu – Sukawati,1,7,,lodu,Lodtunduh,G3,900,930,Sukawati,UB B34
 B49,Singapadu – Sukawati,1,8,,B49-7,Jl. Raya Mawang 1,,1070,1088,Sukawati,
-B49,Singapadu – Sukawati,1,9,,smpu,SMPN 3 Ubud,,1228,1246,Sukawati,
+B49,Singapadu – Sukawati,1,9,,smpu,Simpang SMPN 3 Ubud,,1228,1246,Sukawati,
 B49,Singapadu – Sukawati,1,10,,B49-6,Jl. Raya Mawang 2,,1411,1429,Sukawati,
 B49,Singapadu – Sukawati,1,11,,singa,Singapadu,H3,1594,1624,Sukawati,UB B53
 B49,Singapadu – Sukawati,1,12,,B49-5,Sekolah Okto,,1799,1817,Sukawati,
@@ -2776,20 +2776,21 @@ B54,Biaung – Ketewel,0,4,,B54-2,Gang Merpati,,443,461,Sukawati,
 B54,Biaung – Ketewel,0,5,,B54-3,Jl. Dewi Sri,,576,594,Sukawati,
 B54,Biaung – Ketewel,0,6,,B54-4,Blok II B,,709,727,Sukawati,
 B54,Biaung – Ketewel,0,7,,bat2,Biaung,H4,842,872,Sukawati,PG
-B54,Biaung – Ketewel,0,8,,B54-5,SMP Cipta Dharma,,1002,1020,Sukawati,
-B54,Biaung – Ketewel,0,9,,B54-6,Biaung 2,,1150,1168,Sukawati,
-B54,Biaung – Ketewel,0,10,,ketew,Ketewel,H4,1298,1328,Sukawati,PG B58
-B54,Biaung – Ketewel,0,11,,B54-7,SD Negeri 1 Ketewel,,1443,1461,Sukawati,
-B54,Biaung – Ketewel,0,12,,B54-8,SD Negeri 6 Ketewel,,1586,1604,Sukawati,
-B54,Biaung – Ketewel,0,13,,B54-9,Jl. Kopral Wayan Limbuk,,1719,1737,Sukawati,
-B54,Biaung – Ketewel,0,14,,B54-10,Jl. Batuyang 3,,1857,1875,Sukawati,
-B54,Biaung – Ketewel,0,15,,B36-5,Jl. Pasekan,,2000,2018,Sukawati,B36
-B54,Biaung – Ketewel,0,16,,gwang,Guwang,H3,2133,2163,Sukawati,SM B36
-B54,Biaung – Ketewel,0,17,,B54-11,Jl. Batuyang 5,,2373,2391,Sukawati,
-B54,Biaung – Ketewel,0,18,,B54-12,Jl. Drupadi 3,,2506,2524,Sukawati,
-B54,Biaung – Ketewel,0,19,,B54-13,"SD Negeri 1, 2, 3 Guwang",,2614,2632,Sukawati,
-B54,Biaung – Ketewel,0,20,,B54-14,Pasar Seni 3 Sukawati,,2782,2800,Sukawati,
-B54,Biaung – Ketewel,0,21,,suka2,Sukawati,H3,2905,,Sukawati,SM BT TG B35 B49
+B54,Biaung – Ketewel,0,8,,B54-5,SMP Cipta Dharma,,1032,1050,Sukawati,
+B54,Biaung – Ketewel,0,9,,B54-15,Simpang Tunjung Biru,,1140,1158,Sukawati,
+B54,Biaung – Ketewel,0,10,,B54-6,Biaung 2,,1278,1296,Sukawati,
+B54,Biaung – Ketewel,0,11,,ketew,Ketewel,H4,1426,1456,Sukawati,PG B58
+B54,Biaung – Ketewel,0,12,,B54-7,SD Negeri 1 Ketewel,,1571,1589,Sukawati,
+B54,Biaung – Ketewel,0,13,,B54-8,SD Negeri 6 Ketewel,,1714,1732,Sukawati,
+B54,Biaung – Ketewel,0,14,,B54-9,Jl. Kopral Wayan Limbuk,,1847,1865,Sukawati,
+B54,Biaung – Ketewel,0,15,,B54-10,Jl. Batuyang 3,,1985,2003,Sukawati,
+B54,Biaung – Ketewel,0,16,,B36-5,Jl. Pasekan,,2128,2146,Sukawati,B36
+B54,Biaung – Ketewel,0,17,,gwang,Guwang,H3,2261,2291,Sukawati,SM B36
+B54,Biaung – Ketewel,0,18,,B54-11,Jl. Batuyang 5,,2501,2519,Sukawati,
+B54,Biaung – Ketewel,0,19,,B54-12,Jl. Drupadi 3,,2634,2652,Sukawati,
+B54,Biaung – Ketewel,0,20,,B54-13,"SD Negeri 1, 2, 3 Guwang",,2742,2760,Sukawati,
+B54,Biaung – Ketewel,0,21,,B54-14,Pasar Seni 3 Sukawati,,2910,2928,Sukawati,
+B54,Biaung – Ketewel,0,22,,suka2,Sukawati,H3,3033,,Sukawati,SM BT TG B35 B49
 B54,Biaung – Ketewel,1,1,,suka2,Sukawati,H3,0,0,Batubulan,SM BT TG B35 B49
 B54,Biaung – Ketewel,1,2,,B54-14,Pasar Seni 3 Sukawati,,105,123,Batubulan,
 B54,Biaung – Ketewel,1,3,,B54-13,"SD Negeri 1, 2, 3 Guwang",,273,291,Batubulan,
@@ -2803,14 +2804,15 @@ B54,Biaung – Ketewel,1,10,,B54-8,SD Negeri 6 Ketewel,,1301,1319,Batubulan,
 B54,Biaung – Ketewel,1,11,,B54-7,SD Negeri 1 Ketewel,,1444,1462,Batubulan,
 B54,Biaung – Ketewel,1,12,,ketew,Ketewel,H4,1577,1607,Batubulan,PG B58
 B54,Biaung – Ketewel,1,13,,B54-6,Biaung 2,,1737,1755,Batubulan,
-B54,Biaung – Ketewel,1,14,,B54-5,SMP Cipta Dharma,,1885,1903,Batubulan,
-B54,Biaung – Ketewel,1,15,,bat2,Biaung,H4,2033,2063,Batubulan,PG
-B54,Biaung – Ketewel,1,16,,B54-4,Blok II B,,2178,2196,Batubulan,
-B54,Biaung – Ketewel,1,17,,B54-3,Jl. Dewi Sri,,2311,2329,Batubulan,
-B54,Biaung – Ketewel,1,18,,B54-2,Gang Merpati,,2444,2462,Batubulan,
-B54,Biaung – Ketewel,1,19,,batuk,Batubulan Kangin,H3,2577,2607,Batubulan,SM B36
-B54,Biaung – Ketewel,1,20,,B54-1,TK. Gana Kumara,,2737,2755,Batubulan,
-B54,Biaung – Ketewel,1,21,,batu,Batubulan,H3,2905,,Batubulan,SM LU BT UB TG B36
+B54,Biaung – Ketewel,1,14,,B54-15,Simpang Tunjung Biru,,1875,1893,Batubulan,
+B54,Biaung – Ketewel,1,15,,B54-5,SMP Cipta Dharma,,1983,2001,Batubulan,
+B54,Biaung – Ketewel,1,16,,bat2,Biaung,H4,2161,2191,Batubulan,PG
+B54,Biaung – Ketewel,1,17,,B54-4,Blok II B,,2306,2324,Batubulan,
+B54,Biaung – Ketewel,1,18,,B54-3,Jl. Dewi Sri,,2439,2457,Batubulan,
+B54,Biaung – Ketewel,1,19,,B54-2,Gang Merpati,,2572,2590,Batubulan,
+B54,Biaung – Ketewel,1,20,,batuk,Batubulan Kangin,H3,2705,2735,Batubulan,SM B36
+B54,Biaung – Ketewel,1,21,,B54-1,TK. Gana Kumara,,2865,2883,Batubulan,
+B54,Biaung – Ketewel,1,22,,batu,Batubulan,H3,3033,,Batubulan,SM LU BT UB TG B36
 B55,Pasar Gianyar,0,1,,blah,Blahbatuh,H3,0,0,Kusamba,BT TG B35
 B55,Pasar Gianyar,0,2,,B55-1,Jl. Wisma Udayana 2,,145,163,Kusamba,
 B55,Pasar Gianyar,0,3,,B55-2,Jl. Wisma Udayana 1,,308,326,Kusamba,
@@ -2872,7 +2874,7 @@ B55,Pasar Gianyar,1,28,,B55-2,Jl. Wisma Udayana 1,,4219,4237,Blahbatuh,
 B55,Pasar Gianyar,1,29,,B55-1,Jl. Wisma Udayana 2,,4382,4400,Blahbatuh,
 B55,Pasar Gianyar,1,30,,blah,Blahbatuh,H3,4545,,Blahbatuh,BT TG B35
 B56,Lokal Nusa Dua,0,1,,simp,Simpang Udayana,E7,0,0,Pusat Niaga Nusa Dua,PK BN B21
-B56,Lokal Nusa Dua,0,2,,B56-1,Sekolah Luar Biasa Negeri B,,110,128,Pusat Niaga Nusa Dua,
+B56,Lokal Nusa Dua,0,2,,B56-1,Sekolah Luar Biasa Negeri B,,100,118,Pusat Niaga Nusa Dua,
 B56,Lokal Nusa Dua,0,3,,tama,Taman Griya,F7,223,253,Pusat Niaga Nusa Dua,BN
 B56,Lokal Nusa Dua,0,4,,B56-2,Jl. Batur Raya,,388,406,Pusat Niaga Nusa Dua,
 B56,Lokal Nusa Dua,0,5,,B56-3,Jl. Taman Giri 2,,541,559,Pusat Niaga Nusa Dua,
@@ -2899,30 +2901,30 @@ B56,Lokal Nusa Dua,1,10,,kori,Kori Nuansa,,1241,1259,Simpang Udayana,
 B56,Lokal Nusa Dua,1,11,,B56-3,Jl. Taman Giri 2,,1394,1412,Simpang Udayana,
 B56,Lokal Nusa Dua,1,12,,B56-2,Jl. Batur Raya,,1547,1565,Simpang Udayana,
 B56,Lokal Nusa Dua,1,13,,tama,Taman Griya,F7,1700,1730,Simpang Udayana,BN
-B56,Lokal Nusa Dua,1,14,,B56-1,Sekolah Luar Biasa Negeri B,,1825,1843,Simpang Udayana,
+B56,Lokal Nusa Dua,1,14,,B56-1,Sekolah Luar Biasa Negeri B,,1835,1853,Simpang Udayana,
 B56,Lokal Nusa Dua,1,15,,simp,Simpang Udayana,E7,1953,,Simpang Udayana,PK BN B21
 B57,Lokal Melaya,0,1,,gili,Gilimanuk,A1,0,0,Negara,EG PU JM B44 B82
-B57,Lokal Melaya,0,2,,B57-1,SD Negeri 3 Gilimanuk,,205,223,Negara,
-B57,Lokal Melaya,0,3,,sumb,Gilimanuk Selatan,A1,493,523,Negara,JM B82
-B57,Lokal Melaya,0,4,,B57-2,Jl. Raya Denpasar-Gilimanuk 2,,743,761,Negara,
-B57,Lokal Melaya,0,5,,B57-3,Jl. Raya Denpasar-Gilimanuk 4,,981,999,Negara,
-B57,Lokal Melaya,0,6,,B57-4,Jl. Raya Denpasar-Gilimanuk 5,,1219,1237,Negara,
-B57,Lokal Melaya,0,7,,B57-5,Jl. Raya Denpasar-Gilimanuk 7,,1457,1475,Negara,
-B57,Lokal Melaya,0,8,,B57-6,Melaya Tengah Kaja,,1695,1713,Negara,
-B57,Lokal Melaya,0,9,,mela,Melaya,A1,1933,1963,Negara,EG JM B82
-B57,Lokal Melaya,0,10,,smmel,SMAN 1 Melaya,,2178,2196,Negara,
-B57,Lokal Melaya,0,11,,B57-7,Jl. Raya Denpasar-Gilimanuk 9,,2391,2409,Negara,
-B57,Lokal Melaya,0,12,,B57-8,Jl. Raya Denpasar-Gilimanuk 10,,2604,2622,Negara,
-B57,Lokal Melaya,0,13,,cand,Candikusuma,A1,2817,2847,Negara,JM
-B57,Lokal Melaya,0,14,,B57-9,Jl. Raya Denpasar-Gilimanuk 11,,3062,3080,Negara,
-B57,Lokal Melaya,0,15,,B57-10,Jl. Raya Denpasar-Gilimanuk 12,,3295,3313,Negara,
-B57,Lokal Melaya,0,16,,baliw,Banyubiru,A2,3528,3558,Negara,JM
-B57,Lokal Melaya,0,17,,B57-11,Jl. Raya Pantai Cupel,,3738,3756,Negara,
-B57,Lokal Melaya,0,18,,baluk,Baluk,,3936,3954,Negara,B30
-B57,Lokal Melaya,0,19,,B57-12,Jl. Arjuna 1,,4154,4172,Negara,
-B57,Lokal Melaya,0,20,,B57-13,Jl. Arjuna 3,,4372,4390,Negara,
-B57,Lokal Melaya,0,21,,nega2,Negara Barat,A2,4590,4620,Negara,JM
-B57,Lokal Melaya,0,22,,neg,Negara,A2,4845,,Negara,EG JM B29 B30 B83 B84
+B57,Lokal Melaya,0,2,,B57-1,SD Negeri 3 Gilimanuk,,210,228,Negara,
+B57,Lokal Melaya,0,3,,sumb,Gilimanuk Selatan,A1,523,553,Negara,JM B82
+B57,Lokal Melaya,0,4,,B57-2,Jl. Raya Denpasar-Gilimanuk 2,,773,791,Negara,
+B57,Lokal Melaya,0,5,,B57-3,Jl. Raya Denpasar-Gilimanuk 4,,1011,1029,Negara,
+B57,Lokal Melaya,0,6,,B57-4,Jl. Raya Denpasar-Gilimanuk 5,,1249,1267,Negara,
+B57,Lokal Melaya,0,7,,B57-5,Jl. Raya Denpasar-Gilimanuk 7,,1487,1505,Negara,
+B57,Lokal Melaya,0,8,,B57-6,Melaya Tengah Kaja,,1725,1743,Negara,
+B57,Lokal Melaya,0,9,,mela,Melaya,A1,1963,1993,Negara,EG JM B82
+B57,Lokal Melaya,0,10,,smmel,SMAN 1 Melaya,,2203,2221,Negara,
+B57,Lokal Melaya,0,11,,B57-7,Jl. Raya Denpasar-Gilimanuk 9,,2491,2509,Negara,
+B57,Lokal Melaya,0,12,,B57-8,Jl. Raya Denpasar-Gilimanuk 10,,2704,2722,Negara,
+B57,Lokal Melaya,0,13,,cand,Candikusuma,A1,2917,2947,Negara,JM
+B57,Lokal Melaya,0,14,,B57-9,Jl. Raya Denpasar-Gilimanuk 11,,3162,3180,Negara,
+B57,Lokal Melaya,0,15,,B57-10,Jl. Raya Denpasar-Gilimanuk 12,,3395,3413,Negara,
+B57,Lokal Melaya,0,16,,baliw,Banyubiru,A2,3628,3658,Negara,JM
+B57,Lokal Melaya,0,17,,B57-11,Jl. Raya Pantai Cupel,,3838,3856,Negara,
+B57,Lokal Melaya,0,18,,baluk,Baluk,,4036,4054,Negara,B30
+B57,Lokal Melaya,0,19,,B57-12,Jl. Arjuna 1,,4254,4272,Negara,
+B57,Lokal Melaya,0,20,,B57-13,Jl. Arjuna 3,,4472,4490,Negara,
+B57,Lokal Melaya,0,21,,nega2,Negara Barat,A2,4690,4720,Negara,JM
+B57,Lokal Melaya,0,22,,neg,Negara,A2,4945,,Negara,EG JM B29 B30 B83 B84
 B57,Lokal Melaya,1,1,,neg,Negara,A2,0,0,Gilimanuk,EG JM B29 B30 B83 B84
 B57,Lokal Melaya,1,2,,nega2,Negara Barat,A2,225,255,Gilimanuk,JM
 B57,Lokal Melaya,1,3,,B57-13,Jl. Arjuna 3,,455,473,Gilimanuk,
@@ -2935,16 +2937,16 @@ B57,Lokal Melaya,1,9,,B57-9,Jl. Raya Denpasar-Gilimanuk 11,,1765,1783,Gilimanuk,
 B57,Lokal Melaya,1,10,,cand,Candikusuma,A1,1998,2028,Gilimanuk,JM
 B57,Lokal Melaya,1,11,,B57-8,Jl. Raya Denpasar-Gilimanuk 10,,2223,2241,Gilimanuk,
 B57,Lokal Melaya,1,12,,B57-7,Jl. Raya Denpasar-Gilimanuk 9,,2436,2454,Gilimanuk,
-B57,Lokal Melaya,1,13,,smmel,SMAN 1 Melaya,,2649,2667,Gilimanuk,
-B57,Lokal Melaya,1,14,,mela,Melaya,A1,2882,2912,Gilimanuk,EG JM B82
-B57,Lokal Melaya,1,15,,B57-6,Melaya Tengah Kaja,,3132,3150,Gilimanuk,
-B57,Lokal Melaya,1,16,,B57-5,Jl. Raya Denpasar-Gilimanuk 7,,3370,3388,Gilimanuk,
-B57,Lokal Melaya,1,17,,B57-4,Jl. Raya Denpasar-Gilimanuk 5,,3608,3626,Gilimanuk,
-B57,Lokal Melaya,1,18,,B57-3,Jl. Raya Denpasar-Gilimanuk 4,,3846,3864,Gilimanuk,
-B57,Lokal Melaya,1,19,,B57-2,Jl. Raya Denpasar-Gilimanuk 2,,4084,4102,Gilimanuk,
-B57,Lokal Melaya,1,20,,sumb,Gilimanuk Selatan,A1,4322,4352,Gilimanuk,JM B82
-B57,Lokal Melaya,1,21,,B57-1,SD Negeri 3 Gilimanuk,,4622,4640,Gilimanuk,
-B57,Lokal Melaya,1,22,,gili,Gilimanuk,A1,4845,,Gilimanuk,EG PU JM B44 B82
+B57,Lokal Melaya,1,13,,smmel,SMAN 1 Melaya,,2724,2742,Gilimanuk,
+B57,Lokal Melaya,1,14,,mela,Melaya,A1,2952,2982,Gilimanuk,EG JM B82
+B57,Lokal Melaya,1,15,,B57-6,Melaya Tengah Kaja,,3202,3220,Gilimanuk,
+B57,Lokal Melaya,1,16,,B57-5,Jl. Raya Denpasar-Gilimanuk 7,,3440,3458,Gilimanuk,
+B57,Lokal Melaya,1,17,,B57-4,Jl. Raya Denpasar-Gilimanuk 5,,3678,3696,Gilimanuk,
+B57,Lokal Melaya,1,18,,B57-3,Jl. Raya Denpasar-Gilimanuk 4,,3916,3934,Gilimanuk,
+B57,Lokal Melaya,1,19,,B57-2,Jl. Raya Denpasar-Gilimanuk 2,,4154,4172,Gilimanuk,
+B57,Lokal Melaya,1,20,,sumb,Gilimanuk Selatan,A1,4392,4422,Gilimanuk,JM B82
+B57,Lokal Melaya,1,21,,B57-1,SD Negeri 3 Gilimanuk,,4717,4735,Gilimanuk,
+B57,Lokal Melaya,1,22,,gili,Gilimanuk,A1,4945,,Gilimanuk,EG PU JM B44 B82
 B58,Pesisir Keramas,0,1,,ketew,Ketewel,H4,0,0,Gianyar,PG B54
 B58,Pesisir Keramas,0,2,,B58-1,Jl. Prof. Ida Bagus Mantra 1,,150,168,Gianyar,
 B58,Pesisir Keramas,0,3,,B58-2,Rangkan,,298,316,Gianyar,
@@ -3160,35 +3162,35 @@ B63,Singaraja Barat,0,14,,B63-10,Jl. Laksamana Barat,,1567,1585,Singaraja,
 B63,Singaraja Barat,0,15,,B63-11,Jl. Laksamana 1,,1695,1713,Singaraja,
 B63,Singaraja Barat,0,16,,bakt,Baktiseraga,F1,1823,1853,Singaraja,SK B32
 B63,Singaraja Barat,0,17,,B32-2,Jl. Laksamana 2,,1968,1986,Singaraja,B32
-B63,Singaraja Barat,0,18,,B32-1,SD Negeri 4 Banyuasri,,2121,2139,Singaraja,B32
-B63,Singaraja Barat,0,19,,banyu,Banyuasri,F1,2244,2274,Singaraja,PU BL B32 B76
-B63,Singaraja Barat,0,20,,B63-12,Kaliuntu,,2389,2407,Singaraja,
-B63,Singaraja Barat,0,21,,B63-13,Jl. A. Yani 2,,2482,2500,Singaraja,
-B63,Singaraja Barat,0,22,,kpbug,Kampung Bugis,,2595,2613,Singaraja,B31
-B63,Singaraja Barat,0,23,,sing,Singaraja,G1,2708,,Singaraja,ES PU KA BL B31
+B63,Singaraja Barat,0,18,,B32-1,SD Negeri 4 Banyuasri,,2151,2169,Singaraja,B32
+B63,Singaraja Barat,0,19,,banyu,Banyuasri,F1,2274,2304,Singaraja,PU BL B32 B76
+B63,Singaraja Barat,0,20,,B63-12,Kaliuntu,,2419,2437,Singaraja,
+B63,Singaraja Barat,0,21,,B63-13,Jl. A. Yani 2,,2512,2530,Singaraja,
+B63,Singaraja Barat,0,22,,kpbug,Kampung Bugis,,2625,2643,Singaraja,B31
+B63,Singaraja Barat,0,23,,sing,Singaraja,G1,2738,,Singaraja,ES PU KA BL B31
 B63,Singaraja Barat,1,1,,sing,Singaraja,G1,0,0,Lovina,ES PU KA BL B31
 B63,Singaraja Barat,1,2,,kpbug,Kampung Bugis,,95,113,Lovina,B31
 B63,Singaraja Barat,1,3,,B63-13,Jl. A. Yani 2,,208,226,Lovina,
 B63,Singaraja Barat,1,4,,B63-12,Kaliuntu,,301,319,Lovina,
 B63,Singaraja Barat,1,5,,banyu,Banyuasri,F1,434,464,Lovina,PU BL B32 B76
 B63,Singaraja Barat,1,6,,B32-1,SD Negeri 4 Banyuasri,,569,587,Lovina,B32
-B63,Singaraja Barat,1,7,,B32-2,Jl. Laksamana 2,,722,740,Lovina,B32
-B63,Singaraja Barat,1,8,,bakt,Baktiseraga,F1,855,885,Lovina,SK B32
-B63,Singaraja Barat,1,9,,B63-11,Jl. Laksamana 1,,995,1013,Lovina,
-B63,Singaraja Barat,1,10,,B63-10,Jl. Laksamana Barat,,1123,1141,Lovina,
-B63,Singaraja Barat,1,11,,B63-9,Abakan,,1241,1259,Lovina,
-B63,Singaraja Barat,1,12,,tukad2,Tukadmungga,F1,1379,1409,Lovina,BL
-B63,Singaraja Barat,1,13,,B63-8,Jl. Buleleng 1 5,,1514,1532,Lovina,
-B63,Singaraja Barat,1,14,,B63-7,Jl. Buleleng 1 4,,1637,1655,Lovina,
-B63,Singaraja Barat,1,15,,B63-6,Jl. Buleleng 1 3,,1760,1778,Lovina,
-B63,Singaraja Barat,1,16,,B63-5,SD NO 3 ANTURAN,,1893,1911,Lovina,
-B63,Singaraja Barat,1,17,,antu,Anturan,F1,2006,2036,Lovina,SK BL
-B63,Singaraja Barat,1,18,,B63-4,Jl. Buleleng 1 2,,2131,2149,Lovina,
-B63,Singaraja Barat,1,19,,B63-3,SDN 3 Kalibukbuk,,2224,2242,Lovina,
-B63,Singaraja Barat,1,20,,lov2,Kalibukbuk Timur,E1,2357,2387,Lovina,SK
-B63,Singaraja Barat,1,21,,B63-2,Jl. Buleleng 1 1,,2482,2500,Lovina,
-B63,Singaraja Barat,1,22,,B63-1,Jl. Seririt-Singaraja 7,,2595,2613,Lovina,
-B63,Singaraja Barat,1,23,,lov,Lovina,E1,2708,,Lovina,SK PU BL B78
+B63,Singaraja Barat,1,7,,B32-2,Jl. Laksamana 2,,752,770,Lovina,B32
+B63,Singaraja Barat,1,8,,bakt,Baktiseraga,F1,885,915,Lovina,SK B32
+B63,Singaraja Barat,1,9,,B63-11,Jl. Laksamana 1,,1025,1043,Lovina,
+B63,Singaraja Barat,1,10,,B63-10,Jl. Laksamana Barat,,1153,1171,Lovina,
+B63,Singaraja Barat,1,11,,B63-9,Abakan,,1271,1289,Lovina,
+B63,Singaraja Barat,1,12,,tukad2,Tukadmungga,F1,1409,1439,Lovina,BL
+B63,Singaraja Barat,1,13,,B63-8,Jl. Buleleng 1 5,,1544,1562,Lovina,
+B63,Singaraja Barat,1,14,,B63-7,Jl. Buleleng 1 4,,1667,1685,Lovina,
+B63,Singaraja Barat,1,15,,B63-6,Jl. Buleleng 1 3,,1790,1808,Lovina,
+B63,Singaraja Barat,1,16,,B63-5,SD NO 3 ANTURAN,,1923,1941,Lovina,
+B63,Singaraja Barat,1,17,,antu,Anturan,F1,2036,2066,Lovina,SK BL
+B63,Singaraja Barat,1,18,,B63-4,Jl. Buleleng 1 2,,2161,2179,Lovina,
+B63,Singaraja Barat,1,19,,B63-3,SDN 3 Kalibukbuk,,2254,2272,Lovina,
+B63,Singaraja Barat,1,20,,lov2,Kalibukbuk Timur,E1,2387,2417,Lovina,SK
+B63,Singaraja Barat,1,21,,B63-2,Jl. Buleleng 1 1,,2512,2530,Lovina,
+B63,Singaraja Barat,1,22,,B63-1,Jl. Seririt-Singaraja 7,,2625,2643,Lovina,
+B63,Singaraja Barat,1,23,,lov,Lovina,E1,2738,,Lovina,SK PU BL B78
 B64,Lokal Peguyangan,0,1,,kargo,Kargo,D3,0,0,Ubung Kaja,BN
 B64,Lokal Peguyangan,0,2,,B64-1,Jl. Indra Jaya,,105,123,Ubung Kaja,
 B64,Lokal Peguyangan,0,3,,B64-2,Jl. Kerta Negara,,228,246,Ubung Kaja,
@@ -3349,64 +3351,64 @@ B67,Duda – Bebandem,0,9,,B67-7,Jl. Baledan,,1126,1144,Amlapura,
 B67,Duda – Bebandem,0,10,,B67-8,SMA Negeri 1 Selat,,1239,1257,Amlapura,
 B67,Duda – Bebandem,0,11,,B67-9,Selat Kelod 2,,1412,1430,Amlapura,
 B67,Duda – Bebandem,0,12,,x67c,Duda,,1555,1573,Amlapura,
-B67,Duda – Bebandem,0,13,,B67-10,SD Negeri 2 Duda Timur,,1818,1836,Amlapura,
-B67,Duda – Bebandem,0,14,,B67-11,Duda 1,,1971,1989,Amlapura,
-B67,Duda – Bebandem,0,15,,B67-12,Banjar Adat Karanganyar,,2139,2157,Amlapura,
-B67,Duda – Bebandem,0,16,,B67-13,Duda 2,,2272,2290,Amlapura,
-B67,Duda – Bebandem,0,17,,B67-14,Pasar Telaga Sibetan,,2410,2428,Amlapura,
-B67,Duda – Bebandem,0,18,,sibe,Sibetan,,2573,2591,Amlapura,B51
-B67,Duda – Bebandem,0,19,,B67-15,Sibetan 3,,2731,2749,Amlapura,
-B67,Duda – Bebandem,0,20,,B67-16,SMK Negeri 1 Bebandem,,2869,2887,Amlapura,
-B67,Duda – Bebandem,0,21,,B67-17,Sibetan 2,,3047,3065,Amlapura,
-B67,Duda – Bebandem,0,22,,B67-18,Sibetan 1,,3205,3223,Amlapura,
-B67,Duda – Bebandem,0,23,,bebe,Bebandem,,3363,3381,Amlapura,B51
-B67,Duda – Bebandem,0,24,,B67-19,SD Negeri 1 Bebandem,,3526,3544,Amlapura,
-B67,Duda – Bebandem,0,25,,B67-20,Bebandem 5,,3669,3687,Amlapura,
-B67,Duda – Bebandem,0,26,,B67-21,Pasar Budakeling,,3807,3825,Amlapura,
-B67,Duda – Bebandem,0,27,,x67f,Budakeling,,3975,3993,Amlapura,
-B67,Duda – Bebandem,0,28,,B67-22,Budakeling 2,,4128,4146,Amlapura,
-B67,Duda – Bebandem,0,29,,B67-23,SD Negeri 1 Padangkerta,,4251,4269,Amlapura,
-B67,Duda – Bebandem,0,30,,x67g,Padangkerta,,4434,4452,Amlapura,B68
-B67,Duda – Bebandem,0,31,,B67-24,SD Negeri 5 Padangkerta,,4562,4580,Amlapura,
-B67,Duda – Bebandem,0,32,,B67-25,SMK Nasional Amlapura,,4730,4748,Amlapura,
-B67,Duda – Bebandem,0,33,,B67-26,SD Insan Mandiri,,4878,4896,Amlapura,
-B67,Duda – Bebandem,0,34,,B67-27,Pasar Senggol Amlapura,,5011,5029,Amlapura,B68
-B67,Duda – Bebandem,0,35,,amla,Amlapura,K3,5164,,Amlapura,BT KA B41 B51 B68
+B67,Duda – Bebandem,0,13,,B67-10,SD Negeri 2 Duda Timur,,1833,1851,Amlapura,
+B67,Duda – Bebandem,0,14,,B67-11,Duda 1,,2001,2019,Amlapura,
+B67,Duda – Bebandem,0,15,,B67-12,Banjar Adat Karanganyar,,2169,2187,Amlapura,
+B67,Duda – Bebandem,0,16,,B67-13,Duda 2,,2302,2320,Amlapura,
+B67,Duda – Bebandem,0,17,,B67-14,Pasar Telaga Sibetan,,2440,2458,Amlapura,
+B67,Duda – Bebandem,0,18,,sibe,Sibetan,,2603,2621,Amlapura,B51
+B67,Duda – Bebandem,0,19,,B67-15,Sibetan 3,,2761,2779,Amlapura,
+B67,Duda – Bebandem,0,20,,B67-16,SMK Negeri 1 Bebandem,,2899,2917,Amlapura,
+B67,Duda – Bebandem,0,21,,B67-17,Sibetan 2,,3077,3095,Amlapura,
+B67,Duda – Bebandem,0,22,,B67-18,Sibetan 1,,3235,3253,Amlapura,
+B67,Duda – Bebandem,0,23,,bebe,Bebandem,,3393,3411,Amlapura,B51
+B67,Duda – Bebandem,0,24,,B67-19,Bebandem Selatan,,3556,3574,Amlapura,
+B67,Duda – Bebandem,0,25,,B67-20,Bebandem 5,,3699,3717,Amlapura,
+B67,Duda – Bebandem,0,26,,B67-21,Pasar Budakeling,,3837,3855,Amlapura,
+B67,Duda – Bebandem,0,27,,x67f,Budakeling,,4005,4023,Amlapura,
+B67,Duda – Bebandem,0,28,,B67-22,Budakeling 2,,4158,4176,Amlapura,
+B67,Duda – Bebandem,0,29,,B67-23,SD Negeri 1 Padangkerta,,4266,4284,Amlapura,
+B67,Duda – Bebandem,0,30,,x67g,Padangkerta,,4469,4487,Amlapura,B68
+B67,Duda – Bebandem,0,31,,B67-24,SD Negeri 5 Padangkerta,,4597,4615,Amlapura,
+B67,Duda – Bebandem,0,32,,B67-25,SMK Nasional Amlapura,,4805,4823,Amlapura,
+B67,Duda – Bebandem,0,33,,B67-26,SD Insan Mandiri,,4988,5006,Amlapura,
+B67,Duda – Bebandem,0,34,,B67-27,Pasar Senggol Amlapura,,5121,5139,Amlapura,B68
+B67,Duda – Bebandem,0,35,,amla,Amlapura,K3,5274,,Amlapura,BT KA B41 B51 B68
 B67,Duda – Bebandem,1,1,,amla,Amlapura,K3,0,0,Sidemen,BT KA B41 B51 B68
 B67,Duda – Bebandem,1,2,,B67-27,Pasar Senggol Amlapura,,135,153,Sidemen,B68
 B67,Duda – Bebandem,1,3,,B67-26,SD Insan Mandiri,,268,286,Sidemen,
-B67,Duda – Bebandem,1,4,,B67-25,SMK Nasional Amlapura,,416,434,Sidemen,
-B67,Duda – Bebandem,1,5,,B67-24,SD Negeri 5 Padangkerta,,584,602,Sidemen,
-B67,Duda – Bebandem,1,6,,x67g,Padangkerta,,712,730,Sidemen,B68
-B67,Duda – Bebandem,1,7,,B67-23,SD Negeri 1 Padangkerta,,895,913,Sidemen,
-B67,Duda – Bebandem,1,8,,B67-22,Budakeling 2,,1018,1036,Sidemen,
-B67,Duda – Bebandem,1,9,,x67f,Budakeling,,1171,1189,Sidemen,
-B67,Duda – Bebandem,1,10,,B67-21,Pasar Budakeling,,1339,1357,Sidemen,
-B67,Duda – Bebandem,1,11,,B67-20,Bebandem 5,,1477,1495,Sidemen,
-B67,Duda – Bebandem,1,12,,B67-19,SD Negeri 1 Bebandem,,1620,1638,Sidemen,
-B67,Duda – Bebandem,1,13,,bebe,Bebandem,,1783,1801,Sidemen,B51
-B67,Duda – Bebandem,1,14,,B67-18,Sibetan 1,,1941,1959,Sidemen,
-B67,Duda – Bebandem,1,15,,B67-17,Sibetan 2,,2099,2117,Sidemen,
-B67,Duda – Bebandem,1,16,,B67-16,SMK Negeri 1 Bebandem,,2277,2295,Sidemen,
-B67,Duda – Bebandem,1,17,,B67-15,Sibetan 3,,2415,2433,Sidemen,
-B67,Duda – Bebandem,1,18,,sibe,Sibetan,,2573,2591,Sidemen,B51
-B67,Duda – Bebandem,1,19,,B67-14,Pasar Telaga Sibetan,,2736,2754,Sidemen,
-B67,Duda – Bebandem,1,20,,B67-13,Duda 2,,2874,2892,Sidemen,
-B67,Duda – Bebandem,1,21,,B67-12,Banjar Adat Karanganyar,,3007,3025,Sidemen,
-B67,Duda – Bebandem,1,22,,B67-11,Duda 1,,3175,3193,Sidemen,
-B67,Duda – Bebandem,1,23,,B67-10,SD Negeri 2 Duda Timur,,3328,3346,Sidemen,
-B67,Duda – Bebandem,1,24,,x67c,Duda,,3591,3609,Sidemen,
-B67,Duda – Bebandem,1,25,,B67-9,Selat Kelod 2,,3734,3752,Sidemen,
-B67,Duda – Bebandem,1,26,,B67-8,SMA Negeri 1 Selat,,3907,3925,Sidemen,
-B67,Duda – Bebandem,1,27,,B67-7,Jl. Baledan,,4020,4038,Sidemen,
-B67,Duda – Bebandem,1,28,,x67b,Selat Kelod,,4163,4181,Sidemen,
-B67,Duda – Bebandem,1,29,,B67-6,Sidemen 1,,4306,4324,Sidemen,
-B67,Duda – Bebandem,1,30,,B67-5,Sidemen 2,,4449,4467,Sidemen,
-B67,Duda – Bebandem,1,31,,B67-4,Sinduwati,,4572,4590,Sidemen,
-B67,Duda – Bebandem,1,32,,B67-3,Jl. Raya Sangkan Guning-Sidemen 1,,4735,4753,Sidemen,
-B67,Duda – Bebandem,1,33,,B67-2,Jl. Raya Sangkan Guning-Sidemen 2,,4878,4896,Sidemen,
-B67,Duda – Bebandem,1,34,,B67-1,Jl. Raya Sangkan Guning-Sidemen 3,,5021,5039,Sidemen,
-B67,Duda – Bebandem,1,35,,side,Sidemen,,5164,,Sidemen,B40
+B67,Duda – Bebandem,1,4,,B67-25,SMK Nasional Amlapura,,451,469,Sidemen,
+B67,Duda – Bebandem,1,5,,B67-24,SD Negeri 5 Padangkerta,,659,677,Sidemen,
+B67,Duda – Bebandem,1,6,,x67g,Padangkerta,,787,805,Sidemen,B68
+B67,Duda – Bebandem,1,7,,B67-23,SD Negeri 1 Padangkerta,,990,1008,Sidemen,
+B67,Duda – Bebandem,1,8,,B67-22,Budakeling 2,,1098,1116,Sidemen,
+B67,Duda – Bebandem,1,9,,x67f,Budakeling,,1251,1269,Sidemen,
+B67,Duda – Bebandem,1,10,,B67-21,Pasar Budakeling,,1419,1437,Sidemen,
+B67,Duda – Bebandem,1,11,,B67-20,Bebandem 5,,1557,1575,Sidemen,
+B67,Duda – Bebandem,1,12,,B67-19,Bebandem Selatan,,1700,1718,Sidemen,
+B67,Duda – Bebandem,1,13,,bebe,Bebandem,,1863,1881,Sidemen,B51
+B67,Duda – Bebandem,1,14,,B67-18,Sibetan 1,,2021,2039,Sidemen,
+B67,Duda – Bebandem,1,15,,B67-17,Sibetan 2,,2179,2197,Sidemen,
+B67,Duda – Bebandem,1,16,,B67-16,SMK Negeri 1 Bebandem,,2357,2375,Sidemen,
+B67,Duda – Bebandem,1,17,,B67-15,Sibetan 3,,2495,2513,Sidemen,
+B67,Duda – Bebandem,1,18,,sibe,Sibetan,,2653,2671,Sidemen,B51
+B67,Duda – Bebandem,1,19,,B67-14,Pasar Telaga Sibetan,,2816,2834,Sidemen,
+B67,Duda – Bebandem,1,20,,B67-13,Duda 2,,2954,2972,Sidemen,
+B67,Duda – Bebandem,1,21,,B67-12,Banjar Adat Karanganyar,,3087,3105,Sidemen,
+B67,Duda – Bebandem,1,22,,B67-11,Duda 1,,3255,3273,Sidemen,
+B67,Duda – Bebandem,1,23,,B67-10,SD Negeri 2 Duda Timur,,3423,3441,Sidemen,
+B67,Duda – Bebandem,1,24,,x67c,Duda,,3701,3719,Sidemen,
+B67,Duda – Bebandem,1,25,,B67-9,Selat Kelod 2,,3844,3862,Sidemen,
+B67,Duda – Bebandem,1,26,,B67-8,SMA Negeri 1 Selat,,4017,4035,Sidemen,
+B67,Duda – Bebandem,1,27,,B67-7,Jl. Baledan,,4130,4148,Sidemen,
+B67,Duda – Bebandem,1,28,,x67b,Selat Kelod,,4273,4291,Sidemen,
+B67,Duda – Bebandem,1,29,,B67-6,Sidemen 1,,4416,4434,Sidemen,
+B67,Duda – Bebandem,1,30,,B67-5,Sidemen 2,,4559,4577,Sidemen,
+B67,Duda – Bebandem,1,31,,B67-4,Sinduwati,,4682,4700,Sidemen,
+B67,Duda – Bebandem,1,32,,B67-3,Jl. Raya Sangkan Guning-Sidemen 1,,4845,4863,Sidemen,
+B67,Duda – Bebandem,1,33,,B67-2,Jl. Raya Sangkan Guning-Sidemen 2,,4988,5006,Sidemen,
+B67,Duda – Bebandem,1,34,,B67-1,Jl. Raya Sangkan Guning-Sidemen 3,,5131,5149,Sidemen,
+B67,Duda – Bebandem,1,35,,side,Sidemen,,5274,,Sidemen,B40
 B68,Culik – Ababi,0,1,,amed,Amed,K2,0,0,Amlapura,KA B46
 B68,Culik – Ababi,0,2,,B68-1,Jl. I Ketut Natih 5,,140,158,Amlapura,
 B68,Culik – Ababi,0,3,,B68-2,Jl. I Ketut Natih 3,,298,316,Amlapura,
@@ -3563,29 +3565,29 @@ B72,Kubutambahan – Kintamani,0,3,,B72-2,TK MURNI KUSUMA DESA BENGKALA,,428,446
 B72,Kubutambahan – Kintamani,0,4,,B72-3,Jl. Raya Penelokan 7,,621,639,Kintamani,
 B72,Kubutambahan – Kintamani,0,5,,x71b,Pasar Tamblang,,834,852,Kintamani,B71
 B72,Kubutambahan – Kintamani,0,6,,B72-4,Pasar Tamblang 1,,1042,1060,Kintamani,
-B72,Kubutambahan – Kintamani,0,7,,B72-5,SD N 4 PAKISAN,,1290,1308,Kintamani,
-B72,Kubutambahan – Kintamani,0,8,,B72-6,Pasar Tamblang 3,,1463,1481,Kintamani,
-B72,Kubutambahan – Kintamani,0,9,,B72-7,Pasar Tamblang 4,,1671,1689,Kintamani,
-B72,Kubutambahan – Kintamani,0,10,,B72-8,Pasar Tamblang 5,,1879,1897,Kintamani,
-B72,Kubutambahan – Kintamani,0,11,,B72-9,Pasar Tamblang 7,,2087,2105,Kintamani,
-B72,Kubutambahan – Kintamani,0,12,,B72-10,Pasar Tamblang 6,,2295,2313,Kintamani,
-B72,Kubutambahan – Kintamani,0,13,,B72-11,Pasar Tamblang 8,,2503,2521,Kintamani,
-B72,Kubutambahan – Kintamani,0,14,,B72-12,Pasar Tamblang 9,,2711,2729,Kintamani,
-B72,Kubutambahan – Kintamani,0,15,,B72-13,Pasar Tamblang 10,,2919,2937,Kintamani,
-B72,Kubutambahan – Kintamani,0,16,,x72c,Pasar Tambakan,,3127,3145,Kintamani,
-B72,Kubutambahan – Kintamani,0,17,,B72-14,Tangguan,,3375,3393,Kintamani,
-B72,Kubutambahan – Kintamani,0,18,,B72-15,Puskesmas Kintamani I,,3543,3561,Kintamani,
-B72,Kubutambahan – Kintamani,0,19,,B72-16,Jl. Raya Pelaga 1,,3756,3774,Kintamani,
-B72,Kubutambahan – Kintamani,0,20,,B72-17,Jl. Raya Pelaga 2,,3964,3982,Kintamani,
-B72,Kubutambahan – Kintamani,0,21,,B72-18,Jl. Raya Pelaga 3,,4172,4190,Kintamani,
-B72,Kubutambahan – Kintamani,0,22,,B72-19,Jl. Raya Penelokan 9,,4380,4398,Kintamani,
-B72,Kubutambahan – Kintamani,0,23,,B72-20,Jl. Raya Penelokan 10,,4588,4606,Kintamani,
-B72,Kubutambahan – Kintamani,0,24,,B72-21,Jl. Raya Penelokan 11,,4796,4814,Kintamani,
-B72,Kubutambahan – Kintamani,0,25,,x72d,Wiradarma,,5004,5022,Kintamani,
-B72,Kubutambahan – Kintamani,0,26,,x72e,Pasar Kintamani,,5147,5165,Kintamani,B74
-B72,Kubutambahan – Kintamani,0,27,,B72-22,Kertabuana,,5375,5393,Kintamani,
-B72,Kubutambahan – Kintamani,0,28,,B72-23,Pasar Kintamani 2,,5578,5596,Kintamani,
-B72,Kubutambahan – Kintamani,0,29,,kint,Kintamani,,5791,,Kintamani,B37 B73
+B72,Kubutambahan – Kintamani,0,7,,B72-5,SD N 4 PAKISAN,,1305,1323,Kintamani,
+B72,Kubutambahan – Kintamani,0,8,,B72-6,Pasar Tamblang 3,,1503,1521,Kintamani,
+B72,Kubutambahan – Kintamani,0,9,,B72-7,Pasar Tamblang 4,,1711,1729,Kintamani,
+B72,Kubutambahan – Kintamani,0,10,,B72-8,Pasar Tamblang 5,,1919,1937,Kintamani,
+B72,Kubutambahan – Kintamani,0,11,,B72-9,Pasar Tamblang 7,,2127,2145,Kintamani,
+B72,Kubutambahan – Kintamani,0,12,,B72-10,Pasar Tamblang 6,,2335,2353,Kintamani,
+B72,Kubutambahan – Kintamani,0,13,,B72-11,Pasar Tamblang 8,,2543,2561,Kintamani,
+B72,Kubutambahan – Kintamani,0,14,,B72-12,Pasar Tamblang 9,,2751,2769,Kintamani,
+B72,Kubutambahan – Kintamani,0,15,,B72-13,Pasar Tamblang 10,,2959,2977,Kintamani,
+B72,Kubutambahan – Kintamani,0,16,,x72c,Pasar Tambakan,,3167,3185,Kintamani,
+B72,Kubutambahan – Kintamani,0,17,,B72-14,Tangguan,,3415,3433,Kintamani,
+B72,Kubutambahan – Kintamani,0,18,,B72-15,Puskesmas Kintamani I,,3583,3601,Kintamani,
+B72,Kubutambahan – Kintamani,0,19,,B72-16,Jl. Raya Pelaga 1,,3796,3814,Kintamani,
+B72,Kubutambahan – Kintamani,0,20,,B72-17,Jl. Raya Pelaga 2,,4004,4022,Kintamani,
+B72,Kubutambahan – Kintamani,0,21,,B72-18,Jl. Raya Pelaga 3,,4212,4230,Kintamani,
+B72,Kubutambahan – Kintamani,0,22,,B72-19,Jl. Raya Penelokan 9,,4420,4438,Kintamani,
+B72,Kubutambahan – Kintamani,0,23,,B72-20,Jl. Raya Penelokan 10,,4628,4646,Kintamani,
+B72,Kubutambahan – Kintamani,0,24,,B72-21,Jl. Raya Penelokan 11,,4836,4854,Kintamani,
+B72,Kubutambahan – Kintamani,0,25,,x72d,Wiradarma,,5044,5062,Kintamani,
+B72,Kubutambahan – Kintamani,0,26,,x72e,Pasar Kintamani,,5187,5205,Kintamani,B74
+B72,Kubutambahan – Kintamani,0,27,,B72-22,Kertabuana,,5415,5433,Kintamani,
+B72,Kubutambahan – Kintamani,0,28,,B72-23,Pasar Kintamani 2,,5618,5636,Kintamani,
+B72,Kubutambahan – Kintamani,0,29,,kint,Kintamani,,5831,,Kintamani,B37 B73
 B72,Kubutambahan – Kintamani,1,1,,kint,Kintamani,,0,0,Kubutambahan,B37 B73
 B72,Kubutambahan – Kintamani,1,2,,B72-23,Pasar Kintamani 2,,195,213,Kubutambahan,
 B72,Kubutambahan – Kintamani,1,3,,B72-22,Kertabuana,,398,416,Kubutambahan,
@@ -3608,13 +3610,13 @@ B72,Kubutambahan – Kintamani,1,19,,B72-9,Pasar Tamblang 7,,3686,3704,Kubutamba
 B72,Kubutambahan – Kintamani,1,20,,B72-8,Pasar Tamblang 5,,3894,3912,Kubutambahan,
 B72,Kubutambahan – Kintamani,1,21,,B72-7,Pasar Tamblang 4,,4102,4120,Kubutambahan,
 B72,Kubutambahan – Kintamani,1,22,,B72-6,Pasar Tamblang 3,,4310,4328,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,23,,B72-5,SD N 4 PAKISAN,,4483,4501,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,24,,B72-4,Pasar Tamblang 1,,4731,4749,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,25,,x71b,Pasar Tamblang,,4939,4957,Kubutambahan,B71
-B72,Kubutambahan – Kintamani,1,26,,B72-3,Jl. Raya Penelokan 7,,5152,5170,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,27,,B72-2,TK MURNI KUSUMA DESA BENGKALA,,5345,5363,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,28,,B72-1,Jl. Raya Penelokan 2,,5578,5596,Kubutambahan,
-B72,Kubutambahan – Kintamani,1,29,,kubu,Kubutambahan,H1,5791,,Kubutambahan,KA BL B59 B71
+B72,Kubutambahan – Kintamani,1,23,,B72-5,SD N 4 PAKISAN,,4508,4526,Kubutambahan,
+B72,Kubutambahan – Kintamani,1,24,,B72-4,Pasar Tamblang 1,,4771,4789,Kubutambahan,
+B72,Kubutambahan – Kintamani,1,25,,x71b,Pasar Tamblang,,4979,4997,Kubutambahan,B71
+B72,Kubutambahan – Kintamani,1,26,,B72-3,Jl. Raya Penelokan 7,,5192,5210,Kubutambahan,
+B72,Kubutambahan – Kintamani,1,27,,B72-2,TK MURNI KUSUMA DESA BENGKALA,,5385,5403,Kubutambahan,
+B72,Kubutambahan – Kintamani,1,28,,B72-1,Jl. Raya Penelokan 2,,5618,5636,Kubutambahan,
+B72,Kubutambahan – Kintamani,1,29,,kubu,Kubutambahan,H1,5831,,Kubutambahan,KA BL B59 B71
 B73,Danau Batur,0,1,,kint,Kintamani,,0,0,Songan B,B37 B72
 B73,Danau Batur,0,2,,B73-1,Kintamani 1,,170,188,Songan B,
 B73,Danau Batur,0,3,,B73-2,Kintamani 2,,358,376,Songan B,B74

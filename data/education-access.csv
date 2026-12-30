@@ -1,7 +1,7 @@
 ﻿npsn,school,nearest_stop_id,nearest_stop,straight_line_m,within_400m,within_800m,url
 50100269,SMP MUHAMMADIYAH 2 SINGARAJA,B63-12,Kaliuntu,594.1,0,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100269
 50100270,SMP MUTIARA SINGARAJA,B31-3,Beratan,259.9,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100270
-50100274,SMP KATOLIK SANTO PAULUS,B63-12,Kaliuntu,294.2,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100274
+50100274,SMP KATOLIK SANTO PAULUS,B32-1,SD Negeri 4 Banyuasri,269.7,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100274
 50100303,SMP NEGERI 3 SINGARAJA,B31-8,Clandy's,98.6,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50100303
 50100336,SMP NEGERI 6 SINGARAJA,smp6,SMPN 6 Singaraja,42.5,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50100336
 50100410,SMAS DWIJENDRA SINGARAJA,paket,Paket Agung Selatan,444.9,0,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50100410
@@ -9,7 +9,7 @@
 50100816,SMP NEGERI 2 NEGARA,x83c,Loloan Barat,357.7,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50100816
 50100820,SMP NEGERI 1 NEGARA,neg3,Jembrana,221.3,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100820
 50100843,SMA Negeri 1 Negara,B84-8,Ngurah Rai 3,222.7,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50100843
-50100845,SMA Negeri 1 Melaya,smmel,SMAN 1 Melaya,503.0,0,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100845
+50100845,SMA Negeri 1 Melaya,smmel,SMAN 1 Melaya,98.7,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50100845
 50101137,SMP NEGERI 2 TABANAN,tbs,Gerokgak Tabanan,250.0,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50101137
 50101141,SMP NEGERI 3 TABANAN,smp3,SMPN 3 Tabanan,17.5,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50101141
 50101144,SMP NEGERI 4 TABANAN,tunjuk,Tunjuk,17.1,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50101144
@@ -61,7 +61,7 @@
 50103427,SMP NEGERI 3 KEDIRI,ked3,Kediri Selatan,188.4,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103427
 50103432,SMP NEGERI 4 KEDIRI,ked4,SMPN 4 Kediri,16.0,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103432
 50103435,SMP NEGERI 5 TABANAN,tab5,SMPN 5 Tabanan,8.5,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50103435
-50103613,SMP NEGERI 3 UBUD,smpu,SMPN 3 Ubud,210.5,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103613
+50103613,SMP NEGERI 3 UBUD,smpu,Simpang SMPN 3 Ubud,210.5,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103613
 50103637,SMKS PGRI 5 DENPASAR,ratna,Ratna – SMKN 5,243.8,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103637
 50103638,SMKN 5 DENPASAR,ratna,Ratna – SMKN 5,110.3,1,1,https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/50103638
 50103742,SMP NEGERI 4 BATURITI,pacun,Pacung,184.2,1,1,https://referensi.data.kemendikdasmen.go.id/tabs.php?npsn=50103742
