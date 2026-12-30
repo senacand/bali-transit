@@ -663,7 +663,7 @@ html[lang=id] .options [data-action=stops]{font-size:.77rem}
 .stationServices .roundel{width:31px;height:31px;border-width:2.5px;font-size:.68rem}
 .stationServices .roundel b{font-size:.6rem}
 .scheduleLine{position:relative;padding:12px 19px 13px;border-bottom:1px solid #e8edf5}
-.scheduleLine:has(.departRow:hover){background:#f5f9ff}
+.scheduleLine:hover,.scheduleLine:has(button:focus-visible){background:#f5f9ff}
 .scheduleLine .departRow{padding:0;gap:9px;background:transparent}
 .scheduleLine .boardTowards{display:block;color:#415673;font-size:.8rem;font-weight:490;margin-top:6px}
 .scheduleLine .upcoming{display:flex;flex-direction:row;align-items:center;gap:4px;margin-left:auto;max-width:90px}
