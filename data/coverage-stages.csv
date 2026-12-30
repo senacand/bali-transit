@@ -1,0 +1,4 @@
+﻿stage,stops,metro,regional,bus,boat,population,rail_800m,combined_reach,combined_percent
+Initial,1135,10,10,64,2,4553409,1406709,1985652,43.61
+Expanded rail network,1146,13,12,64,2,4553409,1555369,2053610,45.1
+Final network,1760,13,12,98,2,4553409,1575408,2475569,54.37

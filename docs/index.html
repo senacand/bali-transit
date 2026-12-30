@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Explore a fictional island-wide metro, regional rail, bus and ferry system in Bali. Plan trips, follow simulated services and explore the data behind the network.">
+<title>Bali Transit · Interactive network concept</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="map" tabindex="0" aria-label="Interactive map of Bali. Use the arrow keys to pan, plus and minus to zoom, Home for the whole island, Enter to drop a pin.">
+<canvas id="geo"></canvas><canvas id="vehicles"></canvas>
+</main>
+<div id="hint" hidden></div>
+<div id="tools">
+  <button class="floating tool" data-action="regions" id="regionBtn" title="Zoom to a region"><i data-icon="MapPin"></i><span id="regionName">South Bali</span><i data-icon="ChevronDown" data-size="15"></i></button>
+  <button class="floating tool" data-action="layers" id="layersBtn" title="Map layers"><i data-icon="Layers"></i><span>Layers</span><i data-icon="ChevronDown" data-size="15"></i></button>
+  <button class="floating tool" data-action="diagram" id="diagramBtn" title="Rail diagram"><i data-icon="Waypoints"></i><span>Diagram</span></button>
+  <button class="floating tool langSwitch" id="langBtn" data-action="language" title="English / Bahasa Indonesia" aria-label="English / Bahasa Indonesia"><i data-icon="Globe" data-size="17"></i><span>EN</span></button>
+</div>
+<div id="sim" class="floating">
+  <button class="timeButton" id="play" data-action="play" aria-label="Pause simulation" title="Pause simulation"><i data-icon="Pause"></i></button>
+  <button class="simFace" data-action="clock" aria-label="Simulation clock and time settings"><span class="simTitle"><b></b>Simulation</span><span class="timeRead"><time id="time">––:––</time><small> WITA</small></span></button>
+  <button class="speed" data-action="clock" aria-label="Change simulation speed"><span id="rate">1×</span><i data-icon="ChevronDown" data-size="14"></i></button>
+</div>
+<div id="replay" class="floating" hidden></div>
+<div id="zoom">
+  <button class="floating square" data-action="fit" aria-label="Fit to map" title="Fit selection or network"><i data-icon="Scan"></i></button>
+  <button class="floating square" data-action="locate" aria-label="Use my location" title="Use my location"><i data-icon="LocateFixed"></i></button>
+  <div class="floating zoomGroup">
+    <button class="square" data-action="plus" aria-label="Zoom in" title="Zoom in"><i data-icon="Plus" data-size="22"></i></button>
+    <button class="square" data-action="minus" aria-label="Zoom out" title="Zoom out"><i data-icon="Minus" data-size="22"></i></button>
+  </div>
+</div>
+<button id="overview" class="floating" data-action="overview"><canvas id="mini"></canvas><span><i data-icon="Expand" data-size="14"></i><span id="miniText">All Bali</span></span></button>
+<div id="legend" class="floating" hidden></div>
+<div id="credit"><span id="scale"></span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><button data-action="credits" aria-label="Map sources">Map data</button></div>
+<div id="mobileSearch" class="floating">
+  <button data-action="home" aria-label="Open network"><img src="icon.svg" alt=""></button>
+  <button class="fakeSearch" data-action="mobileSearch">Search Bali Transit</button>
+  <button class="langSwitch" data-action="language" title="English / Bahasa Indonesia" aria-label="English / Bahasa Indonesia"><span>EN</span></button>
+  <button data-action="directions" aria-label="Directions"><i data-icon="Directions" data-size="31"></i></button>
+</div>
+<aside id="panel" aria-label="Bali Transit explorer">
+  <button id="grip" aria-label="Expand or collapse panel" data-action="grip"><span></span></button>
+  <div id="panelBody"></div>
+</aside>
+<button id="slide" class="floating" data-action="collapse" aria-label="Collapse sidebar" title="Collapse sidebar"><i data-icon="ChevronLeft" data-size="17"></i></button>
+<button id="reopen" class="floating tool" data-action="collapse"><img src="icon.svg" alt="">Bali Transit<i data-icon="ChevronRight" data-size="16"></i></button>
+<div id="popover" class="floating" hidden></div>
+<div id="overlay" hidden><div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div></div>
+<dialog id="diagram" aria-label="Rail diagram"></dialog>
+<div id="toast" role="status" hidden></div>
+<div id="loadError" role="alert" hidden>Street data needs a current browser with gzip support. Please try an updated version of Chrome, Edge, Firefox or Safari.</div>
+<noscript>Turn on JavaScript to explore this map.</noscript>
+<script src="icons.js"></script>
+<script src="net.js"></script>
+<script src="coast.js"></script>
+<script src="arterials.js"></script>
+<script src="green.js"></script>
+<script src="streets.js"></script>
+<script src="reliefDef.js"></script>
+<script src="districtInfo.js"></script>
+<script src="districts.js"></script>
+<script src="roadnames.js"></script>
+<script src="interest.js"></script>
+<script src="villages.js"></script>
+<script src="placenames.js"></script>
+<script src="popdef.js"></script>
+<script src="popgrid.js"></script>
+<script src="walkgraph.js"></script>
+<script src="walk.js"></script>
+<script src="transit.js"></script>
+<script src="articlesID.js"></script>
+<script src="lineCopyID.js"></script>
+<script src="locale.js"></script>
+<script src="map.js"></script>
+<script src="research.js"></script>
+<script src="schematic.js"></script>
+<script src="metroPdf.js"></script>
+<script src="diagram.js"></script>
+<script src="app.js"></script>
+</body></html>

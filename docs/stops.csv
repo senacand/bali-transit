@@ -1,0 +1,1761 @@
+﻿id,proposed_stop,latitude,longitude,lines,station_codes,status
+dps,Bandara I Gusti Ngurah Rai,-8.741998,115.163896,BA PK UB B01 B25,BA01 PK18 UB01,Fictional
+tuban,Tuban,-8.737297,115.173996,BA B20 B62,BA02,Fictional
+rayakuta,Raya Kuta,-8.729503,115.177702,BA B20 B62,BA03,Fictional
+dewa,Dewa Ruci,-8.721998,115.181998,BA TB B20 B62,BA04 TB03,Fictional
+spk,Sentral Parkir Kuta,-8.713101,115.180999,BA TK UB B02 B03,BA05 TK17 UB02,Fictional
+sun,Simpang Imam Bonjol,-8.704096,115.182598,BA TK B11,BA06 TK16,Fictional
+imam,Imam Bonjol,-8.695497,115.187302,BA,BA07,Fictional
+pemo,Pemogan,-8.6916,115.195704,BA DB UB B17,BA08 DB10 UB03,Fictional
+pedung,Pedungan,-8.690497,115.204396,BA B17,BA09,Fictional
+prima,Prima Medika,-8.684096,115.207902,BA B11,BA10,Fictional
+sang,Sanglah,-8.676203,115.211998,BA BN B11 B17,BA11 BN15,Fictional
+sudir,Udayana Sudirman,-8.672098,115.218401,BA LD SS B16,BA12 LD10 SS09,Fictional
+dauh,Dauh Puri,-8.663996,115.218102,BA,BA13,Fictional
+pup,Puputan Badung,-8.656401,115.217402,BA SN EG ES BT TG B13 B15,BA14 SN15 EG11 ES07 BT01 TG07,Fictional
+satria,Satria,-8.649602,115.217502,BA B13,BA15,Fictional
+wang,Wangaya,-8.6434,115.216004,BA B13,BA16,Fictional
+gatsu,Dharma Negara,-8.636401,115.213197,BA LD B13,BA17 LD02,Fictional
+pgu,Peguyangan,-8.625398,115.213996,BA LU B13 B64 B94,BA18 LU09,Fictional
+pgu2,Peguyangan Kaja,-8.614096,115.215304,BA B13,BA19,Fictional
+anta,Antasura,-8.604801,115.220599,BA B12 B64 B94,BA20,Fictional
+per,Pererenan,-8.644503,115.12,SN B05 B93,SN05,Fictional
+cgu,Canggu,-8.652098,115.133197,SN LU B05 B06,SN06 LU01,Fictional
+bra,Berawa,-8.6583,115.145604,SN PK B05,SN07 PK05,Fictional
+umal,Umalas,-8.658201,115.156303,SN B04,SN08,Fictional
+kero,Kerobokan,-8.662297,115.167302,SN TK B04,SN09 TK12,Fictional
+sari,Sari Winangun,-8.658101,115.181599,SN DB B08,SN10 DB06,Fictional
+pad,Padangsambian,-8.655497,115.190899,SN LD B08,SN11 LD13,Fictional
+mahen,Mahendradatta,-8.656103,115.198901,SN B08 B10,SN12,Fictional
+pemec,Pemecutan,-8.656103,115.205604,SN B10,SN13,Fictional
+pasar,Pasar Badung,-8.656401,115.212198,SN BN UB B10 B11,SN14 BN12 UB05,Fictional
+kren,Kreneng,-8.655497,115.224096,SN SD B12,SN16 SD08,Fictional
+sumerta,Sumerta,-8.657703,115.232997,SN LD,SN17 LD08,Fictional
+hayam,Hayam Wuruk,-8.662495,115.238601,SN,SN18,Fictional
+ren,Renon,-8.670298,115.234596,SN SD B15,SN19 SD11,Fictional
+ren2,Renon Timur,-8.671103,115.244396,SN,SN20,Fictional
+hang,Hang Tuah,-8.671004,115.251998,SN SM,SN21 SM08,Fictional
+san,Pelabuhan Sanur,-8.670524,115.261762,SN PG NP NL B14 B18,SN22 PG01 NP01 NL01,Fictional
+sindhu,Sindhu,-8.68245,115.262389,SN B15 B18,SN23,Fictional
+sanur,Sanur,-8.691004,115.263097,SN SS B18,SN24 SS14,Fictional
+sanuk,Semawang,-8.700904,115.262498,SN B18,SN25,Fictional
+merta,Mertasari,-8.707297,115.253697,SN SD B18 B19,SN26 SD18,Fictional
+dal,Dalung,-8.620199,115.168501,PK TK B07,PK01 TK08,Fictional
+padon,Padonan,-8.632297,115.158401,PK B07,PK02,Fictional
+tibu,Tibubeneng,-8.642902,115.1501,PK LU B07 B08,PK03 LU03,Fictional
+beri,Pasar Berawa,-8.650398,115.148501,PK B08,PK04,Fictional
+kayup,Kayu Putih,-8.6666,115.147502,PK,PK06,Fictional
+belig,Batu Belig,-8.673499,115.1495,PK B04,PK07,Fictional
+peti,Petitenget,-8.678996,115.154696,PK SS B04,PK08 SS01,Fictional
+semin,Seminyak,-8.684096,115.158901,PK SS B03 B04,PK09 SS02,Fictional
+dhyana,Dhyana Pura,-8.69,115.163097,PK B03,PK10,Fictional
+double,Arjuna,-8.697297,115.164896,PK B03 B04,PK11,Fictional
+legi,Legian,-8.704403,115.167203,PK B01 B03,PK12,Fictional
+melasti,Melasti,-8.710597,115.1703,PK B01 B03,PK13,Fictional
+beach,Pantai Kuta,-8.716998,115.1705,PK TK B01 B02,PK14 TK19,Fictional
+artk,Pasar Seni Kuta,-8.724204,115.170699,PK TB B01 B02,PK15 TB01,Fictional
+kart,Kartika Plaza,-8.730099,115.168102,PK B01,PK16,Fictional
+jerman,Pantai Jerman,-8.735796,115.165504,PK B01,PK17,Fictional
+kelan,Kelan,-8.753002,115.171499,PK B20,PK19,Fictional
+kedo,Kedonganan,-8.761401,115.175904,PK B20 B62,PK20,Fictional
+jimba,Jimbaran,-8.7717,115.175704,PK B20 B21 B96,PK21,Fictional
+simp,Simpang Udayana,-8.782396,115.178901,PK BN B21 B56,PK22 BN28,Fictional
+rsu,RS Udayana,-8.789503,115.177302,PK BN B21,PK23 BN29,Fictional
+jim,Udayana Jimbaran,-8.797297,115.171798,PK BN B21 B22,PK24 BN30,Fictional
+pnb,Politeknik Negeri Bali,-8.798499,115.162897,PK BN B21 B22 B23 B96,PK25 BN31,Fictional
+gwk,GWK,-8.807098,115.162198,PK B21 B22 B96,PK26,Fictional
+ung,Ungasan,-8.816899,115.158102,PK B22 B23 B96,PK27,Fictional
+meng,Mengwi,-8.56,115.168302,BN TK EG ES BG TG B47 B48 B88 B89,BN01 TK05 EG09 ES05 BG01 TG04,Fictional
+bring,Bringkit,-8.563698,115.173597,BN B45 B88 B89,BN02,Fictional
+kapal,Kapal,-8.573002,115.1798,BN B09,BN03,Fictional
+rska,RSUD Mangusada,-8.578996,115.183697,BN,BN04,Fictional
+luk,Lukluk,-8.5917,115.186503,BN B09,BN05,Fictional
+semp,Sempidi,-8.600497,115.186203,BN DB TG B09 B53,BN06 DB01 TG05,Fictional
+kargo,Kargo,-8.613698,115.193097,BN B64,BN07,Fictional
+ubka,Ubung Kaja,-8.622803,115.199001,BN B07 B64,BN08,Fictional
+ubung,Ubung,-8.635199,115.206004,BN LD LU EG ES TG B13 B94,BN09 LD01 LU07 EG10 ES06 TG06,Fictional
+pka,Pemecutan Kaja,-8.644096,115.209101,BN B94,BN10,Fictional
+sut,Sutomo,-8.650398,115.2097,BN,BN11,Fictional
+tegal,Tegal,-8.662902,115.208102,BN B10 B11,BN13,Fictional
+teuku,Teuku Umar,-8.671799,115.209101,BN LD SS B95,BN14 LD11 SS07,Fictional
+sese1,Sesetan Utara,-8.683499,115.215604,BN,BN16,Fictional
+sese,Sesetan,-8.691998,115.218302,BN B17,BN17,Fictional
+sese2,Sesetan Kelod,-8.702505,115.2197,BN B17,BN18,Fictional
+suw,Pesanggaran,-8.714702,115.216703,BN TB B17 B19 B62,BN19 TB07,Fictional
+benua,Pelabuhan Benoa,-8.741103,115.211199,BN,BN20,Fictional
+tanj,Tanjung Benoa,-8.757803,115.2201,BN B24,BN21,Fictional
+prat,Pratama,-8.772803,115.222498,BN B24,BN22,Fictional
+samu,Samuh,-8.783002,115.223497,BN B24,BN23,Fictional
+nusa,Nusa Dua,-8.792396,115.226503,BN B23 B24 B25 B97,BN24,Fictional
+bual,Bualu,-8.793101,115.215904,BN B24 B25 B97,BN25,Fictional
+mumb,Mumbul,-8.786103,115.202598,BN B25 B56 B97,BN26,Fictional
+tama,Taman Griya,-8.784503,115.188202,BN B56,BN27,Fictional
+nangka,Nangka,-8.635796,115.223597,LD B12,LD03,Fictional
+living,Tonja Selatan,-8.635696,115.231599,LD,LD04,Fictional
+gattim,Gatot Subroto Timur,-8.635904,115.242198,LD SD B14,LD05 SD02,Fictional
+kes,Kesiman,-8.646004,115.244696,LD SD B14,LD06 SD05,Fictional
+artcen,Taman Werdhi Budaya,-8.651302,115.237103,LD,LD07,Fictional
+niti,Niti Mandala,-8.665904,115.228102,LD SD B15,LD09 SD10,Fictional
+monang,Monang Maning,-8.667098,115.1999,LD SS UB B10,LD12 SS06 UB04,Fictional
+gun,Gunung Agung,-8.645597,115.190599,LD,LD14,Fictional
+gatbar,Gatot Subroto Barat,-8.636203,115.192698,LD,LD15,Fictional
+pesi,Pesiapan,-8.535298,115.113197,TK EG JM TG B26 B47 B85 B87,TK01 EG07 JM16 TG01,Fictional
+tab,Tabanan,-8.540099,115.123497,TK EG JM TG B26 B28 B48 B85 B87 B93,TK02 EG08 JM17 TG02,Fictional
+ked,Kediri,-8.553996,115.139401,SN TK TG B06 B26 B93,SN01 TK03 TG03,Fictional
+abian,Abian Tuwung,-8.56,115.151998,TK,TK04,Fictional
+buduk,Buduk,-8.5867,115.165104,TK B09,TK06,Fictional
+dalam,Dalung Utara,-8.603897,115.164096,TK B09,TK07,Fictional
+dalg,Pasar Dalung,-8.629901,115.173697,TK LU B07,TK09 LU05,Fictional
+kaja,Kerobokan Kaja,-8.638002,115.172498,TK B07 B08,TK10,Fictional
+keng,Kerobokan Tengah,-8.650696,115.1698,TK,TK11,Fictional
+taman,Taman Sari,-8.672297,115.165604,TK B95,TK13,Fictional
+saras,Dewi Saraswati,-8.683499,115.172198,TK SS B04,TK14 SS03,Fictional
+nakula,Nakula,-8.697297,115.174096,TK,TK15,Fictional
+galeri,Griya Kuta,-8.713002,115.176703,TK B03,TK18,Fictional
+penat,Penatih,-8.623897,115.2404,SD LU B14 B36 B89,SD01 LU12,Fictional
+kalang,Tohpati,-8.636799,115.254296,SD B14,SD03,Fictional
+kerta,Kertalangu,-8.643101,115.249201,SD B14,SD04,Fictional
+arts,WR Supratman,-8.648599,115.233697,SD B12,SD06,Fictional
+kam,Kamboja,-8.651899,115.224496,SD BT UB TG B12 B13,SD07 BT02 UB06 TG08,Fictional
+bali,Kapten Agung,-8.662098,115.224296,SD B15,SD09,Fictional
+pan,Panjer,-8.680904,115.232997,SD SS B15 B16 B62,SD12 SS10,Fictional
+tukad,Tukad Badung,-8.687604,115.226803,SD SS B16,SD13 SS11,Fictional
+paker,Tukad Pakerisan,-8.695298,115.226603,SD B16,SD14,Fictional
+sida,Sidakarya,-8.704204,115.228601,SD TB B16 B19 B62,SD15 TB08,Fictional
+petas,Kerta Petasikan,-8.709204,115.238501,SD B16 B19,SD16,Fictional
+rsbm,Bali Mandara,-8.704096,115.248701,SD SM B16 B19,SD17 SM11,Fictional
+pasark,Pasar Kuta,-8.723897,115.176903,TB B02 B20,TB02,Fictional
+kilap,Tanah Kilap,-8.721998,115.190799,TB B62,TB04,Fictional
+kep,Kepaon,-8.718599,115.201099,TB DB B17 B62,TB05 DB12,Fictional
+praja,Praja Raksaka,-8.715904,115.209001,TB B17,TB06,Fictional
+dalb,Dalung Timur,-8.613499,115.183597,DB B09,DB02,Fictional
+tunas,Tunas Daud,-8.625398,115.185404,DB B07,DB03,Fictional
+padka,Padangsambian Kaja,-8.634096,115.185604,DB LU B07,DB04 LU06,Fictional
+gunc,Gunung Catur,-8.645597,115.182997,DB B08,DB05,Fictional
+tehar,Tegal Harum,-8.666203,115.190599,DB SS B08 B10,DB07 SS05,Fictional
+mar,Teuku Umar Barat,-8.673201,115.185504,DB SS B10,DB08 SS04,Fictional
+sop,Gunung Soputan,-8.683002,115.1898,DB B11 B95,DB09,Fictional
+pemog,Pemogan Selatan,-8.704403,115.198401,DB B17,DB11,Fictional
+suka2,Sukawati,-8.598897,115.282498,SM BT TG B35 B49 B54,SM01 BT05 TG11,Fictional
+cel,Celuk,-8.600298,115.269401,SM B36,SM02,Fictional
+gwang,Guwang,-8.612089,115.267239,SM B36 B54,SM03,Fictional
+batuk,Batubulan Kangin,-8.621998,115.266403,SM B36 B54,SM04,Fictional
+batu,Batubulan,-8.631203,115.2601,SM LU BT UB TG B36 B54,SM05 LU14 BT03 UB07 TG09,Fictional
+titi,Titi Banda,-8.647297,115.257103,SM B14,SM06,Fictional
+galak,Padang Galak,-8.657703,115.254796,SM PG B14,SM07 PG02,Fictional
+kesa,Kesari,-8.683201,115.250899,SM B15,SM09,Fictional
+kauh,Sanur Kauh,-8.693698,115.2503,SM SS,SM10 SS13,Fictional
+gili,Gilimanuk,-8.162495,114.436603,EG PU JM B44 B57 B82,EG01 PU01 JM01,Fictional
+mela,Melaya,-8.268797,114.497203,EG JM B57 B82,EG02 JM03,Fictional
+neg,Negara,-8.359702,114.625104,EG JM B29 B30 B57 B83 B84,EG03 JM07,Fictional
+mend,Mendoyo,-8.372902,114.6902,EG JM B29 B84,EG04 JM09,Fictional
+peku,Pekutatan,-8.42,114.864995,EG JM B29,EG05 JM12,Fictional
+baj,Bajera,-8.503201,115.026503,EG JM B61 B86,EG06 JM14,Fictional
+sing,Singaraja,-8.111103,115.0895,ES PU KA BL B31 B63,ES01 PU10 KA01 BL10,Fictional
+undi,Undiksha,-8.118698,115.088302,SK ES BL B31 B32,SK05 ES02 BL09,Fictional
+suka,Sukasada,-8.1467,115.105504,SK ES B27 B31 B76,SK07 ES03,Fictional
+luw,Luwus,-8.400796,115.196303,ES B27 B88,ES04,Fictional
+smkb,SMK Batubulan,-8.608535,115.258747,BT UB TG B36,BT04 UB08 TG10,Fictional
+blah,Blahbatuh,-8.570199,115.296803,BT TG B35 B55,BT06 TG12,Fictional
+gian,Gianyar,-8.542703,115.325104,BT BG TG PG B35 B50 B55 B58 B91 B92,BT07 BG06 TG13 PG11,Fictional
+banja,Banjarangkan,-8.53962,115.373551,BT B55 B92,BT08,Fictional
+klung,Semarapura,-8.541501,115.401998,BT B39 B40 B55 B66 B92,BT09,Fictional
+kus,Kusamba,-8.559204,115.452598,BT B39 B55,BT10,Fictional
+bai,Padangbai,-8.5316,115.508002,BT B69,BT11,Fictional
+mangg,Manggis,-8.501835,115.516122,BT B69,BT12,Fictional
+candi,Candidasa,-8.507604,115.564796,BT B69,BT13,Fictional
+bugb,Bugbug,-8.491004,115.589419,BT B41 B69,BT14,Fictional
+amla,Amlapura,-8.449304,115.613597,BT KA B41 B51 B67 B68,BT15 KA15,Fictional
+klamp,Sumberklampok,-8.174801,114.482398,PU B44,PU02,Fictional
+goris,Goris,-8.143996,114.589101,PU B44,PU03,Fictional
+pemu,Pemuteran,-8.149901,114.649401,PU B44 B80,PU04,Fictional
+grok,Gerokgak,-8.195696,114.792897,PU B79 B80,PU05,Fictional
+seri,Seririt,-8.193002,114.933397,PU BL B33 B61 B78 B79 B81,PU07 BL01,Fictional
+lov,Lovina,-8.164096,115.026303,SK PU BL B63 B78,SK01 PU08 BL05,Fictional
+banyu,Banyuasri,-8.115904,115.079301,PU BL B32 B63 B76,PU09 BL08,Fictional
+pena,Penarukan,-8.092098,115.1201,SK KA BL B31 B32 B75,SK11 KA02 BL12,Fictional
+kubu,Kubutambahan,-8.080199,115.174496,KA BL B59 B71 B72,KA03 BL16,Fictional
+air,Air Sanih,-8.096401,115.255304,KA,KA04,Fictional
+bon,Bondalem,-8.117495,115.313996,KA,KA05,Fictional
+teja,Tejakula,-8.125796,115.342498,KA B70,KA06,Fictional
+temb,Tembok,-8.156998,115.43248,KA B70,KA08,Fictional
+tian,Tianyar,-8.195398,115.467502,KA B52 B70,KA09,Fictional
+kubu2,Kubu,-8.255904,115.537666,KA B52,KA10,Fictional
+tula,Tulamben,-8.277803,115.592797,KA B46 B52,KA11,Fictional
+amed,Amed,-8.338499,115.642098,KA B46 B68,KA12,Fictional
+abang,Abang,-8.393101,115.602997,KA B68,KA14,Fictional
+singa,Singapadu,-8.579503,115.257702,UB B49 B53,UB09,Fictional
+lodu,Lodtunduh,-8.548996,115.260999,UB B34 B49,UB10,Fictional
+mas,Mas,-8.540597,115.271399,UB B34,UB11,Fictional
+forest,Wanara Wana,-8.520506,115.259092,UB B34,UB12,Fictional
+ubud,Ubud,-8.509204,115.263797,UB BG UL B34 B38 B60 B90,UB13 BG04 UL05,Fictional
+teg,Tegallalang,-8.447495,115.281499,UB B38 B74 B90,UB14,Fictional
+abian2,Abiansemal,-8.536103,115.216503,BG B45,BG02,Fictional
+sayan,Sayan,-8.518002,115.239101,BG UL B34 B49,BG03 UL03,Fictional
+peli,Peliatan,-8.517703,115.2703,BG UL B34 B38,BG05 UL06,Fictional
+teme,Temesi,-8.523599,115.343996,BG,BG07,Fictional
+bang,Bangli,-8.454602,115.356303,BG B37 B50 B65,BG08,Fictional
+banj,Banjar,-8.199304,114.962498,BL B33 B78,BL02,Fictional
+dench,Dencarik,-8.186193,114.977648,BL B78,BL03,Fictional
+kalias,Kaliasem,-8.175099,115.0103,BL B78,BL04,Fictional
+antu,Anturan,-8.151004,115.048701,SK BL B63,SK03 BL06,Fictional
+tukad2,Tukadmungga,-8.136302,115.061798,BL B63,BL07,Fictional
+banyun,Banyuning,-8.109901,115.106303,BL B31 B32,BL11,Fictional
+giri,Giri Emas,-8.083797,115.143497,BL,BL14,Fictional
+bungku,Bungkulan,-8.080696,115.157502,BL B59,BL15,Fictional
+sumb,Gilimanuk Selatan,-8.195398,114.444596,JM B57 B82,JM02,Fictional
+cand,Candikusuma,-8.315597,114.527402,JM B57,JM04,Fictional
+baliw,Banyubiru,-8.342297,114.565304,JM B57,JM05,Fictional
+nega2,Negara Barat,-8.358996,114.610899,JM B57,JM06,Fictional
+neg3,Jembrana,-8.359503,114.638401,JM B29 B30 B84,JM08,Fictional
+yeh,Yehembang,-8.392703,114.753497,JM B29,JM10,Fictional
+mede,Medewi,-8.414204,114.808501,JM B29,JM11,Fictional
+selem,Suraberata,-8.494702,114.965504,JM B61,JM13,Fictional
+kram,Kerambitan,-8.529204,115.0701,JM B86,JM15,Fictional
+nyuh,Banjar Nyuh,-8.679837,115.487847,NP B42 B98,NP02,Fictional
+jung,Jungutbatu,-8.673101,115.447166,NL B43,NL02,Fictional
+wama,Wana Segara,-8.739638,115.166213,B01,,Fictional
+lippo,Kartika Plaza Selatan,-8.73481,115.166149,B01,,Fictional
+water,Taman Air Kuta,-8.728119,115.169319,B01,,Fictional
+hard,Bakung Sari,-8.721175,115.169637,B01,,Fictional
+bwalk,Pantai Kuta Utara,-8.714512,115.169637,B01,,Fictional
+benes,Benesari,-8.710244,115.168674,B01,,Fictional
+padma,Padma,-8.707477,115.168483,B01,,Fictional
+gela,Patih Jelantik,-8.716528,115.175404,B02,,Fictional
+mem,Monumen Panca Benua,-8.717288,115.174387,B02,,Fictional
+pop2,Gang Poppies II,-8.716781,115.172389,B02,,Fictional
+popp,Gang Poppies I,-8.720642,115.172116,B02,,Fictional
+peram,Legian Selatan,-8.720976,115.17505,B02,,Fictional
+jel,Patih Jelantik Barat,-8.711881,115.174441,B03,,Fictional
+legpas,Pasar Legian,-8.705877,115.171653,B03,,Fictional
+work,Werkudara,-8.700913,115.166412,B03,,Fictional
+66b,Pantai Arjuna,-8.694864,115.161835,B03,,Fictional
+cam,Camplung Tanduk,-8.691474,115.16376,B03,,Fictional
+dhyw,Seminyak Kelod,-8.689385,115.160372,B03,,Fictional
+bint,Bintang,-8.695244,115.16832,B04,,Fictional
+semy,Raya Seminyak,-8.687414,115.167275,B04,,Fictional
+mer,Mertanadi,-8.680253,115.16743,B04,,Fictional
+sq,Kayu Aya,-8.683843,115.157266,B04,,Fictional
+kayu,Pasar Petitenget,-8.67415,115.158492,B04,,Fictional
+cclub,Pantai Berawa,-8.662188,115.14297,B05,,Fictional
+nelay,Nelayan,-8.659069,115.135931,B05,,Fictional
+batub,Pantai Batu Bolong,-8.656745,115.131317,B05,,Fictional
+eco,Pantai Batu Mejan,-8.654421,115.125813,B05,,Fictional
+pers,Pererenan Utara,-8.636166,115.12653,B05,,Fictional
+munggu,Munggu,-8.628725,115.125995,SN B05 B06,SN03,Fictional
+bany,Batu Bolong Utara,-8.638671,115.138065,LU B06,LU02,Fictional
+seseh,Seseh,-8.639665,115.114641,SN B06,SN04,Fictional
+cema,Cemagi,-8.634349,115.105931,B06,,Fictional
+nuan,Nuanu,-8.620787,115.100627,B06,,Fictional
+tanah,Tanah Lot,-8.618119,115.088383,B06,,Fictional
+berab,Beraban,-8.600624,115.09238,B06,,Fictional
+pandak,Pandak Gede,-8.579801,115.111471,B06 B47,,Fictional
+smkng,SMK Ngurah Rai,-8.640434,115.152461,B07,,Fictional
+carr,Raya Padonan,-8.623608,115.158056,B07,,Fictional
+smkpg,SMK PGRI 3,-8.634494,115.173887,B07,,Fictional
+tiara,Tiara Gatsu,-8.637107,115.17554,B07 B08,,Fictional
+sil,Raya Canggu,-8.64387,115.156067,B08,,Fictional
+peta,Kerobokan Utara,-8.644213,115.182134,B08,,Fictional
+suj,Stadion Kompyang Sujana,-8.653797,115.194841,B08 B94,,Fictional
+guli,Abianbase,-8.588608,115.177893,B09,,Fictional
+yuda,Tegal Harum Timur,-8.666826,115.194559,B10,,Fictional
+sek,SMPN 7 Denpasar,-8.665298,115.199691,B10,,Fictional
+teker,Tegal Kertha,-8.657929,115.197975,B10,,Fictional
+thar,Thamrin,-8.656401,115.210182,B11,,Fictional
+rama,Ramayana,-8.665488,115.215468,B11,,Fictional
+level,Level 21,-8.669512,115.21445,B11,,Fictional
+sangw,Pulau Nias,-8.67651,115.208647,B11,,Fictional
+buag,Buagan,-8.679882,115.198819,B11,,Fictional
+angk,Angantaka Selatan,-8.61406,115.225486,B12,,Fictional
+agun,Pasar Agung,-8.623192,115.230781,LU B12 B64,LU11,Fictional
+ratna,Ratna – SMKN 5,-8.646193,115.227039,B12,,Fictional
+gor,GOR Ngurah Rai,-8.64925,115.223715,B12 B13,,Fictional
+suma,Sumerta Kauh,-8.655,115.227902,B12,,Fictional
+yam,Ahmad Yani Utara,-8.630922,115.210972,B13,,Fictional
+dauk,Dauh Puri Kaja,-8.64311,115.215005,B13,,Fictional
+treng,Trenggana,-8.630497,115.241262,B14,,Fictional
+yad,Dharma Yadnya,-8.641465,115.251499,B14,,Fictional
+smk6,SMKN 6,-8.644973,115.247239,B14,,Fictional
+kesip,Kesiman Petilan,-8.653481,115.247439,B14,,Fictional
+sams,Samsat,-8.668942,115.228447,B15,,Fictional
+bajra,Bajra Sandhi,-8.673174,115.23386,B15,,Fictional
+kut,Tukad Balian,-8.684873,115.240018,B15 B62,,Fictional
+stik,STIKOM,-8.672857,115.226857,B16,,Fictional
+smk2,Jalan Pendidikan – SMKN 2,-8.702866,115.22921,B16,,Fictional
+sma5,SMAN 5,-8.705371,115.231898,B16,,Fictional
+pemog2,Kepaon Utara,-8.712215,115.198538,B17,,Fictional
+grand,Pantai Sanur,-8.675606,115.259401,B18,,Fictional
+seg,Segara Ayu,-8.685443,115.263079,B18,,Fictional
+duyu,Duyung,-8.695072,115.263733,B18,,Fictional
+prapa,Prapat,-8.704584,115.256394,B18,,Fictional
+sreg,Simpang Serangan,-8.714702,115.222062,B19,,Fictional
+kura,Desa Serangan,-8.725769,115.230718,B19,,Fictional
+sert,Pelabuhan Serangan,-8.722432,115.239246,B19,,Fictional
+park23,Kediri Tuban,-8.737559,115.175722,B20,,Fictional
+pat,Patasari,-8.740552,115.178656,B20,,Fictional
+satr,Taman Satria,-8.744394,115.178529,B20 B62,,Fictional
+kel2,Simpang Kelan,-8.750226,115.182016,B20 B25 B62,,Fictional
+fish,Pasar Ikan Kedonganan,-8.756817,115.168411,B20,,Fictional
+yoga,Yoga Perkanthi,-8.773165,115.172416,B21 B96,,Fictional
+jimco,Pantai Jimbaran,-8.783237,115.166703,B21,,Fictional
+campus,Kampus Bukit,-8.787143,115.177539,B21,,Fictional
+ft,Fakultas Teknik,-8.795524,115.175649,B21,,Fictional
+mipa,FMIPA,-8.798309,115.170999,B21,,Fictional
+amper,Pasar Ampera,-8.819584,115.152761,PK B22,PK28,Fictional
+pec,Pecatu,-8.826329,115.12515,PK B22,PK30,Fictional
+bing,Bingin,-8.81623,115.116639,PK B22,PK31,Fictional
+padang,Padang Padang,-8.812061,115.10376,PK B22,PK32,Fictional
+sulu,Suluban,-8.816474,115.090808,PK B22,PK33,Fictional
+ulu,Uluwatu,-8.827215,115.088193,PK B22,PK34,Fictional
+goag,Goa Gong,-8.803481,115.172162,B23,,Fictional
+kutuh,Kutuh,-8.822505,115.18248,B23,,Fictional
+pand,Pantai Pandawa,-8.842975,115.185413,B23,,Fictional
+sawa,Sawangan,-8.821302,115.213006,B23 B97,,Fictional
+geger,Geger,-8.815606,115.222843,B23 B97,,Fictional
+pasbul,Pasar Bualu,-8.798146,115.222425,B24 B56,,Fictional
+itdcs,Parkir Karyawan ITDC,-8.801365,115.228828,B24 B97,,Fictional
+bcol,Pusat Niaga Nusa Dua,-8.802703,115.229083,B24 B56,,Fictional
+muse,Museum Pasifika,-8.80094,115.230808,B24,,Fictional
+bnuc,Balai Sidang Nusa Dua,-8.795335,115.228783,B24,,Fictional
+tabn,Tabanan Utara,-8.534349,115.120454,B26,,Fictional
+tabe,Tabanan Timur,-8.537423,115.133833,B26 B48,,Fictional
+sangul,Sanggulan,-8.552703,115.133924,B26,,Fictional
+tbs,Gerokgak Tabanan,-8.550642,115.123333,B26,,Fictional
+smp3,SMPN 3 Tabanan,-8.550163,115.110781,B26 B47,,Fictional
+apuan,Apuan,-8.373137,115.17257,B27,,Fictional
+batu2,Baturiti,-8.341175,115.186621,B27,,Fictional
+pacun,Pacung,-8.326257,115.170708,B27,,Fictional
+bed,Bedugul,-8.283146,115.161789,B27 B77,,Fictional
+brat,Danau Beratan,-8.276844,115.16495,B27 B77,,Fictional
+wana,Wanagiri,-8.223463,115.12099,B27 B33 B77,,Fictional
+git,Gitgit,-8.190172,115.137666,B27,,Fictional
+sesa,Sesandan,-8.474042,115.13396,B28,,Fictional
+pene,Penebel,-8.424729,115.142398,B28,,Fictional
+mong,Penatahan,-8.394213,115.127302,B28,,Fictional
+jat,Jatiluwih,-8.368544,115.129973,B28,,Fictional
+jembr,Kantor Bupati Jembrana,-8.358183,114.635731,B29 B30,,Fictional
+penga,Pelabuhan Pengambengan,-8.391085,114.58218,B30 B83,,Fictional
+baluk,Baluk,-8.361564,114.57178,B30 B57,,Fictional
+bale,Baler Bale Agung,-8.360488,114.613479,B30,,Fictional
+rsneg,RSU Negara,-8.355217,114.620663,B30,,Fictional
+airk,Loloan Timur,-8.378228,114.642398,B30 B84,,Fictional
+pak,Paket Agung,-8.131203,115.096031,B31,,Fictional
+smp6,SMPN 6 Singaraja,-8.123128,115.092044,B31,,Fictional
+kpbug,Kampung Bugis,-8.106682,115.088456,B31 B63,,Fictional
+kampb,Kampung Baru,-8.102486,115.09812,B31,,Fictional
+bakt,Baktiseraga,-8.128056,115.081344,SK B32 B63,SK04,Fictional
+asti,Astina,-8.118472,115.096094,B32,,Fictional
+sinab,Sinabun,-8.108725,115.135041,SK B32,SK10,Fictional
+jinen,Undiksha Jinengdalem,-8.133137,115.13337,SK B32 B75 B76,SK09,Fictional
+seri2,Seririt Selatan,-8.203834,114.927094,B33 B61,,Fictional
+banj2,Air Panas Banjar,-8.211483,114.971017,B33,,Fictional
+banyu2,Banjar Hulu,-8.23632,115.01604,B33,,Fictional
+mund,Munduk,-8.266193,115.05594,B33,,Fictional
+camp,Campuhan,-8.504494,115.253742,UL B34 B60,UL04,Fictional
+hana,Hanoman,-8.514087,115.264042,B34,,Fictional
+nyuh2,Nyuh Kuning,-8.529611,115.257066,B34,,Fictional
+goa,Goa Gajah,-8.522866,115.286131,UL B34 B38,UL07,Fictional
+batu3,Batuan,-8.580678,115.277802,B35 B49,,Fictional
+kera,Keramas,-8.576311,115.324369,PG B35 B58,PG08,Fictional
+kamas,Keramas Utara,-8.5683,115.329446,B35 B58,,Fictional
+rsga,Sanjiwani,-8.550145,115.326848,B35,,Fictional
+prem,Premagana,-8.614231,115.256712,B36,,Fictional
+batdesa,Desa Batubulan,-8.612098,115.253415,B36,,Fictional
+sul,Sulahan,-8.419937,115.347757,B37 B50,,Fictional
+kayu2,Kayubihi,-8.376501,115.357003,B37,,Fictional
+pengo,Pengotan,-8.324087,115.357039,B37,,Fictional
+pene2,Penelokan,-8.277468,115.364405,B37 B73 B74,,Fictional
+batur,Batur Tengah,-8.270931,115.361535,B37 B73 B74,,Fictional
+kint,Kintamani,-8.248291,115.346303,B37 B72 B73,,Fictional
+pej,Pejeng,-8.506266,115.292943,UL B38 B91,UL08,Fictional
+tamp,Tampaksiring,-8.437568,115.307575,UL B38 B50,UL09,Fictional
+tir,Tirta Empul,-8.41736,115.315486,UL B38,UL10,Fictional
+klun1,Semarapura Utara,-8.534069,115.401471,B39,,Fictional
+klun2,Semarapura Timur,-8.536085,115.410064,B39 B55,,Fictional
+klun3,Semarapura Kelod,-8.552523,115.407212,B39,,Fictional
+kama,Kamasan,-8.562875,115.402025,B39,,Fictional
+tega,Tegak,-8.496474,115.409019,B40,,Fictional
+side,Sidemen,-8.476591,115.444532,B40 B67,,Fictional
+sela,Selat,-8.423617,115.478056,B40,,Fictional
+besa,Gerbang Besakih,-8.37858,115.453869,B40 B65,,Fictional
+subag,Subagan,-8.46189,115.602698,B41,,Fictional
+karan,Terminal Karangsokong,-8.452595,115.598193,B41,,Fictional
+tumb,Tumbu,-8.451863,115.626985,B41,,Fictional
+uju,Taman Ujung,-8.464494,115.631826,B41,,Fictional
+toy,Toyapakeh,-8.685226,115.488774,B42,,Fictional
+ped,Ped,-8.676881,115.515477,B42,,Fictional
+kutap,Kutampi,-8.67632,115.539055,B42,,Fictional
+samp,Sampalan,-8.673454,115.554178,B42 B98,,Fictional
+batn,Batununggul,-8.683662,115.566185,B42 B98,,Fictional
+lemv,Desa Jungutbatu,-8.680226,115.447584,B43,,Fictional
+mush,Teluk Tanjung Sanghyang,-8.684096,115.434741,B43,,Fictional
+dream,Pantai Lembongan Selatan,-8.689123,115.435976,B43,,Fictional
+yell,Jembatan Kuning,-8.700877,115.452252,B43,,Fictional
+lab,Labuan Lalang,-8.14377,114.542607,B44,,Fictional
+sumki,Sumberkima,-8.153345,114.610163,B44,,Fictional
+darma,Darmasaba,-8.578065,115.207793,B45 B53,,Fictional
+mekar,Mekar Bhuwana,-8.50396,115.223233,B45,,Fictional
+sange,Sangeh,-8.480479,115.208965,B45,,Fictional
+pet,Petang,-8.394693,115.218038,B45,,Fictional
+jemel,Jemeluk,-8.339231,115.661144,B46,,Fictional
+bunu,Bunutan,-8.352197,115.665858,B46,,Fictional
+lipah,Lipah,-8.352378,115.682243,B46,,Fictional
+tab5,SMPN 5 Tabanan,-8.573174,115.088174,B47,,Fictional
+ked3,Kediri Selatan,-8.580009,115.133715,SN B47,SN02,Fictional
+ked4,SMPN 4 Kediri,-8.586049,115.144287,B47,,Fictional
+khar,SMK Kharisma,-8.571456,115.162198,B47,,Fictional
+tamanay,Taman Ayun,-8.541465,115.171253,B48,,Fictional
+belayu,Belayu,-8.501881,115.171063,B48,,Fictional
+smgm,Sekolah Mengwi,-8.461555,115.191344,B48,,Fictional
+marga,Marga,-8.4734,115.167366,B48,,Fictional
+tunjuk,Tunjuk,-8.467957,115.156485,B48,,Fictional
+zoo,Kebun Binatang Bali,-8.588562,115.268429,B49,,Fictional
+smpu,SMPN 3 Ubud,-8.561609,115.259292,B49,,Fictional
+singa2,Singakerta,-8.533291,115.244087,B49,,Fictional
+schb,Bebalang Selatan,-8.494855,115.348765,B50,,Fictional
+beba,Bebalang,-8.477749,115.352334,B50,,Fictional
+smpban,SMPN 5 Bangli,-8.445009,115.363606,B50,,Fictional
+sm2b,SMPN 2 Bangli,-8.435099,115.359973,B50,,Fictional
+sus,Susut,-8.433137,115.331244,B50,,Fictional
+smamp,SMAS Parisadha,-8.438165,115.612534,B51,,Fictional
+tiaml,SMK TI Bali Global,-8.441013,115.597875,B51,,Fictional
+smka,SMKN 1 Amlapura,-8.443038,115.590418,B51,,Fictional
+bebe,Bebandem,-8.429241,115.557321,B51 B67,,Fictional
+sibe,Sibetan,-8.446582,115.530917,B51 B67,,Fictional
+kubs,SMKN 1 Kubu,-8.253526,115.565622,B52,,Fictional
+kubs2,SMKN 2 Kubu,-8.276148,115.587557,B52,,Fictional
+darm,Darmasaba Selatan,-8.59934,115.204569,B53 B64,,Fictional
+abse,SMPN 2 Abiansemal,-8.572071,115.238338,B53,,Fictional
+bat2,Biaung,-8.639503,115.271399,PG B54,PG03,Fictional
+ketew,Ketewel,-8.635154,115.288583,PG B54 B58,PG04,Fictional
+bona,Buruan,-8.553201,115.309137,B55,,Fictional
+tems,Temesi Selatan,-8.544548,115.357293,B55 B58,,Fictional
+dawa,Dawan,-8.54453,115.431045,B55,,Fictional
+kori,Kori Nuansa,-8.79887,115.193597,B56,,Fictional
+smmel,SMAN 1 Melaya,-8.280407,114.502698,B57,,Fictional
+lebi,Saba,-8.607098,115.315259,PG B58,PG06,Fictional
+meda,Medahan,-8.573472,115.349555,PG B58,PG09,Fictional
+jagar,Jagaraga,-8.105344,115.159564,B59,,Fictional
+sawan,Sawan,-8.135796,115.177103,B59 B75,,Fictional
+seku,Sekumpul,-8.167233,115.187257,B59,,Fictional
+kede,Kedewatan,-8.488156,115.246349,UL B60,UL02,Fictional
+pay,Payangan,-8.430479,115.245604,UL B60 B90,UL01,Fictional
+puhu,Puhu,-8.395072,115.252861,B60,,Fictional
+ant2,Antosari,-8.412884,114.947784,B61,,Fictional
+pupu,Pupuan,-8.317477,115.005985,B61,,Fictional
+busu,Busungbiu,-8.259322,114.969728,B61 B81,,Fictional
+sidat,Sidakarya Timur,-8.694105,115.237448,SS B62,SS12,Fictional
+lov2,Kalibukbuk Timur,-8.158056,115.036994,SK B63,SK02,Fictional
+pgk,Peguyangan Kangin,-8.611456,115.229155,B64,,Fictional
+celukb,Celukan Bawang,-8.196799,114.838002,PU B79,PU06,Fictional
+les,Les,-8.141401,115.372098,KA B70,KA07,Fictional
+culik,Culik,-8.347098,115.613497,KA B68,KA13,Fictional
+sangsit,Sangsit,-8.089665,115.136249,BL B75,BL13,Fictional
+x65b,Jehem,-8.435741,115.375286,B65,,Fictional
+x65c,Tembuku,-8.43359,115.385976,B65,,Fictional
+x65d,Undisan,-8.445307,115.396258,B65,,Fictional
+x65e,Nongan,-8.4467,115.41614,B65 B66,,Fictional
+x65f,Rendang,-8.428562,115.426975,B65 B66,,Fictional
+x66b,Semarapura Tengah,-8.530425,115.401063,B66 B92,,Fictional
+x66c,Semarapura Kaja,-8.524421,115.397947,B66,,Fictional
+x66d,Selat Klungkung,-8.492577,115.402552,B66,,Fictional
+x67b,Selat Kelod,-8.435931,115.473724,B67,,Fictional
+x67c,Duda,-8.450416,115.48445,B67,,Fictional
+x67f,Budakeling,-8.42585,115.57851,B67,,Fictional
+x67g,Padangkerta,-8.428056,115.594596,B67 B68,,Fictional
+x68c,Kesimpar,-8.374765,115.592189,B68,,Fictional
+x68e,Ababi,-8.40745,115.5904,B68,,Fictional
+x69b,Antiga Kelod,-8.518409,115.489582,B69,,Fictional
+x69c,Pasar Ulakan,-8.499765,115.506966,B69,,Fictional
+x69e,Sengkidu,-8.499503,115.553451,B69,,Fictional
+x70c,Pasar Penutukan,-8.141067,115.386403,B70,,Fictional
+x70d,Kalnginan,-8.142613,115.39297,B70,,Fictional
+x70f,Tegalsari Kubu,-8.170588,115.456194,B70,,Fictional
+x70g,SMPN 3 Kubu,-8.181781,115.467084,B70,,Fictional
+x71b,Pasar Tamblang,-8.130036,115.198856,B71 B72,,Fictional
+x71c,SDN 1 Pakisan,-8.149602,115.201526,B71,,Fictional
+x71d,SMPN 4 Kubutambahan,-8.151772,115.205304,B71,,Fictional
+x72c,Pasar Tambakan,-8.224222,115.244541,B72,,Fictional
+x72d,Wiradarma,-8.238897,115.326594,B72,,Fictional
+x72e,Pasar Kintamani,-8.246302,115.328338,B72 B74,,Fictional
+x73d,Kedisan,-8.284792,115.368247,B73,,Fictional
+x73e,Yeh Panas,-8.235036,115.407148,B73,,Fictional
+x73f,Kayupadi,-8.222269,115.405477,B73,,Fictional
+x73g,Songan A,-8.211221,115.418084,B73,,Fictional
+x73h,Songan B,-8.221383,115.43079,B73,,Fictional
+x74b,Pujung Kelod,-8.412016,115.284069,B74,,Fictional
+x74c,Sebatu,-8.378734,115.300127,B74,,Fictional
+x74d,Pisang Kaja,-8.351908,115.30743,B74,,Fictional
+x75c,Kelodan Sawan,-8.127839,115.146249,B75,,Fictional
+x75d,Desa Sawan,-8.151926,115.165677,B75,,Fictional
+x76b,RS Parama Sidhi,-8.123156,115.071708,B76,,Fictional
+x76c,Babakan,-8.132712,115.088147,B76,,Fictional
+x76d,Dauh Pura,-8.151013,115.088583,B76,,Fictional
+x76f,Nagasepaha,-8.147803,115.122243,B76,,Fictional
+x77b,Pasar Pancasari,-8.24774,115.151471,B77,,Fictional
+x77c,Pancasari,-8.249946,115.153025,B77,,Fictional
+x77d,Kembangkerta,-8.265859,115.16446,B77,,Fictional
+x78b,Tegalsari Seririt,-8.196474,114.948774,B78,,Fictional
+x78d,Banjar Tegeha,-8.199747,114.969373,B78,,Fictional
+x78f,Temukus,-8.183508,114.994169,B78,,Fictional
+x78g,SMPN 3 Banjar,-8.17981,115.001244,B78,,Fictional
+x79b,Yeh Biu,-8.195262,114.813851,B79,,Fictional
+x79c,Tegal Lantang,-8.199964,114.825377,B79,,Fictional
+x79e,Pungkukan,-8.200542,114.845831,B79,,Fictional
+x79f,Poh Kembar,-8.203246,114.861608,B79,,Fictional
+x79g,Dajan Rurung,-8.201971,114.891026,B79,,Fictional
+x80b,Taman Gerokgak,-8.158382,114.717502,B80,,Fictional
+x80c,Kayu Putih Gerokgak,-8.182712,114.769373,B80,,Fictional
+x81b,Kekeran,-8.267315,114.97148,B81,,Fictional
+x81c,Bubunan,-8.20566,114.938728,B81,,Fictional
+x81e,SMP Seririt,-8.181953,114.930082,B81,,Fictional
+x82b,SMPN 4 Melaya,-8.170072,114.438056,B82,,Fictional
+x82c,Arum,-8.173273,114.438992,B82,,Fictional
+x82f,Anggasari,-8.256935,114.530881,B82,,Fictional
+x82g,Wanasari Melaya,-8.252134,114.540881,B82,,Fictional
+x83b,Tegal Badeng Timur,-8.376212,114.595786,B83,,Fictional
+x83c,Loloan Barat,-8.369177,114.620054,B83,,Fictional
+x83e,Pendem Utara,-8.348825,114.62772,B83,,Fictional
+x83f,SMKN 1 Negara,-8.342043,114.621471,B83,,Fictional
+x84a,Perancak,-8.401184,114.624487,B84,,Fictional
+x84b,Budeng,-8.384521,114.635286,B84,,Fictional
+x84f,Dangin Tukadaya,-8.362297,114.648483,B84,,Fictional
+x84g,Mendoyo Dangin Tukad,-8.377486,114.665368,B84,,Fictional
+x85a,Penarukan Tabanan,-8.561004,115.070545,B85,,Fictional
+x85b,Desa Kerambitan,-8.551501,115.076975,B85 B86,,Fictional
+x85c,SMPN 1 Kerambitan,-8.545434,115.08307,B85,,Fictional
+x85d,Kukuh,-8.541275,115.092797,B85,,Fictional
+x85e,Pangkung Karung,-8.545606,115.097766,B85,,Fictional
+x86b,Singin,-8.490262,115.037239,B86,,Fictional
+x86c,Megati Kelod,-8.497957,115.055931,B86,,Fictional
+x86d,Bantas,-8.504168,115.065431,B86,,Fictional
+x86e,Meliling,-8.512242,115.079637,B86,,Fictional
+x86h,Kelating,-8.571501,115.062325,B86,,Fictional
+x87a,Yeh Gangga,-8.585723,115.071244,B87,,Fictional
+x87b,Sudimara,-8.57245,115.077684,B87,,Fictional
+x87c,Gubug,-8.556175,115.097748,B87,,Fictional
+x87f,Dajan Peken,-8.531817,115.127493,B87,,Fictional
+x87g,Subamia,-8.516429,115.125477,B87,,Fictional
+x88b,Perean,-8.428065,115.19168,B88,,Fictional
+x88c,Kuwum Mengwi,-8.453743,115.18812,B88,,Fictional
+x88d,Sembung Mengwi,-8.47274,115.189346,B88,,Fictional
+x88e,Sobangan,-8.497676,115.191926,B88,,Fictional
+x88f,Baha,-8.522306,115.186549,B88,,Fictional
+x88g,Gulingan,-8.544051,115.18346,B88,,Fictional
+x89b,Penarungan,-8.546908,115.201272,B89,,Fictional
+x89c,Pasar Mambal,-8.549702,115.2201,B89,,Fictional
+x89d,Sibangkaja,-8.569539,115.219546,B89,,Fictional
+x89e,Sibanggede,-8.576546,115.220145,B89,,Fictional
+x89f,Jagapati,-8.590841,115.240163,B89,,Fictional
+x89g,Jabe Jero,-8.598011,115.239909,B89,,Fictional
+x90b,Melinggih Kelod,-8.448816,115.241035,B90,,Fictional
+x90c,Kelusa,-8.448888,115.253388,B90,,Fictional
+x90d,Keliki,-8.443246,115.262934,B90,,Fictional
+x90f,Gentong,-8.484087,115.27743,B90,,Fictional
+x90g,Petulu,-8.490552,115.274859,B90,,Fictional
+x90h,Kutuh Ubud,-8.50198,115.269228,B90,,Fictional
+x91b,Bedulu,-8.529259,115.296503,B91,,Fictional
+x91c,Kutri,-8.536139,115.302698,B91,,Fictional
+x91d,Desa Buruan,-8.545226,115.302916,B91,,Fictional
+x91e,Bona Gianyar,-8.554105,115.315686,B91,,Fictional
+x91g,Beng,-8.527089,115.328819,B91,,Fictional
+x91h,Bakbakan,-8.508834,115.321208,B91,,Fictional
+x92b,Sidan,-8.528363,115.352943,B92,,Fictional
+x92d,Tihingan,-8.532007,115.384323,B92,,Fictional
+x92e,Semarapura Kauh,-8.533834,115.393451,B92,,Fictional
+x92h,Kampung Gelgel,-8.555723,115.411217,B92,,Fictional
+x93b,Banjar Anyar,-8.536275,115.147012,B93,,Fictional
+x93d,Kaba-Kaba,-8.594837,115.14099,B93,,Fictional
+x93e,Cepaka,-8.604774,115.147048,B93,,Fictional
+x93f,Tumbak Bayuh,-8.618915,115.141953,B93,,Fictional
+x94b,SMPN 2 Denpasar,-8.65208,115.199619,B94,,Fictional
+x94c,Pemecutan Kaja Barat,-8.646121,115.203333,B94,,Fictional
+x94g,SMAN 8 Denpasar,-8.598463,115.223106,B94,,Fictional
+x95b,SMPN 3 Kuta Utara,-8.672405,115.169391,B95,,Fictional
+x95c,Kerobokan Kelod,-8.673671,115.176694,B95,,Fictional
+x95d,Padangsambian Kelod,-8.67972,115.179718,B95,,Fictional
+x96b,SMPN 1 Kuta Selatan,-8.785922,115.162961,B96,,Fictional
+x96c,Taman Rama,-8.800696,115.146667,B96,,Fictional
+x96g,Ungasan Kelod,-8.826501,115.15851,B96,,Fictional
+x96h,Desa Kutuh,-8.828228,115.185777,B96,,Fictional
+x97b,Benoa Selatan,-8.802749,115.209936,B97,,Fictional
+x98b,Sakti,-8.708336,115.485595,B98,,Fictional
+x98c,Metakih,-8.716618,115.522116,B98,,Fictional
+x98d,SMPN 3 Nusa Penida,-8.709195,115.560318,B98,,Fictional
+B01-1,Parkir Bus,-8.740552,115.163987,B01,,Fictional
+B01-2,Klinik Putu Manuaba,-8.736808,115.167248,B01,,Fictional
+B01-3,Jl. Kartika Plaza,-8.73292,115.16733,B01,,Fictional
+B01-4,Jl. Pantai Kuta 2,-8.717134,115.168701,B01,,Fictional
+B01-5,Jl. Pantai Kuta 1,-8.713734,115.167829,B01,,Fictional
+B01-6,Selancar Kuta,-8.711049,115.167175,B01,,Fictional
+B02-1,Raya Kuta 5,-8.717251,115.181081,B02,,Fictional
+B02-2,Raya Kuta 4,-8.719901,115.180318,B02,,Fictional
+B02-3,Banjar Temaun,-8.72226,115.178056,B02,,Fictional
+B02-4,Jl. Raya Legian,-8.719078,115.174841,B02,,Fictional
+B02-5,Jl. Pantai Kuta 3,-8.719132,115.169155,B02,,Fictional
+B02-6,Jl. Bakung Sari,-8.724593,115.173996,B02,,Fictional
+B03-1,Sentral Kuta,-8.710145,115.179355,B03,,Fictional
+B03-2,Jl. Majapahit 8,-8.710407,115.176503,B03,,Fictional
+B03-3,Robinson,-8.708165,115.171853,B03,,Fictional
+B03-4,Jl. Padma,-8.706085,115.168819,B03,,Fictional
+B03-5,Sekolah Selancar,-8.697441,115.162035,B03,,Fictional
+B03-6,Jl. Drupadi 1,-8.68962,115.164351,B03,,Fictional
+B03-7,Jl. Drupadi 2,-8.686519,115.164959,B03,,Fictional
+B03-8,Jl. Kayu Aya,-8.683617,115.163206,B03,,Fictional
+B04-1,Jl. Mertanadi,-8.682703,115.16723,B04,,Fictional
+B04-2,Mertanadi Utara,-8.682559,115.164541,B04,,Fictional
+B04-3,Jl. Petitenget 2,-8.682342,115.153052,B04,,Fictional
+B04-4,Jl. Petitenget 1,-8.676492,115.156521,B04,,Fictional
+B04-5,Unit Gawat Darurat,-8.671555,115.160518,B04,,Fictional
+B04-6,Jl. Batu Belig,-8.67264,115.154142,B04,,Fictional
+B04-7,Jl. Pura Kayu Putih,-8.670235,115.145822,B04,,Fictional
+B04-8,Gang Mangga,-8.665624,115.148347,B04,,Fictional
+B04-9,Jl. Umalas Tunon,-8.664882,115.15277,B04,,Fictional
+B04-10,Jl. Bumbak 1,-8.659955,115.152734,B04,,Fictional
+B04-11,Jl. Bumbak 2,-8.664105,115.15376,B04,,Fictional
+B04-12,Jl. Umalas Lestari 1,-8.666004,115.158474,B04,,Fictional
+B04-13,Jl. Umalas Lestari 2,-8.664991,115.164096,B04,,Fictional
+B05-1,Canggu Permai,-8.659665,115.139773,B05,,Fictional
+B05-2,Jl. Anggrek,-8.656356,115.1398,B05,,Fictional
+B05-3,Jalur Pintas Canggu,-8.653571,115.137557,B05,,Fictional
+B05-4,Jl. Batu Mejan,-8.652315,115.130372,B05,,Fictional
+B05-5,Jl. Padang Linjong,-8.649991,115.130009,B05,,Fictional
+B05-6,Jl. Dalem Lingsir,-8.646962,115.129782,B05,,Fictional
+B05-7,Raya Pantai Pererenan 2,-8.646546,115.125023,B05 B93,,Fictional
+B05-8,Jl. Babadan 2,-8.640732,115.123224,B05,,Fictional
+B05-9,Jl. Babadan 1,-8.633644,115.123833,B05,,Fictional
+B06-1,Canggu Selatan,-8.645705,115.13515,B06,,Fictional
+B06-2,SDN 2 Prerenan,-8.631844,115.134314,B06,,Fictional
+B06-3,Jl. Raya Canggu 3,-8.624837,115.120572,B06,,Fictional
+B06-4,Munggu 2,-8.631013,115.114959,B06,,Fictional
+B06-5,Jl. Raya Cemagi 2,-8.63925,115.110145,B06,,Fictional
+B06-6,Jl. Raya Cemagi 1,-8.629005,115.112098,B06,,Fictional
+B06-7,Jl. Raya Canggu 2,-8.620615,115.117738,B06,,Fictional
+B06-8,Jl. Raya Canggu 1,-8.611022,115.113742,B06,,Fictional
+B06-9,Jl. Sisian,-8.612098,115.10634,B06,,Fictional
+B06-10,Jl. Galiran,-8.612215,115.104423,B06,,Fictional
+B06-11,Batugaing,-8.613011,115.097103,B06,,Fictional
+B06-12,Sinjuana,-8.606058,115.10307,B06,,Fictional
+B06-13,Dauhrurung,-8.596474,115.097548,B06,,Fictional
+B06-14,Dangin Jelinjing,-8.595461,115.095804,B06,,Fictional
+B06-15,Jl. Raya Belalang,-8.585913,115.103924,B06,,Fictional
+B06-16,Jl. Terunajaya 1,-8.575678,115.120073,B06,,Fictional
+B06-17,Jl. Terunajaya 2,-8.57028,115.128992,B06,,Fictional
+B06-18,Jl. Tanah Lot 2,-8.562984,115.136058,B06,,Fictional
+B07-1,Jl. Raya Padonan 2,-8.640434,115.156385,B07,,Fictional
+B07-2,Jl. Raya Padonan 1,-8.636049,115.158728,B07,,Fictional
+B07-3,Gang Bukit Sari,-8.628255,115.158401,B07,,Fictional
+B07-4,Jl. Beringin,-8.620208,115.161272,B07,,Fictional
+B07-5,Jl. Bila,-8.618128,115.164441,B07,,Fictional
+B07-6,Jl. Perum Dalung Permai 1,-8.6233,115.168456,B07,,Fictional
+B07-7,Jl. Perum Dalung Permai 2,-8.625995,115.172498,B07,,Fictional
+B07-8,Jl. Raya Padang Luwih,-8.632179,115.176167,B07,,Fictional
+B07-9,Jl. Gatot Subroto,-8.63679,115.182407,B07,,Fictional
+B07-10,Jl. Kebo Iwa Utara I,-8.630389,115.187284,B07,,Fictional
+B07-11,Gang Batu Sunia,-8.621212,115.186966,B07,,Fictional
+B07-12,Jl. Gunung Galunggung,-8.61858,115.191226,B07,,Fictional
+B07-13,Pos Kargo Timur,-8.61774,115.195658,B07,,Fictional
+B08-1,Jl. Pantai Berawa,-8.646474,115.151299,B08,,Fictional
+B08-2,SiloamMedika,-8.642658,115.154832,B08,,Fictional
+B08-3,Jl. Raya Canggu 4,-8.645705,115.161708,B08,,Fictional
+B08-4,Jl. Raya Canggu 5,-8.646627,115.167975,B08,,Fictional
+B08-5,Jl. Raya Kerobokan,-8.643843,115.172361,B08,,Fictional
+B08-6,Sekolah HighScope,-8.639702,115.18257,B08,,Fictional
+B08-7,Jl. Gunung Guntur 1,-8.65,115.181462,B08,,Fictional
+B08-8,Jl. Gunung Guntur 2,-8.654919,115.181217,B08,,Fictional
+B08-9,Jl. Tangkuban Perahu,-8.656365,115.18604,B08,,Fictional
+B08-10,Jl. Mahendradatta 1,-8.659873,115.190999,B08,,Fictional
+B09-1,RSUD Mangusada Badung,-8.578562,115.181553,B09,,Fictional
+B09-2,Jl. Cica - Abianbase,-8.590271,115.172416,B09,,Fictional
+B09-3,Raya Tangeb,-8.59406,115.16307,B09,,Fictional
+B09-4,Pasar Pagi,-8.602984,115.158719,B09,,Fictional
+B09-5,Jl. Raya Buduk,-8.607505,115.168093,B09,,Fictional
+B09-6,Jl. Raya Dalung,-8.610524,115.172098,B09,,Fictional
+B09-7,Jl. Panji,-8.611582,115.178647,B09,,Fictional
+B09-8,Jl. Hanoman I,-8.606971,115.184196,B09,,Fictional
+B10-1,Sekolah Pelita Bangsa,-8.672468,115.188556,B10,,Fictional
+B10-2,Jl. Buana Raya,-8.668671,115.189873,B10,,Fictional
+B10-3,Jl. Gunung Rinjani,-8.667405,115.198292,B10,,Fictional
+B10-4,SMA Negeri 4 Denpasar,-8.664213,115.198892,B10,,Fictional
+B10-5,Jl. Gunung Manutsari,-8.659792,115.199982,B10,,Fictional
+B10-6,Gang Padang,-8.659394,115.201008,B10,,Fictional
+B10-7,Jl. Gunung Batur 2,-8.65821,115.203588,B10,,Fictional
+B10-8,Senggol Pemedilan,-8.658282,115.208429,B10,,Fictional
+B10-9,SD Negeri 10 Pemecutan,-8.659204,115.209473,B10,,Fictional
+B11-1,Banjar Jematang,-8.665371,115.211417,B11,,Fictional
+B11-2,SD Negeri 6 Dauh Puri,-8.674304,115.215431,B11,,Fictional
+B11-3,Prima Medika Timur,-8.677405,115.215277,B11,,Fictional
+B11-4,Jl. Pulau Kawe 1,-8.679476,115.20703,B11,,Fictional
+B11-5,Teuku Umar 4,-8.681682,115.202534,B11,,Fictional
+B11-6,SD Negeri 25 Pemecutan,-8.681483,115.195032,B11,,Fictional
+B11-7,Abian Timbul Barat,-8.687152,115.191235,B11,,Fictional
+B11-8,Simpang Soputan Timur,-8.690696,115.1901,B11,,Fictional
+B11-9,Pulau Galang Barat,-8.696637,115.186222,B11,,Fictional
+B11-10,Imam Bonjol Kelod 2,-8.700063,115.185104,B11,,Fictional
+B12-1,Jl. Jaya Pangus,-8.60557,115.224687,B12 B64,,Fictional
+B12-2,Jl. Cekomaria 1,-8.609882,115.226385,B12,,Fictional
+B12-3,Jl. Cekomaria 3,-8.618897,115.227975,B12,,Fictional
+B12-4,Jl. Kemuda 2,-8.62547,115.227684,B12,,Fictional
+B12-5,Jl. Nangka 1,-8.626293,115.224114,B12,,Fictional
+B12-6,Jl. Nangka 2,-8.631293,115.223597,B12 B64,,Fictional
+B12-7,Sekolah Tinggi Pariwisata Bali,-8.635669,115.227593,B12,,Fictional
+B12-8,SD Saraswati 6 Denpasar,-8.640045,115.228229,B12,,Fictional
+B12-9,Jl. WR. Supratman,-8.649168,115.227593,B12,,Fictional
+B13-1,Jl. Ahmad Yani 1,-8.615958,115.21247,B13 B94,,Fictional
+B13-2,Jl. Ahmad Yani 2,-8.620199,115.210354,B13 B94,,Fictional
+B13-3,Gang Anugrah,-8.623779,115.210173,B13 B94,,Fictional
+B13-4,Jl. Singasari Utara 1,-8.629087,115.212616,B13,,Fictional
+B13-5,Gang Pudak 1,-8.629629,115.206739,B13,,Fictional
+B13-6,Simpang Ubung Barat 2,-8.638571,115.207421,B13 B94,,Fictional
+B13-7,Jl. Gatot Subroto 6,-8.638562,115.21634,B13,,Fictional
+B13-8,Gang Irawan,-8.646844,115.215713,B13,,Fictional
+B13-9,Melati,-8.654593,115.222552,B13,,Fictional
+B14-1,Sekar Jepun Selatan,-8.635316,115.247993,B14,,Fictional
+B14-2,Tohpati 1,-8.639204,115.253569,B14,,Fictional
+B14-3,Gang Sakura,-8.649566,115.245813,B14,,Fictional
+B14-4,Gang Titi Batu,-8.65632,115.2503,B14,,Fictional
+B14-5,Padang Galak 2,-8.655886,115.253933,B14,,Fictional
+B14-6,Titi Banda 2,-8.650479,115.254668,B14,,Fictional
+B14-7,Jl. Ngurah Rai 2,-8.651872,115.254496,B14,,Fictional
+B14-8,Jl. Ngurah Rai 3,-8.661456,115.25416,B14,,Fictional
+B14-9,Jl. Ngurah Rai 4,-8.666374,115.255459,B14,,Fictional
+B14-10,Matahari Terbit,-8.671763,115.25822,B14 B18,,Fictional
+B15-1,Kayu Mas,-8.65651,115.220727,B15,,Fictional
+B15-2,Jl. Kapten Japa,-8.658128,115.224905,B15,,Fictional
+B15-3,Jl. Jayagiri Utara,-8.662649,115.227875,B15,,Fictional
+B15-4,Dinas Pariwisata Bali 2,-8.670235,115.230799,B15,,Fictional
+B15-5,Jl. Juanda Karta Wijaya,-8.671121,115.235668,B15,,Fictional
+B15-6,Jl. Tukad Unda,-8.676275,115.232252,B15,,Fictional
+B15-7,Jl. Barito Timur II,-8.683264,115.231735,B15,,Fictional
+B15-8,Jl. Tukad Barito,-8.684195,115.235649,B15 B62,,Fictional
+B15-9,Jl. Tukad Balian,-8.682342,115.242053,B15,,Fictional
+B15-10,Jl. Tukad Bilok,-8.681031,115.245195,B15,,Fictional
+B15-11,SD Negeri 1 Sanur,-8.681311,115.24851,B15,,Fictional
+B15-12,SD Negeri 5 Sanur,-8.681745,115.253815,B15,,Fictional
+B15-13,Renon Barat,-8.682269,115.259373,B15,,Fictional
+B16-1,SD Negeri 15 Dauhpuri,-8.669792,115.220327,B16,,Fictional
+B16-2,Sekolah Islam Tawakkal,-8.672622,115.222207,B16,,Fictional
+B16-3,Jl. Tukad Musi,-8.674204,115.230182,B16,,Fictional
+B16-4,Jl. Tukad Yeh Aya,-8.677514,115.231299,B16,,Fictional
+B16-5,Jl. Tukad Batanghari,-8.682604,115.2303,B16,,Fictional
+B16-6,Pasar,-8.684494,115.22673,B16,,Fictional
+B16-7,STIKI Indonesia,-8.690805,115.22604,B16,,Fictional
+B16-8,Jl. Bedugul,-8.69962,115.227321,B16,,Fictional
+B16-9,Jl. Merta Sari,-8.705841,115.236803,B16,,Fictional
+B16-10,Hotel Harrads,-8.708156,115.242016,B16,,Fictional
+B16-11,Jl. Ngurah Rai 5,-8.705542,115.245168,B16,,Fictional
+B17-1,Jl. Pulau Satelit,-8.680154,115.209927,B17,,Fictional
+B17-2,Jl. Pulau Kawe 2,-8.682658,115.206975,B17,,Fictional
+B17-3,Jl. Pulau Bungin,-8.688083,115.206149,B17,,Fictional
+B17-4,Jl. Pulau Enggano,-8.690145,115.198955,B17,,Fictional
+B17-5,Jl. Raya Pemogan 1,-8.695118,115.197175,B17,,Fictional
+B17-6,Jl. Raya Pemogan 2,-8.700145,115.197348,B17,,Fictional
+B17-7,Jl. Raya Pemogan 3,-8.708716,115.199101,B17,,Fictional
+B17-8,Simpang Benoa,-8.716736,115.214314,B17,,Fictional
+B17-9,SMP PGRI 4 Denpasar,-8.710976,115.215895,B17,,Fictional
+B17-10,Rumah Berdaya Denpasar Timur,-8.707161,115.220363,B17,,Fictional
+B17-11,IALF Bali Timur,-8.696284,115.218937,B17,,Fictional
+B18-1,Pantai Sindhu Barat,-8.680443,115.259119,B18,,Fictional
+B18-2,Pasar Malam Sindhu,-8.685226,115.260554,B18,,Fictional
+B18-3,Klinik Mata Ciputra,-8.687197,115.262807,B18,,Fictional
+B18-4,Banjar Semawang,-8.705289,115.260327,B18,,Fictional
+B19-1,Jl. Ngurah Rai 6,-8.706709,115.243896,B19,,Fictional
+B19-2,SD Negeri 9 Sesetan,-8.705018,115.234523,B19,,Fictional
+B19-3,Pasar Batan Kendal,-8.711031,115.228093,B19,,Fictional
+B19-4,Pertokoan Sesetan,-8.710967,115.219764,B19 B62,,Fictional
+B19-5,Jl. Raya Serangan 1,-8.720561,115.223651,B19,,Fictional
+B19-6,Jl. Raya Serangan 2,-8.726121,115.227048,B19,,Fictional
+B20-1,Jl. Bhayangkara 1,-8.725832,115.180218,B20 B62,,Fictional
+B20-2,Jl. Raya Kuta,-8.734503,115.177793,B20 B62,,Fictional
+B20-3,RS Murni Teguh,-8.737414,115.178202,B20,,Fictional
+B20-4,Taman Bundaran Ngurah Rai,-8.745488,115.182661,B20,,Fictional
+B20-5,Jl. Taman Sari,-8.751637,115.176876,B20,,Fictional
+B20-6,Jl. Pasir Putih,-8.760506,115.170936,B20,,Fictional
+B20-7,SD Negeri 3 Jimbaran,-8.767848,115.174024,B20,,Fictional
+B21-1,Jl. Uluwatu 1,-8.776727,115.170745,B21,,Fictional
+B21-2,Jl. Uluwatu 2,-8.779656,115.168292,B21,,Fictional
+B21-3,Jl. Uluwatu 2 1,-8.786103,115.168156,B21,,Fictional
+B21-4,Klinik Rahayu Asih,-8.783807,115.171798,B21,,Fictional
+B21-5,Jl. Uluwatu 2 2,-8.7816,115.175277,B21,,Fictional
+B21-6,Fakultas Pertanian 1,-8.792821,115.176957,B21,,Fictional
+B21-7,Gedung HD,-8.799846,115.167293,B21,,Fictional
+B21-8,Perum Puri Gading 1,-8.80132,115.160345,B21,,Fictional
+B21-9,GWK Luar 1,-8.806022,115.159055,B21 B23 B96,,Fictional
+B22-1,Jl. Raya Uluwatu 5,-8.810425,115.157584,B22,,Fictional
+B22-2,Jl. Raya Uluwatu 3,-8.822477,115.143351,B22,,Fictional
+B22-3,Jl. Raya Uluwatu 2,-8.829448,115.13644,B22,,Fictional
+B22-4,Jl. Raya Uluwatu 1,-8.83075,115.126685,B22,,Fictional
+B22-5,Jl. Labuan Sait- Pecatu 4,-8.82189,115.1195,B22,,Fictional
+B22-6,Jl. Labuan Sait- Pecatu 3,-8.81387,115.110581,B22,,Fictional
+B22-7,Jl. Labuan Sait- Pecatu 2,-8.817315,115.098783,B22,,Fictional
+B22-8,Jl. Labuan Sait- Pecatu 1,-8.821781,115.08931,B22,,Fictional
+B23-1,Jl. Goa Gong,-8.808354,115.176748,B23,,Fictional
+B23-2,Jl. Melang Kaja,-8.81821,115.17663,B23,,Fictional
+B23-3,Jl. Melasti I,-8.828752,115.176358,B23,,Fictional
+B23-4,Kutuh 2,-8.835606,115.18109,B23,,Fictional
+B23-5,Jl. Nusa Dua Selatan 1,-8.831826,115.192007,B23,,Fictional
+B23-6,Jl. Nusa Dua Selatan 2,-8.83123,115.203043,B23,,Fictional
+B23-7,Jl. Nusa Dua Selatan 3,-8.829286,115.213342,B23,,Fictional
+B23-8,Jl. Srikandi 7,-8.804575,115.223324,B23,,Fictional
+B24-1,Jl. Ngurah Rai 9,-8.79604,115.21871,B24,,Fictional
+B24-2,Jl. Ngurah Rai 10,-8.796727,115.227321,B24 B56 B97,,Fictional
+B24-3,Jl. Pratama 4,-8.789304,115.226131,B24,,Fictional
+B24-4,Jl. Pratama 3,-8.785434,115.225213,B24,,Fictional
+B24-5,Jl. Pratama 2,-8.778436,115.223833,B24,,Fictional
+B24-6,Jl. Pratama 1,-8.767333,115.221771,B24,,Fictional
+B24-7,SMP Negeri 3 Kuta Selatan,-8.761374,115.221962,B24,,Fictional
+B26-1,Jl. Pulau Batam,-8.536049,115.117566,B26,,Fictional
+B26-2,Jl. Pahlawan 1,-8.538825,115.129019,B26,,Fictional
+B26-3,Jl. Gatot Soebroto 1,-8.540226,115.137075,B26,,Fictional
+B26-4,Jl. Gatot Soebroto 3,-8.544584,115.141408,B26,,Fictional
+B26-5,Jl. Ngurah Rai 1,-8.549512,115.142107,B26 B93,,Fictional
+B26-6,Jl. Dokter Insinyur Soekarno 2,-8.551383,115.128329,B26,,Fictional
+B26-7,Simpang Turi,-8.548409,115.120418,B26,,Fictional
+B26-8,Simpang Dukuh Selatan,-8.545452,115.115114,B26 B47,,Fictional
+B27-1,Luwus 2,-8.419033,115.194768,B27,,Fictional
+B27-2,Tua,-8.413282,115.180781,B27,,Fictional
+B27-3,Baru,-8.388969,115.176676,B27,,Fictional
+B27-4,Jl. Senganan-Apuan-Baturiti,-8.362486,115.183715,B27,,Fictional
+B27-5,Jl. Raya Denpasar - Singaraja 1,-8.329313,115.182407,B27,,Fictional
+B27-6,Pacung 2,-8.306094,115.161353,B27,,Fictional
+B27-7,Giriloka,-8.256311,115.160863,B27 B77,,Fictional
+B27-8,Jl. Pancasari 2,-8.241049,115.145749,B27 B77,,Fictional
+B27-9,Jl. Wanagiri 4,-8.236682,115.132107,B27,,Fictional
+B27-10,Wanagiri 2,-8.207378,115.130345,B27,,Fictional
+B27-11,Wirabuana,-8.202939,115.141399,B27,,Fictional
+B27-12,Amertasan,-8.179014,115.131726,B27,,Fictional
+B27-13,Jl. Mayor Metra 3,-8.162893,115.11654,B27,,Fictional
+B28-1,Kantin,-8.525949,115.130082,B28 B87,,Fictional
+B28-2,Celagi,-8.503445,115.13446,B28,,Fictional
+B28-3,Jl. Tabanan III 2,-8.490199,115.134614,B28,,Fictional
+B28-4,Lapangan Buruan,-8.460416,115.138347,B28,,Fictional
+B28-5,Jl. Tabanan III 1,-8.439069,115.142134,B28,,Fictional
+B28-6,Penebel 2,-8.409901,115.134532,B28,,Fictional
+B28-7,Penatahan 2,-8.379638,115.122025,B28,,Fictional
+B28-8,Penatahan 1,-8.369105,115.122997,B28,,Fictional
+B29-1,Banjar Sebual,-8.365036,114.657312,B29 B84,,Fictional
+B29-2,Jl. Raya Denpasar-Gilimanuk 16,-8.369982,114.674714,B29,,Fictional
+B29-3,Jl. Raya Denpasar-Gilimanuk 19,-8.38217,114.701272,B29,,Fictional
+B29-4,Jl. Raya Denpasar-Gilimanuk 20,-8.388508,114.717711,B29,,Fictional
+B29-5,Jl. Raya Denpasar-Gilimanuk 21,-8.390217,114.736312,B29,,Fictional
+B29-6,Jl. Raya Denpasar-Gilimanuk 22,-8.401781,114.772434,B29,,Fictional
+B29-7,Jl. Raya Denpasar-Gilimanuk 23,-8.402929,114.793388,B29,,Fictional
+B29-8,Ledok,-8.415108,114.818965,B29,,Fictional
+B29-9,Jl. Raya Denpasar-Gilimanuk 24,-8.426736,114.835186,B29,,Fictional
+B29-10,Jl. Raya Denpasar-Gilimanuk 25,-8.426564,114.853179,B29,,Fictional
+B30-1,Pelabuhan Pengambengan 3,-8.384503,114.576694,B30,,Fictional
+B30-2,Pelabuhan Pengambengan 2,-8.377541,114.5704,B30,,Fictional
+B30-3,Pelabuhan Pengambengan 1,-8.37038,114.567911,B30,,Fictional
+B30-4,Anyar,-8.358698,114.579446,B30,,Fictional
+B30-5,Jl. Arjuna 2,-8.360163,114.587057,B30,,Fictional
+B30-6,Balukdua,-8.359051,114.595504,B30,,Fictional
+B30-7,Jl. Arjuna 4,-8.360769,114.606213,B30,,Fictional
+B30-8,Ngurah Rai 4,-8.367043,114.642334,B30,,Fictional
+B31-1,Jl. Mayor Metra 1,-8.141555,115.104005,B31,,Fictional
+B31-2,Kantor Lurah Sukasada,-8.137712,115.102089,B31,,Fictional
+B31-3,Beratan,-8.131962,115.099682,B31,,Fictional
+B31-4,Jl. Veteran,-8.127541,115.094668,B31,,Fictional
+B31-5,Rumah Sakit Umum Singaraja,-8.120497,115.092352,B31,,Fictional
+B31-6,Mal Artasedana,-8.115805,115.091762,B31,,Fictional
+B31-7,Jl. Surapati 1,-8.103816,115.090599,B31,,Fictional
+B31-8,Clandy's,-8.102586,115.094896,B31,,Fictional
+B31-9,Jl. Pulau Komodo 2,-8.103174,115.101998,B31,,Fictional
+B31-10,Jl. Pulau Komodo 3,-8.107306,115.102861,B31,,Fictional
+B31-11,Jl. Pulau Komodo 1,-8.101456,115.102707,B31,,Fictional
+B31-12,Jl. Surapati 2,-8.098128,115.105922,B31,,Fictional
+B31-13,Jl. Surapati 4,-8.095877,115.110808,B31,,Fictional
+B31-14,Jl. Surapati 6,-8.093626,115.115686,B31,,Fictional
+B32-1,SD Negeri 4 Banyuasri,-8.118689,115.083043,B32 B63,,Fictional
+B32-2,Jl. Laksamana 2,-8.124485,115.084569,B32 B63,,Fictional
+B32-3,Parikesit II,-8.123517,115.089791,B32,,Fictional
+B32-4,Jl. Gempol,-8.114711,115.101099,B32,,Fictional
+B32-5,Balai Banjar Banyuning Timur,-8.112812,115.108992,B32,,Fictional
+B32-6,Jl. Pulau Obi,-8.104042,115.106485,B32,,Fictional
+B32-7,Jl. Surapati 3,-8.097631,115.107012,B32,,Fictional
+B32-8,Jl. Surapati 5,-8.094503,115.113787,B32,,Fictional
+B32-9,Jl. Raya Amlapura-Singaraja 1,-8.090416,115.126939,B32,,Fictional
+B32-10,Penarukan 2,-8.097749,115.128311,B32,,Fictional
+B32-11,Jl. Pura Agung Menase,-8.104964,115.130736,B32,,Fictional
+B32-12,Sinabun 2,-8.099485,115.128892,B32,,Fictional
+B32-13,Sinabun 1,-8.094611,115.126085,B32,,Fictional
+B32-14,Jl. Samratulangi 1,-8.098571,115.120827,B32,,Fictional
+B32-15,Jl. Samratulangi 2,-8.103391,115.120808,B32,,Fictional
+B32-16,Sinabun 3,-8.109141,115.124251,B32,,Fictional
+B32-17,Sinabun 4,-8.115316,115.126658,B32,,Fictional
+B32-18,Sinabun 5,-8.121429,115.129346,B32 B76,,Fictional
+B32-19,Gambang,-8.127758,115.131998,B32 B76,,Fictional
+B33-1,Rumah Sakit Santhi Graha,-8.196863,114.943034,B33,,Fictional
+B33-2,Pegentengan,-8.228011,114.985114,B33,,Fictional
+B33-3,Air Panas Banjar 2,-8.235099,114.997439,B33,,Fictional
+B33-4,Banjar Hulu 2,-8.240253,115.03445,B33,,Fictional
+B33-5,SD Negeri 3 Gobleg,-8.251564,115.042343,B33,,Fictional
+B33-6,Kayuputih,-8.263354,115.042816,B33,,Fictional
+B33-7,Jl. Munduk 1,-8.260552,115.070881,B33,,Fictional
+B33-8,Jl. Munduk 2,-8.256492,115.076757,B33,,Fictional
+B33-9,Jl. Munduk 3,-8.259919,115.089128,B33,,Fictional
+B33-10,Jl. Wanagiri 1,-8.245362,115.101281,B33,,Fictional
+B33-11,Yehketipat,-8.238029,115.120436,B33,,Fictional
+B34-1,Jl. Raya Sayan 2,-8.512233,115.240808,B34,,Fictional
+B34-2,Jl. Raya Sayan 1,-8.506175,115.24248,B34,,Fictional
+B34-3,Klinik Gigi Penestanan,-8.504096,115.24515,B34,,Fictional
+B34-4,Jl. Raya Penestanan Kelod,-8.506456,115.249864,B34,,Fictional
+B34-5,SMP Negeri 1 Ubud,-8.505624,115.259491,B34,,Fictional
+B34-6,"Kura-Kura, local bus",-8.518264,115.263442,B34,,Fictional
+B34-7,Toya,-8.524231,115.26346,B34,,Fictional
+B34-8,Jl. Raya Nyuh Kuning 1,-8.527342,115.258629,B34,,Fictional
+B34-9,Bumi Sehat Clinic,-8.523653,115.256803,B34,,Fictional
+B34-10,Jl. Nyuh Gading,-8.524792,115.256767,B34,,Fictional
+B34-11,Jl. Raya Nyuh Kuning 2,-8.526736,115.261508,B34,,Fictional
+B34-12,Jl. Raya Pengosekan,-8.530335,115.263924,B34,,Fictional
+B34-13,Jl. A. A. Gede Rai 1,-8.536293,115.262661,B34,,Fictional
+B34-14,Jl. A. A. Gede Rai 2,-8.542875,115.262044,B34,,Fictional
+B34-15,Jl. A. A. Gede Rai 3,-8.544087,115.262071,B34,,Fictional
+B34-16,Jl. Ambarwati No. 1 1,-8.541609,115.26465,B34,,Fictional
+B34-17,Jl. Ambarwati No. 1 2,-8.542233,115.27,B34,,Fictional
+B34-18,Jl. Raya Mas,-8.535597,115.27238,B34,,Fictional
+B34-19,Jl. Cok Rai Pudak,-8.529313,115.271617,B34,,Fictional
+B34-20,Jl. W. Ayun,-8.523843,115.270409,B34,,Fictional
+B34-21,Jl. Raya Teges Kanginan,-8.523535,115.275132,B34,,Fictional
+B34-22,Jl. Raya Goa Gajah 1,-8.522776,115.280654,B34,,Fictional
+B35-1,Peninjoan,-8.587052,115.282407,B35,,Fictional
+B35-2,Sakah Barat,-8.569729,115.275241,B35,,Fictional
+B35-3,Jl. Raya Kemenuh 1,-8.564331,115.278965,B35,,Fictional
+B35-4,Jl. Raya Kemenuh 2,-8.56566,115.290036,B35,,Fictional
+B35-5,BNN Blahbatuh,-8.566193,115.300917,B35,,Fictional
+B35-6,Jl. Taman Magenda,-8.567911,115.311671,B35,,Fictional
+B35-7,Jl. Gaga,-8.567839,115.321153,B35,,Fictional
+B35-8,Jl. Mulawarman,-8.560389,115.327275,B35,,Fictional
+B36-1,Jl. Batuyang 1,-8.628228,115.261135,B36,,Fictional
+B36-2,Jl. Bangau,-8.626519,115.266558,B36,,Fictional
+B36-3,Jl. Batuyang 2,-8.625778,115.270309,B36,,Fictional
+B36-4,Dusun Dlodrurung,-8.621637,115.273097,B36,,Fictional
+B36-5,Jl. Pasekan,-8.617685,115.2701,B36 B54,,Fictional
+B36-6,Jl. Batuyang 4,-8.615805,115.275059,B36,,Fictional
+B36-7,Guwang 2,-8.609982,115.273088,B36,,Fictional
+B36-8,Jl. Raya Celuk,-8.603816,115.271717,B36,,Fictional
+B36-9,RSU Ganesha Selatan,-8.601293,115.26416,B36,,Fictional
+B36-10,Celuk 3,-8.603165,115.259137,B36,,Fictional
+B36-11,Jl. Ida Bagus Japa 2,-8.611293,115.250182,B36,,Fictional
+B36-12,Jl. Ida Bagus Japa 1,-8.61302,115.245631,B36,,Fictional
+B36-13,SD Negeri 2 Penatih,-8.616944,115.24505,B36,,Fictional
+B36-14,Jl. Trenggana 5,-8.618409,115.240872,B36,,Fictional
+B37-1,Jl. Melati 3,-8.437288,115.351717,B37,,Fictional
+B37-2,Suluhan,-8.408183,115.347557,B37,,Fictional
+B37-3,Tiga Kawan,-8.386799,115.353815,B37,,Fictional
+B37-4,Linjong,-8.352107,115.351226,B37,,Fictional
+B37-5,Basanga,-8.334485,115.349237,B37,,Fictional
+B37-6,Pengotan 2,-8.310018,115.359927,B37,,Fictional
+B37-7,Petung,-8.294928,115.361735,B37,,Fictional
+B37-8,Batur Tengah 2,-8.260199,115.352834,B37,,Fictional
+B38-1,Jl. Raya Goa Gajah 2,-8.51811,115.292916,B38,,Fictional
+B38-2,Pejeng 2,-8.49142,115.292044,B38,,Fictional
+B38-3,Pejeng 1,-8.477649,115.292434,B38,,Fictional
+B38-4,Sanding,-8.460344,115.299337,B38,,Fictional
+B38-5,Kulu,-8.452613,115.306757,B38,,Fictional
+B38-6,SD 1 Tampaksiring,-8.425895,115.308138,B38,,Fictional
+B38-7,Bayad Kelod,-8.418472,115.298692,B38,,Fictional
+B38-8,Tirta Empul 2,-8.420289,115.288583,B38,,Fictional
+B38-9,Tangkup,-8.433445,115.282788,B38,,Fictional
+B39-1,Semarapura Kelod Kangin,-8.542803,115.407502,B39,,Fictional
+B39-2,Jl. Watu Renggong,-8.545913,115.408583,B39,,Fictional
+B39-3,Jl. Kubon Tubuh,-8.557125,115.40436,B39,,Fictional
+B39-4,Jl. Prof. Ida Bagus Mantra 3,-8.568897,115.400463,B39,,Fictional
+B39-5,Jl. Prof. Ida Bagus Mantra 4,-8.569014,115.407956,B39,,Fictional
+B39-6,Jl. Prof. Ida Bagus Mantra 5,-8.565995,115.414896,B39,,Fictional
+B39-7,Jl. Prof. Ida Bagus Mantra 6,-8.561555,115.420808,B39,,Fictional
+B39-8,Jl. Prof. Ida Bagus Mantra 7,-8.558318,115.427648,B39,,Fictional
+B39-9,Jl. Prof. Ida Bagus Mantra 8,-8.554114,115.433787,B39,,Fictional
+B39-10,Jl. Prof. Ida Bagus Mantra 10,-8.55321,115.440627,B39,,Fictional
+B39-11,Jl. Prof. Ida Bagus Mantra 12,-8.55557,115.447802,B39,,Fictional
+B40-1,Akah,-8.514494,115.401471,B40,,Fictional
+B40-2,Tegak 2,-8.49623,115.417312,B40,,Fictional
+B40-3,Br. Kelungah,-8.488463,115.433806,B40,,Fictional
+B40-4,Tegak 1,-8.468915,115.43515,B40,,Fictional
+B40-5,Br. Sindu Islam,-8.45642,115.45119,B40,,Fictional
+B40-6,SMP Negeri 2 Selat,-8.435922,115.46881,B40,,Fictional
+B40-7,Peringsari,-8.433047,115.46555,B40,,Fictional
+B40-8,Muncan,-8.42651,115.449519,B40,,Fictional
+B40-9,Selat 2,-8.421347,115.436213,B40,,Fictional
+B40-10,Menanga,-8.400859,115.439946,B40,,Fictional
+B41-1,SD Negeri 7 Bugbug,-8.488599,115.595504,B41,,Fictional
+B41-2,Puskesmas Karang Asem 1,-8.485859,115.6004,B41,,Fictional
+B41-3,Jl. Raya Manggis 4,-8.479919,115.609292,B41,,Fictional
+B41-4,SD Negeri 6 Subagan,-8.474647,115.617121,B41,,Fictional
+B41-5,Sanggar Kegiatan Belajar Amlapura,-8.468834,115.613569,B41,,Fictional
+B41-6,Banjar Galiran Subagan,-8.463391,115.608629,B41,,Fictional
+B41-7,SD Negeri 4 Subagan,-8.456076,115.601789,B41,,Fictional
+B41-8,SD Negeri 7 Subagan,-8.450389,115.60584,B41,,Fictional
+B41-9,Taman Pahlawan,-8.447875,115.609555,B41,,Fictional
+B41-10,Jl. Bhayangkara 2,-8.454765,115.618738,B41,,Fictional
+B41-11,Jl. Seraya Karangasem,-8.452586,115.622552,B41,,Fictional
+B41-12,Ujung Tengah,-8.459955,115.627757,B41,,Fictional
+B42-1,Puskesmas Pembantu Toyapakeh,-8.676817,115.491281,B42,,Fictional
+B42-2,Prapad,-8.672939,115.501435,B42,,Fictional
+B42-3,Jl. Raya Toya Pakeh - Ped,-8.677423,115.526639,B42,,Fictional
+B42-4,Ketapang Kauh,-8.674928,115.567084,B42,,Fictional
+B43-1,Desa Jungutbatu 2,-8.684385,115.444796,B43,,Fictional
+B43-2,Sekolah Ped,-8.689268,115.441199,B43,,Fictional
+B43-3,Pantai Lembongan Selatan 1,-8.691266,115.440318,B43,,Fictional
+B43-4,Jembatan Kuning 2,-8.693761,115.446067,B43,,Fictional
+B43-5,SD Negeri 2 Lembongan,-8.695533,115.45139,B43,,Fictional
+B43-6,Pantai Lembongan Selatan 2,-8.699702,115.447221,B43,,Fictional
+B44-1,Cekik,-8.188237,114.441117,B44,,Fictional
+B44-2,Gilimanuk 2,-8.177821,114.458501,B44,,Fictional
+B44-3,Sumberklampok 1,-8.168246,114.504096,B44,,Fictional
+B44-4,Sumberklampok 2,-8.156781,114.524242,B44,,Fictional
+B44-5,Labuan Lalang 2,-8.156637,114.559846,B44,,Fictional
+B44-6,SD N 5 Pejarakan,-8.155687,114.577084,B44,,Fictional
+B44-7,Pengumbahan,-8.147306,114.624051,B44,,Fictional
+B44-8,Jl. Seririt-Gilimanuk 1,-8.148101,114.636349,B44,,Fictional
+B45-1,Jl. Widuri,-8.572161,115.189528,B45,,Fictional
+B45-2,Desa Pemuteran,-8.565515,115.21119,B45,,Fictional
+B45-3,Jl. Raya Gerih,-8.552369,115.211599,B45,,Fictional
+B45-4,Jl. Badung VII,-8.525335,115.211744,B45,,Fictional
+B45-5,Blahkiuh,-8.510118,115.2102,B45,,Fictional
+B45-6,Mekar Bhuwana 2,-8.489033,115.219019,B45,,Fictional
+B45-7,Batulumbang,-8.466881,115.211262,B45,,Fictional
+B45-8,Carangsari,-8.451338,115.221181,B45,,Fictional
+B45-9,Jl. I. Gusti Ngurah Rai 1,-8.439494,115.222807,B45,,Fictional
+B45-10,Jl. I. Gusti Ngurah Rai 2,-8.424132,115.222861,B45,,Fictional
+B45-11,Pangsan,-8.409864,115.221426,B45,,Fictional
+B46-1,Tulamben 1,-8.285479,115.602134,B46,,Fictional
+B46-2,Tulamben 2,-8.295,115.609419,B46,,Fictional
+B46-3,Tulamben 3,-8.306049,115.615114,B46,,Fictional
+B46-4,Tulamben 4,-8.318635,115.616476,B46,,Fictional
+B46-5,Tulamben 5,-8.328228,115.615767,B46,,Fictional
+B46-6,Jl. I Ketut Natih 2,-8.333382,115.62347,B46,,Fictional
+B46-7,Jl. I Ketut Natih 4,-8.33538,115.633606,B46,,Fictional
+B46-8,Klinik Yasa,-8.335877,115.650118,B46,,Fictional
+B46-9,Pantai Amed,-8.345524,115.670363,B46,,Fictional
+B46-10,Jl. Raya Amed,-8.346799,115.673415,B46,,Fictional
+B47-1,Jl. Anyelir 1,-8.556971,115.107121,B47,,Fictional
+B47-2,Jl. Anyelir 2,-8.564901,115.102934,B47,,Fictional
+B47-3,SMPN 3 Tabanan 2,-8.571763,115.096094,B47,,Fictional
+B47-4,Beddha,-8.575208,115.094932,B47,,Fictional
+B47-5,Pejaten,-8.576474,115.10485,B47,,Fictional
+B47-6,Jl. Tanah Lot 7,-8.587116,115.118311,B47,,Fictional
+B47-7,Jl. Tanah Lot 6,-8.584973,115.124968,B47,,Fictional
+B47-8,Jl. Tanah Lot 5,-8.573445,115.140236,B47,,Fictional
+B47-9,Nyambu,-8.577559,115.146013,B47,,Fictional
+B47-10,Jl. Uma Pakel,-8.585452,115.153243,B47,,Fictional
+B47-11,SMPN 4 Kediri 2,-8.578282,115.160472,B47,,Fictional
+B47-12,Jl. Raya Denpasar-Gilimanuk 38,-8.566049,115.165368,B47,,Fictional
+B48-1,Jl. I Gusti Ngurah Rai 2,-8.55302,115.170527,B48,,Fictional
+B48-2,Jl. I Gusti Ngurah Rai 1,-8.532342,115.171362,B48,,Fictional
+B48-3,Jl. Raya Denpasar - Singaraja 8,-8.522803,115.173969,B48,,Fictional
+B48-4,Jl. Alas Kedaton,-8.516673,115.168647,B48,,Fictional
+B48-5,Batannyuh,-8.5067,115.167866,B48,,Fictional
+B48-6,Kuwum,-8.493246,115.169473,B48,,Fictional
+B48-7,"Jl. Wisnu Marga, Kuwum 3",-8.483888,115.170445,B48,,Fictional
+B48-8,"Jl. Wisnu Marga, Kuwum 2",-8.473816,115.170109,B48,,Fictional
+B48-9,Jl. Yudistira 2,-8.467703,115.17317,B48,,Fictional
+B48-10,Jl. Yudistira 3,-8.471438,115.180009,B48,,Fictional
+B48-11,Sembung,-8.469231,115.189482,B48,,Fictional
+B48-12,Jl. Raya Denpasar - Singaraja 7,-8.468825,115.187539,B48,,Fictional
+B48-13,Jl. Yudistira 1,-8.468779,115.173106,B48,,Fictional
+B48-14,"Jl. Wisnu Marga, Kuwum 1",-8.467957,115.164269,B48,,Fictional
+B48-15,Jl. Majapahit 1,-8.474042,115.152125,B48,,Fictional
+B48-16,Jl. Majapahit 2,-8.483897,115.151163,B48,,Fictional
+B48-17,Jl. Majapahit 3,-8.493662,115.149864,B48,,Fictional
+B48-18,Jl. Majapahit 4,-8.502034,115.146058,B48,,Fictional
+B48-19,Jl. Majapahit 5,-8.511465,115.143061,B48,,Fictional
+B48-20,Jl. Majapahit 6,-8.519747,115.138401,B48,,Fictional
+B48-21,Jl. Majapahit 7,-8.52896,115.134823,B48,,Fictional
+B49-1,Jl. Raya Sukawati,-8.591935,115.282625,B49,,Fictional
+B49-2,Delod Tunon,-8.584485,115.282234,B49,,Fictional
+B49-3,Batuan 2,-8.58292,115.270536,B49,,Fictional
+B49-4,Kebun Binatang Bali 2,-8.581175,115.265395,B49,,Fictional
+B49-5,Sekolah Okto,-8.573843,115.263942,B49,,Fictional
+B49-6,Jl. Raya Mawang 2,-8.56991,115.260854,B49,,Fictional
+B49-7,Jl. Raya Mawang 1,-8.555515,115.262016,B49,,Fictional
+B49-8,Jl. Raya Kengetan,-8.545515,115.256258,B49,,Fictional
+B49-9,Jl. Raya Tebongkang 3,-8.54726,115.250145,B49,,Fictional
+B49-10,Jl. Raya Tebongkang 2,-8.540398,115.246694,B49,,Fictional
+B49-11,Jl. Raya Tebongkang 1,-8.525199,115.242861,B49,,Fictional
+B50-1,Rumah Sakit Umum Family Husada,-8.540949,115.334687,B50 B92,,Fictional
+B50-2,Jl. I. Gusti Ngurah Rai 4,-8.535886,115.339464,B50,,Fictional
+B50-3,Gianyar 2,-8.527116,115.339019,B50,,Fictional
+B50-4,Gianyar 1,-8.518273,115.33703,B50,,Fictional
+B50-5,Bunutin,-8.511673,115.340817,B50,,Fictional
+B50-6,Tamanbali,-8.503354,115.34941,B50,,Fictional
+B50-7,Jl. Merdeka,-8.485949,115.350173,B50,,Fictional
+B50-8,Kantor Kecamatan Bangli,-8.464331,115.35455,B50,,Fictional
+B50-9,Br. Pande,-8.44896,115.358665,B50,,Fictional
+B50-10,Jl. Nusantara 2,-8.441618,115.355422,B50,,Fictional
+B50-11,Jl. Nusantara 1,-8.440325,115.355577,B50,,Fictional
+B50-12,Jl. Melati 2,-8.436184,115.351499,B50,,Fictional
+B50-13,Jl. Melati 1,-8.427966,115.349155,B50,,Fictional
+B50-14,Jl. Kresna 1,-8.422893,115.343061,B50,,Fictional
+B50-15,Jl. Kresna 2,-8.428246,115.337956,B50,,Fictional
+B50-16,Jl. Kresna 3,-8.435922,115.335332,B50,,Fictional
+B50-17,Susut Kelod,-8.439774,115.330372,B50,,Fictional
+B50-18,Susut 3,-8.442486,115.329728,B50,,Fictional
+B50-19,Susut 4,-8.449286,115.324905,B50,,Fictional
+B50-20,Balai Banjar Selat Peken,-8.43896,115.323678,B50,,Fictional
+B50-21,Susut 1,-8.432025,115.323942,B50,,Fictional
+B50-22,Susut 2,-8.433363,115.318156,B50,,Fictional
+B50-23,Pasar Tampaksiring,-8.429828,115.307811,B50,,Fictional
+B51-1,Lapangan Candra Bhuana,-8.443807,115.613124,B51,,Fictional
+B51-2,Jl. Serma Natih 2,-8.434593,115.608547,B51,,Fictional
+B51-3,Jl. Serma Natih 1,-8.437278,115.601708,B51,,Fictional
+B51-4,Rumah Sakit BaliMéd Karangasem,-8.446148,115.585023,B51,,Fictional
+B51-5,SMKN 1 Amlapura 2,-8.44179,115.575886,B51,,Fictional
+B51-6,SD Negeri 2 Bebandem,-8.438698,115.56584,B51,,Fictional
+B51-7,SMKN 1 Amlapura 1,-8.437658,115.560182,B51,,Fictional
+B51-8,Bebandem 4,-8.428906,115.551889,B51,,Fictional
+B51-9,Bebandem 3,-8.432125,115.544641,B51,,Fictional
+B51-10,Bebandem 2,-8.435669,115.539555,B51,,Fictional
+B51-11,Pasar Sibetan,-8.443146,115.54069,B51,,Fictional
+B51-12,Bebandem 1,-8.445741,115.535804,B51,,Fictional
+B52-1,Pasar Tukad Legawa,-8.18179,115.473597,B52,,Fictional
+B52-2,Pangiyahan,-8.190199,115.486431,B52,,Fictional
+B52-3,Jl. Raya Amlapura-Singaraja 3,-8.197776,115.496885,B52,,Fictional
+B52-4,Jl. Raya Amlapura-Singaraja 4,-8.206646,115.50921,B52,,Fictional
+B52-5,Jl. Raya Amlapura-Singaraja 5,-8.213987,115.522934,B52,,Fictional
+B52-6,Jl. Raya Amlapura-Singaraja 6,-8.221338,115.536703,B52,,Fictional
+B52-7,Jl. Raya Amlapura-Singaraja 7,-8.23141,115.54861,B52,,Fictional
+B52-8,Tianyar 2,-8.244729,115.542825,B52,,Fictional
+B52-9,Jl. Raya Amlapura-Singaraja 8,-8.232468,115.549519,B52,,Fictional
+B52-10,Jl. Raya Amlapura-Singaraja 9,-8.24057,115.561471,B52,,Fictional
+B52-11,Lapangan Voley Banjar Pesisi Pk,-8.25604,115.574015,B52,,Fictional
+B52-12,Jl. Raya Amlapura-Singaraja 10,-8.266022,115.584968,B52,,Fictional
+B53-1,Jl. Raya Sading 1,-8.606221,115.18842,B53,,Fictional
+B53-2,Jl. Raya Sading 2,-8.601998,115.193651,B53,,Fictional
+B53-3,Sading,-8.599295,115.197248,B53,,Fictional
+B53-4,Jl. Dewi Padi 3,-8.591854,115.206349,B53,,Fictional
+B53-5,Jl. Dewi Padi 2,-8.583336,115.204696,B53,,Fictional
+B53-6,Jl. Dewi Padi 1,-8.578391,115.215713,B53,,Fictional
+B53-7,Darmasaba 1,-8.579439,115.223597,B53,,Fictional
+B53-8,Darmasaba 2,-8.579647,115.231589,B53,,Fictional
+B53-9,Jl. Gatot Kaca 1,-8.579349,115.23901,B53,,Fictional
+B53-10,Jl. Gatot Kaca 2,-8.57953,115.244886,B53,,Fictional
+B53-11,Jl. Raya Singapadu,-8.580063,115.251989,B53,,Fictional
+B54-1,TK. Gana Kumara,-8.627269,115.264514,B54,,Fictional
+B54-2,Gang Merpati,-8.626944,115.265622,B54,,Fictional
+B54-3,Jl. Dewi Sri,-8.631682,115.264432,B54,,Fictional
+B54-4,Blok II B,-8.636184,115.267402,B54,,Fictional
+B54-5,SMP Cipta Dharma,-8.642523,115.276222,B54,,Fictional
+B54-6,Biaung 2,-8.637233,115.281099,B54,,Fictional
+B54-7,SD Negeri 1 Ketewel,-8.632288,115.284505,B54,,Fictional
+B54-8,SD Negeri 6 Ketewel,-8.625289,115.283833,B54,,Fictional
+B54-9,Jl. Kopral Wayan Limbuk,-8.625597,115.277012,B54,,Fictional
+B54-10,Jl. Batuyang 3,-8.621067,115.27426,B54,,Fictional
+B54-11,Jl. Batuyang 5,-8.616022,115.276512,B54,,Fictional
+B54-12,Jl. Drupadi 3,-8.614403,115.283061,B54,,Fictional
+B54-13,"SD Negeri 1, 2, 3 Guwang",-8.609955,115.283497,B54,,Fictional
+B54-14,Pasar Seni 3 Sukawati,-8.602975,115.280881,B54,,Fictional
+B55-1,Jl. Wisma Udayana 2,-8.564367,115.300654,B55,,Fictional
+B55-2,Jl. Wisma Udayana 1,-8.555416,115.302443,B55,,Fictional
+B55-3,Jl. Dharma Giri 2,-8.547333,115.313043,B55 B91,,Fictional
+B55-4,Jl. Dharma Giri 1,-8.54104,115.317166,B55,,Fictional
+B55-5,Jl. I. Gusti Ngurah Rai 3,-8.541682,115.332916,B55,,Fictional
+B55-6,Jl. I. Gusti Ngurah Rai 5,-8.539304,115.341626,B55 B58 B92,,Fictional
+B55-7,Jl. I. Gusti Ngurah Rai 7,-8.54189,115.349346,B55 B58,,Fictional
+B55-8,Temesi Selatan 1,-8.543481,115.363996,B55,,Fictional
+B55-9,Temesi Selatan 2,-8.544141,115.370754,B55 B92,,Fictional
+B55-10,Banjarangkan 2,-8.544928,115.377802,B55,,Fictional
+B55-11,Banjarangkan 3,-8.551881,115.380872,B55,,Fictional
+B55-12,Jl. Raya Batu Tabih 1,-8.552459,115.387975,B55,,Fictional
+B55-13,Jl. Raya Batu Tabih 2,-8.548309,115.393025,B55,,Fictional
+B55-14,SMA Negeri 1 Semarapura,-8.541275,115.394923,B55,,Fictional
+B55-15,Taman Puputan,-8.537541,115.40346,B55,,Fictional
+B55-16,Sampalan Tengah,-8.53708,115.417602,B55,,Fictional
+B55-17,Jl. Raya Sulang,-8.53868,115.422171,B55,,Fictional
+B55-18,Jl. Buay,-8.544186,115.424923,B55,,Fictional
+B55-19,Jl. Bima,-8.552495,115.430772,B55,,Fictional
+B55-20,Jl. Prof. Ida Bagus Mantra 9,-8.552369,115.438211,B55,,Fictional
+B55-21,Jl. Prof. Ida Bagus Mantra 11,-8.555298,115.446558,B55,,Fictional
+B56-1,Sekolah Luar Biasa Negeri B,-8.783092,115.184151,B56,,Fictional
+B56-2,Jl. Batur Raya,-8.791121,115.188111,B56,,Fictional
+B56-3,Jl. Taman Giri 2,-8.796627,115.190163,B56,,Fictional
+B56-4,Jl. Taman Giri 1,-8.79255,115.194251,B56,,Fictional
+B56-5,Universitas Dwijendra,-8.786872,115.197184,B56,,Fictional
+B56-6,Jl. Ngurah Rai 7,-8.787929,115.207956,B56,,Fictional
+B56-7,Jl. Ngurah Rai 8,-8.790967,115.213079,B56,,Fictional
+B56-8,SD Negeri 1 Benoa,-8.795271,115.217593,B56,,Fictional
+B57-1,SD Negeri 3 Gilimanuk,-8.176682,114.437366,B57,,Fictional
+B57-2,Jl. Raya Denpasar-Gilimanuk 2,-8.211646,114.448592,B57,,Fictional
+B57-3,Jl. Raya Denpasar-Gilimanuk 4,-8.226944,114.455095,B57,,Fictional
+B57-4,Jl. Raya Denpasar-Gilimanuk 5,-8.238445,114.466022,B57,,Fictional
+B57-5,Jl. Raya Denpasar-Gilimanuk 7,-8.250127,114.477593,B57,,Fictional
+B57-6,Melaya Tengah Kaja,-8.261275,114.487984,B57,,Fictional
+B57-7,Jl. Raya Denpasar-Gilimanuk 9,-8.292061,114.5103,B57,,Fictional
+B57-8,Jl. Raya Denpasar-Gilimanuk 10,-8.304792,114.517784,B57,,Fictional
+B57-9,Jl. Raya Denpasar-Gilimanuk 11,-8.324693,114.539927,B57,,Fictional
+B57-10,Jl. Raya Denpasar-Gilimanuk 12,-8.334286,114.551853,B57,,Fictional
+B57-11,Jl. Raya Pantai Cupel,-8.348698,114.574896,B57,,Fictional
+B57-12,Jl. Arjuna 1,-8.359403,114.582797,B57,,Fictional
+B57-13,Jl. Arjuna 3,-8.359069,114.597757,B57,,Fictional
+B58-1,Jl. Prof. Ida Bagus Mantra 1,-8.627495,115.294832,B58,,Fictional
+B58-2,Rangkan,-8.620904,115.299991,B58,,Fictional
+B58-3,Jl. Profesor Ida Bagus Mantra,-8.612658,115.307766,B58,,Fictional
+B58-4,Jl. Permata Pering,-8.601908,115.321117,B58,,Fictional
+B58-5,Saba 2,-8.592161,115.321453,B58,,Fictional
+B58-6,Saba 1,-8.583309,115.319755,B58,,Fictional
+B58-7,Gang Buttingg,-8.5716,115.333025,B58,,Fictional
+B58-8,Jl. Pantai Lebih 1,-8.564213,115.335649,B58,,Fictional
+B58-9,Jl. Pantai Lebih 2,-8.565714,115.343497,B58,,Fictional
+B58-10,Jl. Pantai Lebih 3,-8.579792,115.354877,B58,,Fictional
+B58-11,Jl. Prof. Ida Bagus Mantra 2,-8.573499,115.362807,B58,,Fictional
+B58-12,Jl. Raya Tulikup 3,-8.567767,115.367121,B58,,Fictional
+B58-13,Jl. Raya Tulikup 2,-8.560416,115.362352,B58,,Fictional
+B58-14,Jl. Raya Tulikup 1,-8.552378,115.359564,B58,,Fictional
+B58-15,Alun-Alun Kota Gianyar,-8.541727,115.329946,B58 B91 B92,,Fictional
+B59-1,Jl. Raya Desa Jagaraga - Denpasar 1,-8.093553,115.160009,B59,,Fictional
+B59-2,Jl. Raya Desa Jagaraga - Denpasar 2,-8.115542,115.164777,B59,,Fictional
+B59-3,Jl. Raya Desa Menyali,-8.125398,115.171471,B59,,Fictional
+B59-4,Jl. Raya Sawan - Sangsit,-8.147468,115.177775,B59,,Fictional
+B59-5,Pendem,-8.157929,115.180581,B59,,Fictional
+B60-1,BIMC Ubud,-8.487604,115.253887,B60,,Fictional
+B60-2,Jl. Raya Payangan 10,-8.476374,115.249019,B60,,Fictional
+B60-3,Jl. Raya Payangan 9,-8.464539,115.247575,B60,,Fictional
+B60-4,Jl. Raya Payangan 8,-8.453481,115.243215,B60,,Fictional
+B60-5,Jl. Raya Payangan 7,-8.44264,115.243806,B60 B90,,Fictional
+B60-6,Jl. Raya Payangan 4,-8.418599,115.24515,B60,,Fictional
+B60-7,Jl. Raya Payangan 3,-8.406013,115.246149,B60,,Fictional
+B61-1,Jl. Serma Arda,-8.521212,115.01495,B61,,Fictional
+B61-2,Jl. Raya Denpasar-Gilimanuk 27,-8.526709,114.99604,B61,,Fictional
+B61-3,Jl. Raya Denpasar-Gilimanuk 26,-8.511826,114.979855,B61,,Fictional
+B61-4,Jl. Banjar Surabrata,-8.476284,114.978501,B61,,Fictional
+B61-5,Jl. Pahlawan Desa Bongancina 4,-8.457821,114.981989,B61,,Fictional
+B61-6,Mundeh,-8.438571,114.978601,B61,,Fictional
+B61-7,Jl. Pahlawan Desa Bongancina 3,-8.412685,114.970827,B61,,Fictional
+B61-8,Jl. Pahlawan Desa Bongancina 2,-8.399186,114.952071,B61,,Fictional
+B61-9,Jl. Pahlawan Desa Bongancina 1,-8.391637,114.942916,B61,,Fictional
+B61-10,Antosari 3,-8.383924,114.956485,B61,,Fictional
+B61-11,Munduk Temu,-8.359566,114.962416,B61,,Fictional
+B61-12,Antosari 2,-8.344855,114.967221,B61,,Fictional
+B61-13,Antosari 1,-8.32377,114.967139,B61,,Fictional
+B61-14,Jl. Raya Pupuan,-8.314087,114.984687,B61,,Fictional
+B61-15,Bantiran,-8.30632,114.984832,B61,,Fictional
+B61-16,Sekolah Dasar Negeri Subuk,-8.290262,114.978411,B61,,Fictional
+B61-17,Jl. Raya Seririt-Pupuan 9,-8.274647,114.969991,B61,,Fictional
+B61-18,Jl. Raya Seririt-Pupuan 4,-8.244828,114.960309,B61,,Fictional
+B61-19,Ringdikit,-8.227929,114.945876,B61 B81,,Fictional
+B62-1,Puskesmas Kelan,-8.75453,115.177539,B62,,Fictional
+B62-2,Tuban 3,-8.739331,115.178465,B62,,Fictional
+B62-3,Mitra 10,-8.720136,115.196639,B62,,Fictional
+B62-4,Praja Raksaka Utara,-8.716465,115.206757,B62,,Fictional
+B62-5,Pesanggaran 1 (Indonesia Power),-8.716646,115.213297,B62,,Fictional
+B62-6,Suwung Batan Kendal,-8.710561,115.224151,B62,,Fictional
+B62-7,Jl. Pendidikan,-8.709259,115.228946,B62,,Fictional
+B62-8,SD Negeri 4 Sesetan,-8.701817,115.232507,B62,,Fictional
+B62-9,Jl. Kerta Dalem,-8.697776,115.234024,B62,,Fictional
+B62-10,Sekolah Santosa,-8.689141,115.238038,B62,,Fictional
+B63-1,Jl. Seririt-Singaraja 7,-8.161754,115.027466,B63,,Fictional
+B63-2,Jl. Buleleng 1 1,-8.159964,115.032144,B63,,Fictional
+B63-3,SDN 3 Kalibukbuk,-8.156537,115.04347,B63,,Fictional
+B63-4,Jl. Buleleng 1 2,-8.154665,115.047012,B63,,Fictional
+B63-5,SD NO 3 ANTURAN,-8.151555,115.052525,B63,,Fictional
+B63-6,Jl. Buleleng 1 3,-8.149087,115.057947,B63,,Fictional
+B63-7,Jl. Buleleng 1 4,-8.143743,115.058928,B63,,Fictional
+B63-8,Jl. Buleleng 1 5,-8.139385,115.062879,B63,,Fictional
+B63-9,Abakan,-8.135841,115.067856,B63,,Fictional
+B63-10,Jl. Laksamana Barat,-8.1317,115.071826,B63,,Fictional
+B63-11,Jl. Laksamana 1,-8.128083,115.077084,B63,,Fictional
+B63-12,Kaliuntu,-8.112495,115.084342,B63,,Fictional
+B63-13,Jl. A. Yani 2,-8.110579,115.087902,B63,,Fictional
+B64-1,Jl. Indra Jaya,-8.615461,115.197793,B64,,Fictional
+B64-2,Jl. Kerta Negara,-8.61292,115.200163,B64,,Fictional
+B64-3,Jl. Tunjung Tutur,-8.608562,115.203252,B64,,Fictional
+B64-4,Jl. Tunjung Tutur III,-8.603852,115.206122,B64,,Fictional
+B64-5,Jl. Hasanudin,-8.599738,115.209264,B64,,Fictional
+B64-6,Jl. Apit Telaga,-8.599566,115.213833,B64,,Fictional
+B64-7,Jl. Antasura 1,-8.599521,115.218983,B64,,Fictional
+B64-8,Jl. Cekomaria 2,-8.610886,115.226385,B64,,Fictional
+B64-9,Jl. Pertulaka,-8.617297,115.2305,B64,,Fictional
+B64-10,Jl. Kemuda 1,-8.625416,115.225967,B64,,Fictional
+B64-11,Jl. Bedahulu XX,-8.630986,115.21852,B64,,Fictional
+B64-12,Jl. Singasari Utara 2,-8.63123,115.212634,B64,,Fictional
+B64-13,Jl. Tunggul Ametung,-8.623192,115.209164,B64,,Fictional
+B64-14,Lapangan Bhineka,-8.624014,115.20386,B64,,Fictional
+B65-1,Jl. Kaputen Mudi,-8.447731,115.358874,B65,,Fictional
+B65-2,Jl. Erlangga 1,-8.445335,115.364995,B65,,Fictional
+B65-3,Jl. Erlangga 2,-8.448382,115.372407,B65,,Fictional
+B65-4,Jl. Erlangga 3,-8.444512,115.376176,B65,,Fictional
+B65-5,Jehem 5,-8.427505,115.373279,B65,,Fictional
+B65-6,Jehem 3,-8.422278,115.375241,B65,,Fictional
+B65-7,Jehem 1,-8.415723,115.377148,B65,,Fictional
+B65-8,Jehem 2,-8.418056,115.382125,B65,,Fictional
+B65-9,Jehem 4,-8.425913,115.384051,B65,,Fictional
+B65-10,Jl. Erlangga 4,-8.442206,115.386158,B65,,Fictional
+B65-11,Jl. Erlangga 5,-8.449665,115.38654,B65,,Fictional
+B65-12,Jl. Erlangga 6,-8.447052,115.389192,B65,,Fictional
+B65-13,Jl. Erlangga 7,-8.445778,115.402361,B65,,Fictional
+B65-14,Jl. Erlangga 8,-8.45028,115.408601,B65,,Fictional
+B65-15,Gang 19,-8.450316,115.412044,B65 B66,,Fictional
+B65-16,Jl. Raya Besakih 2,-8.439783,115.414641,B65 B66,,Fictional
+B65-17,Jl. Raya Besakih 1,-8.43009,115.417875,B65 B66,,Fictional
+B65-18,Rendang 8,-8.428083,115.435604,B65,,Fictional
+B65-19,Rendang 7,-8.423553,115.43366,B65,,Fictional
+B65-20,Rendang 6,-8.422803,115.436703,B65,,Fictional
+B65-21,Rendang 5,-8.414638,115.437566,B65,,Fictional
+B65-22,Rendang 4,-8.406284,115.439573,B65,,Fictional
+B65-23,Rendang 3,-8.398662,115.440708,B65,,Fictional
+B65-24,Rendang 2,-8.390588,115.443651,B65,,Fictional
+B65-25,Rendang 1,-8.384295,115.448165,B65,,Fictional
+B66-1,DISPENDA KLUNGKUNG,-8.535226,115.402634,B66 B92,,Fictional
+B66-2,Jl. Ayani,-8.520995,115.401417,B66,,Fictional
+B66-3,Semarapura Kaja 2,-8.511465,115.401953,B66,,Fictional
+B66-4,Jl. Raya Besakih 8,-8.502071,115.403996,B66,,Fictional
+B66-5,Jl. Raya Besakih 7,-8.484186,115.401172,B66,,Fictional
+B66-6,Jl. Raya Besakih 6,-8.478996,115.399818,B66,,Fictional
+B66-7,Jl. Raya Besakih 5,-8.47745,115.398093,B66,,Fictional
+B66-8,Pesaban,-8.472622,115.401035,B66,,Fictional
+B66-9,Jl. Raya Besakih 4,-8.462893,115.406249,B66,,Fictional
+B66-10,Jl. Raya Besakih 3,-8.454828,115.408965,B66,,Fictional
+B67-1,Jl. Raya Sangkan Guning-Sidemen 3,-8.469367,115.444214,B67,,Fictional
+B67-2,Jl. Raya Sangkan Guning-Sidemen 2,-8.462694,115.448774,B67,,Fictional
+B67-3,Jl. Raya Sangkan Guning-Sidemen 1,-8.455588,115.452007,B67,,Fictional
+B67-4,Sinduwati,-8.449702,115.457911,B67,,Fictional
+B67-5,Sidemen 2,-8.444014,115.461571,B67,,Fictional
+B67-6,Sidemen 1,-8.437685,115.466303,B67,,Fictional
+B67-7,Jl. Baledan,-8.438752,115.48079,B67,,Fictional
+B67-8,SMA Negeri 1 Selat,-8.44179,115.485995,B67,,Fictional
+B67-9,Selat Kelod 2,-8.44745,115.491281,B67,,Fictional
+B67-10,SD Negeri 2 Duda Timur,-8.44594,115.499709,B67,,Fictional
+B67-11,Duda 1,-8.447776,115.508011,B67,,Fictional
+B67-12,Banjar Adat Karanganyar,-8.445506,115.515804,B67,,Fictional
+B67-13,Duda 2,-8.44726,115.523079,B67,,Fictional
+B67-14,Pasar Telaga Sibetan,-8.44821,115.529982,B67,,Fictional
+B67-15,Sibetan 3,-8.446917,115.536585,B67,,Fictional
+B67-16,SMK Negeri 1 Bebandem,-8.44198,115.540718,B67,,Fictional
+B67-17,Sibetan 2,-8.433156,115.541562,B67,,Fictional
+B67-18,Sibetan 1,-8.429729,115.550636,B67,,Fictional
+B67-19,SD Negeri 1 Bebandem,-8.438526,115.560627,B67,,Fictional
+B67-20,Bebandem 5,-8.433752,115.567112,B67,,Fictional
+B67-21,Pasar Budakeling,-8.428644,115.571635,B67,,Fictional
+B67-22,Budakeling 2,-8.43264,115.584805,B67,,Fictional
+B67-23,SD Negeri 1 Padangkerta,-8.434593,115.589882,B67,,Fictional
+B67-24,SD Negeri 5 Padangkerta,-8.430687,115.59158,B67,,Fictional
+B67-25,SMK Nasional Amlapura,-8.438237,115.594296,B67,,Fictional
+B67-26,SD Insan Mandiri,-8.444159,115.601072,B67,,Fictional
+B67-27,Pasar Senggol Amlapura,-8.449222,115.606776,B67 B68,,Fictional
+B68-1,Jl. I Ketut Natih 5,-8.334548,115.63723,B68,,Fictional
+B68-2,Jl. I Ketut Natih 3,-8.336492,115.627566,B68,,Fictional
+B68-3,Jl. I Ketut Natih 1,-8.340633,115.619264,B68,,Fictional
+B68-4,Jl. Ida Ketut Jelantik 1,-8.353255,115.613161,B68,,Fictional
+B68-5,Jl. Ida Ketut Jelantik 2,-8.360868,115.611953,B68,,Fictional
+B68-6,Jl. Ida Kt Djelantik 1,-8.367505,115.613342,B68,,Fictional
+B68-7,Jl. Ida Kt Djelantik 2,-8.370976,115.609619,B68,,Fictional
+B68-8,Jl. Ida Kt Djelantik 3,-8.375823,115.605922,B68,,Fictional
+B68-9,Culik 2,-8.377441,115.599246,B68,,Fictional
+B68-10,Kesimpar 1,-8.380226,115.595005,B68,,Fictional
+B68-11,Kesimpar 2,-8.385995,115.600363,B68,,Fictional
+B68-12,Jl. Ida Kt Djelantik 4,-8.390841,115.600191,B68,,Fictional
+B68-13,Jl. Ida Kt Djelantik 5,-8.396338,115.596503,B68,,Fictional
+B68-14,Jl. Ida Kt Djelantik 6,-8.40151,115.591199,B68,,Fictional
+B68-15,Ababi 1,-8.412839,115.588429,B68,,Fictional
+B68-16,Ababi 2,-8.421013,115.591744,B68,,Fictional
+B68-17,Jl. Untung Surapati,-8.432052,115.591163,B68,,Fictional
+B68-18,Desa Pakraman Dukuh,-8.43896,115.595377,B68,,Fictional
+B68-19,SMA Negeri 2 Amlapura,-8.443165,115.6002,B68,,Fictional
+B69-1,Perama,-8.52594,115.504332,B69,,Fictional
+B69-2,SMK Negeri 1 Manggis,-8.520362,115.497266,B69,,Fictional
+B69-3,Antiga Kelod 1,-8.511989,115.491362,B69,,Fictional
+B69-4,Antiga Kelod 2,-8.510524,115.498874,B69,,Fictional
+B69-5,Puskesmas Manggis 2,-8.507441,115.50356,B69,,Fictional
+B69-6,Manggis 2,-8.494114,115.518456,B69,,Fictional
+B69-7,Jl. Raya Manggis 1,-8.495181,115.526621,B69,,Fictional
+B69-8,Jl. Raya Manggis 2,-8.497866,115.53455,B69,,Fictional
+B69-9,Jl. Raya Manggis 3,-8.499132,115.543797,B69,,Fictional
+B69-10,Jl. Raya Sengkidu 1,-8.50443,115.559101,B69,,Fictional
+B69-11,SD Negeri 3 Bugbug,-8.510416,115.571798,B69,,Fictional
+B69-12,SD Negeri 6 Bugbug,-8.503879,115.581017,B69,,Fictional
+B69-13,Jl. Raya Sengkidu 2,-8.498463,115.582434,B69,,Fictional
+B69-14,Jl. Raya Sengkidu 3,-8.492568,115.587321,B69,,Fictional
+B70-1,SD No. 5 Tejakula,-8.131736,115.354396,B70,,Fictional
+B70-2,Jl. Raya Singaraja - Amlapura 1,-8.13509,115.366975,B70,,Fictional
+B70-3,Benben,-8.146754,115.402734,B70,,Fictional
+B70-4,Jl. Raya Singaraja - Amlapura 2,-8.153345,115.41891,B70,,Fictional
+B70-5,Jl. Raya Singaraja - Amlapura 3,-8.162188,115.445204,B70,,Fictional
+B70-6,Tamansari,-8.177251,115.464332,B70,,Fictional
+B70-7,SD Negeri 8 Tianyar Barat,-8.187306,115.472625,B70,,Fictional
+B71-1,Jl. Raya Penelokan 1,-8.086365,115.175005,B71,,Fictional
+B71-2,Jl. Raya Penelokan 3,-8.095154,115.175849,B71,,Fictional
+B71-3,Jl. Raya Penelokan 4,-8.103807,115.177584,B71,,Fictional
+B71-4,Jl. Raya Penelokan 5,-8.111103,115.182461,B71,,Fictional
+B71-5,Jl. Raya Penelokan 6,-8.118354,115.187157,B71,,Fictional
+B71-6,SD NEGERI 1 BILA,-8.126013,115.191471,B71,,Fictional
+B71-7,Jl. Raya Penelokan 8,-8.135542,115.20366,B71,,Fictional
+B71-8,Pasar Tamblang 2,-8.141004,115.200372,B71,,Fictional
+B72-1,Jl. Raya Penelokan 2,-8.092939,115.175895,B72,,Fictional
+B72-2,TK MURNI KUSUMA DESA BENGKALA,-8.109069,115.180527,B72,,Fictional
+B72-3,Jl. Raya Penelokan 7,-8.120325,115.188156,B72,,Fictional
+B72-4,Pasar Tamblang 1,-8.138716,115.201417,B72,,Fictional
+B72-5,SD N 4 PAKISAN,-8.150895,115.208656,B72,,Fictional
+B72-6,Pasar Tamblang 3,-8.153065,115.218883,B72,,Fictional
+B72-7,Pasar Tamblang 4,-8.160696,115.226167,B72,,Fictional
+B72-8,Pasar Tamblang 5,-8.173373,115.229328,B72,,Fictional
+B72-9,Pasar Tamblang 7,-8.187034,115.229246,B72,,Fictional
+B72-10,Pasar Tamblang 6,-8.182125,115.237357,B72,,Fictional
+B72-11,Pasar Tamblang 8,-8.189096,115.238047,B72,,Fictional
+B72-12,Pasar Tamblang 9,-8.202432,115.240454,B72,,Fictional
+B72-13,Pasar Tamblang 10,-8.216365,115.236131,B72,,Fictional
+B72-14,Tangguan,-8.222649,115.263015,B72,,Fictional
+B72-15,Puskesmas Kintamani I,-8.221338,115.274514,B72,,Fictional
+B72-16,Jl. Raya Pelaga 1,-8.218562,115.288856,B72,,Fictional
+B72-17,Jl. Raya Pelaga 2,-8.215172,115.300899,B72,,Fictional
+B72-18,Jl. Raya Pelaga 3,-8.210506,115.310926,B72,,Fictional
+B72-19,Jl. Raya Penelokan 9,-8.206338,115.321935,B72,,Fictional
+B72-20,Jl. Raya Penelokan 10,-8.215949,115.322134,B72,,Fictional
+B72-21,Jl. Raya Penelokan 11,-8.224819,115.324005,B72,,Fictional
+B72-22,Kertabuana,-8.258888,115.337384,B72,,Fictional
+B72-23,Pasar Kintamani 2,-8.260063,115.347411,B72,,Fictional
+B73-1,Kintamani 1,-8.257839,115.350627,B73,,Fictional
+B73-2,Kintamani 2,-8.265597,115.354169,B73 B74,,Fictional
+B73-3,Jl. Raya Penelokan 15,-8.28179,115.365749,B73,,Fictional
+B73-4,Kedisan 4,-8.277333,115.372234,B73,,Fictional
+B73-5,Kedisan 3,-8.277125,115.378529,B73,,Fictional
+B73-6,Jati,-8.266627,115.38396,B73,,Fictional
+B73-7,Kedisan 2,-8.26179,115.391335,B73,,Fictional
+B73-8,Kedisan 1,-8.252188,115.39673,B73,,Fictional
+B73-9,Dalem,-8.244096,115.401035,B73,,Fictional
+B73-10,Yeh Panas 2,-8.226365,115.409537,B73,,Fictional
+B73-11,Jl. Bantas 6,-8.219892,115.41604,B73,,Fictional
+B73-12,Jl. Bantas 3,-8.210895,115.412934,B73,,Fictional
+B73-13,Jl. Bantas 2,-8.208825,115.406367,B73,,Fictional
+B73-14,Belingkang,-8.21604,115.403878,B73,,Fictional
+B73-15,Kayupadi 2,-8.216239,115.401508,B73,,Fictional
+B73-16,Jl. Bantas 4,-8.211212,115.40634,B73,,Fictional
+B73-17,Jl. Bantas 1,-8.207034,115.408792,B73,,Fictional
+B73-18,Jl. Bantas 5,-8.215696,115.414414,B73,,Fictional
+B73-19,Ulundani,-8.218951,115.418247,B73,,Fictional
+B73-20,Jl. Kulkul 1,-8.225995,115.424687,B73,,Fictional
+B74-1,Jl. I Wayan Lunga 2,-8.43604,115.279364,B74,,Fictional
+B74-2,Jl. I Wayan Lunga 1,-8.423391,115.27901,B74,,Fictional
+B74-3,Lod Sema,-8.400027,115.289128,B74,,Fictional
+B74-4,Bonjaka,-8.386528,115.298547,B74,,Fictional
+B74-5,Sebatu 2,-8.37274,115.298756,B74,,Fictional
+B74-6,Sebatu 1,-8.362378,115.303279,B74,,Fictional
+B74-7,Pisang Kaja 5,-8.341175,115.312134,B74,,Fictional
+B74-8,Pisang Kaja 4,-8.329123,115.313297,B74,,Fictional
+B74-9,Abuan,-8.319575,115.313097,B74,,Fictional
+B74-10,Pisang Kaja 3,-8.304892,115.31386,B74,,Fictional
+B74-11,Jl. Raya Payangan 2,-8.293282,115.317493,B74,,Fictional
+B74-12,Jl. Raya Payangan 1,-8.29009,115.32287,B74,,Fictional
+B74-13,Pisang Kaja 2,-8.286863,115.332525,B74,,Fictional
+B74-14,Pisang Kaja 1,-8.277495,115.340282,B74,,Fictional
+B74-15,Jl. Raya Penelokan 14,-8.277514,115.349936,B74,,Fictional
+B74-16,Telemba,-8.282179,115.362652,B74,,Fictional
+B74-17,Batur Tengah 1,-8.258038,115.349464,B74,,Fictional
+B74-18,Jl. Raya Penelokan 13,-8.259114,115.342207,B74,,Fictional
+B74-19,Jl. Raya Penelokan 12,-8.254602,115.335132,B74,,Fictional
+B75-1,Jl. Raya Amlapura-Singaraja 2,-8.089304,115.129183,B75,,Fictional
+B75-2,Sangsit 1,-8.096013,115.141308,B75,,Fictional
+B75-3,Sangsit 2,-8.103635,115.145223,B75,,Fictional
+B75-4,Sangsit 3,-8.11179,115.14782,B75,,Fictional
+B75-5,Sangsit 4,-8.115642,115.141063,B75,,Fictional
+B75-6,Sangsit 5,-8.121058,115.140872,B75,,Fictional
+B75-7,Kelodan Sawan 1,-8.133237,115.152443,B75,,Fictional
+B75-8,Kelodan Sawan 2,-8.140705,115.156267,B75,,Fictional
+B75-9,Dukuh,-8.150452,115.160754,B75,,Fictional
+B75-10,Kubukili,-8.145967,115.166957,B75,,Fictional
+B75-11,Desa Sawan 2,-8.14132,115.171898,B75,,Fictional
+B75-12,Desa Sawan Utara,-8.151618,115.164269,B75,,Fictional
+B75-13,Rarangan,-8.14528,115.158347,B75,,Fictional
+B75-14,Sawan 4,-8.136844,115.154487,B75,,Fictional
+B75-15,Sawan 3,-8.136429,115.151253,B75,,Fictional
+B75-16,Sawan 2,-8.140163,115.143896,B75,,Fictional
+B75-17,Sawan 1,-8.137405,115.139882,B75,,Fictional
+B76-1,Jl. A. Yani 1,-8.118734,115.074578,B76,,Fictional
+B76-2,Jl. Kumba Karna,-8.12462,115.076358,B76,,Fictional
+B76-3,SD N 1 Baktiseraga,-8.126736,115.079564,B76,,Fictional
+B76-4,Jl. Srikandi 1,-8.127089,115.084768,B76,,Fictional
+B76-5,Jl. Srikandi 2,-8.137929,115.091553,B76,,Fictional
+B76-6,Jl. Srikandi 3,-8.143282,115.094759,B76,,Fictional
+B76-7,Jl. Srikandi 5,-8.148436,115.098256,B76,,Fictional
+B76-8,Jl. Srikandi 6,-8.14953,115.093942,B76,,Fictional
+B76-9,Jl. Srikandi 4,-8.148137,115.100227,B76,,Fictional
+B76-10,Jl. Mayor Metra 2,-8.142405,115.106985,B76,,Fictional
+B76-11,Lemahmantung,-8.146266,115.111353,B76,,Fictional
+B76-12,Sukasada 2,-8.147188,115.118247,B76,,Fictional
+B76-13,Jl. Pulau Menjangan 4,-8.148363,115.124541,B76,,Fictional
+B76-14,Jl. Pulau Menjangan 3,-8.142984,115.12445,B76,,Fictional
+B76-15,Jl. Pulau Menjangan 2,-8.137758,115.122779,B76,,Fictional
+B76-16,Jl. Pulau Menjangan 1,-8.132288,115.12109,B76,,Fictional
+B76-17,Jl. Pulau Irian 2,-8.127288,115.119628,B76,,Fictional
+B76-18,Jl. Pulau Irian 1,-8.123535,115.123179,B76,,Fictional
+B76-19,Nagasepaha 2,-8.119277,115.125322,B76,,Fictional
+B76-20,Nagasepaha 1,-8.116284,115.126975,B76,,Fictional
+B77-1,Jl. Wanagiri 2,-8.231781,115.123034,B77,,Fictional
+B77-2,Jl. Wanagiri 3,-8.236655,115.127793,B77,,Fictional
+B77-3,Jl. Wanagiri 5,-8.236872,115.136685,B77,,Fictional
+B77-4,Jl. Pancasari 1,-8.237875,115.139019,B77,,Fictional
+B78-1,Jl. Seririt-Singaraja 1,-8.192532,114.939673,B78,,Fictional
+B78-2,SMA Sukasada,-8.192098,114.947938,B78,,Fictional
+B78-3,SD NEGERI 1 JOANYAR,-8.19887,114.954369,B78,,Fictional
+B78-4,Tegalsari Seririt 2,-8.199955,114.959446,B78,,Fictional
+B78-5,Lebah,-8.194168,114.970263,B78,,Fictional
+B78-6,Jl. Dencarik-Vihara,-8.189783,114.973733,B78,,Fictional
+B78-7,Pengayaman,-8.184231,114.983097,B78,,Fictional
+B78-8,Jl. Seririt-Singaraja 2,-8.184313,114.988401,B78,,Fictional
+B78-9,SD N 3 TEMUKUS,-8.177423,115.006649,B78,,Fictional
+B78-10,Jl. Seririt-Singaraja 3,-8.169421,115.010391,B78,,Fictional
+B78-11,Jl. Seririt-Singaraja 4,-8.166157,115.013315,B78,,Fictional
+B78-12,Jl. Seririt-Singaraja 5,-8.165063,115.019891,B78,,Fictional
+B78-13,Jl. Seririt-Singaraja 6,-8.162297,115.026067,B78,,Fictional
+B79-1,Jl. Nengah Nastra 2,-8.192152,114.799255,B79,,Fictional
+B79-2,Gerokgak 2,-8.191799,114.805767,B79,,Fictional
+B79-3,Jl. Seririt–Gilimanuk 1,-8.200344,114.833424,B79,,Fictional
+B79-4,Jl. Seririt–Gilimanuk 2,-8.200886,114.855404,B79,,Fictional
+B79-5,Jl. Seririt–Gilimanuk 3,-8.199837,114.868365,B79,,Fictional
+B79-6,SD Banjar,-8.198996,114.87802,B79,,Fictional
+B79-7,Delodrurung,-8.204159,114.882407,B79,,Fictional
+B79-8,Jl. Seririt–Gilimanuk 4,-8.20094,114.896939,B79,,Fictional
+B79-9,Dajan Rurung 1,-8.196627,114.90465,B79,,Fictional
+B79-10,Dajan Rurung 2,-8.194991,114.914078,B79,,Fictional
+B79-11,SMA PGRI Seririt,-8.193255,114.925967,B79,,Fictional
+B80-1,Jl. Seririt-Gilimanuk 2,-8.146519,114.65832,B80,,Fictional
+B80-2,Sendangdalam,-8.148671,114.669346,B80,,Fictional
+B80-3,Karang,-8.14651,114.684678,B80,,Fictional
+B80-4,Kertakawat,-8.15019,114.696658,B80,,Fictional
+B80-5,Gondol,-8.155723,114.708102,B80,,Fictional
+B80-6,Taman Gerokgak 1,-8.164286,114.72861,B80,,Fictional
+B80-7,Madan,-8.170542,114.740372,B80,,Fictional
+B80-8,Taman Gerokgak 2,-8.177188,114.748837,B80,,Fictional
+B80-9,Tukadpule,-8.182315,114.760136,B80,,Fictional
+B80-10,Batuagung,-8.183363,114.782543,B80,,Fictional
+B80-11,Jl. Nengah Nastra 1,-8.1884,114.79762,B80,,Fictional
+B81-1,Jl. Raya Seririt-Pupuan 8,-8.260316,114.970191,B81,,Fictional
+B81-2,Jl. Raya Seririt-Pupuan 7,-8.254322,114.965804,B81,,Fictional
+B81-3,Jl. Raya Seririt-Pupuan 6,-8.250823,114.967584,B81,,Fictional
+B81-4,Jl. Raya Seririt-Pupuan 5,-8.246429,114.961535,B81,,Fictional
+B81-5,Jl. Raya Seririt-Pupuan 3,-8.239955,114.956022,B81,,Fictional
+B81-6,TK Wijaya Kumara,-8.234584,114.950681,B81,,Fictional
+B81-7,Jl. Raya Seririt-Pupuan 2,-8.219828,114.94109,B81,,Fictional
+B81-8,Jl. Raya Seririt-Pupuan 1,-8.21255,114.940336,B81,,Fictional
+B81-9,Kelodan,-8.197369,114.935359,B81,,Fictional
+B82-1,Penginuman,-8.180235,114.438356,B82,,Fictional
+B82-2,Jl. Raya Denpasar-Gilimanuk 1,-8.209557,114.448065,B82,,Fictional
+B82-3,Jl. Raya Denpasar-Gilimanuk 3,-8.223128,114.453124,B82,,Fictional
+B82-4,Klatakan,-8.234168,114.462262,B82,,Fictional
+B82-5,Jl. Raya Denpasar-Gilimanuk 6,-8.243508,114.472062,B82,,Fictional
+B82-6,Sumbersari,-8.253689,114.480609,B82,,Fictional
+B82-7,Jl. Raya Denpasar-Gilimanuk 8,-8.26481,114.48951,B82,,Fictional
+B82-8,Pangkung Tanah Kangin,-8.257052,114.508011,B82,,Fictional
+B82-9,Karangsari,-8.258662,114.518456,B82,,Fictional
+B83-1,Pengambengan,-8.391175,114.587175,B83,,Fictional
+B83-2,Danau Buyan 1,-8.386564,114.593942,B83,,Fictional
+B83-3,Danau Buyan 2,-8.380769,114.598365,B83,,Fictional
+B83-4,Danau Buyan 3,-8.373734,114.598946,B83,,Fictional
+B83-5,Danau Buyan 4,-8.369964,114.603306,B83,,Fictional
+B83-6,Danau Buyan 5,-8.369774,114.609591,B83,,Fictional
+B83-7,Danau Buyan 6,-8.370995,114.615777,B83,,Fictional
+B83-8,Gatot Subroto,-8.362722,114.622062,B83,,Fictional
+B83-9,Rajawali,-8.354241,114.626131,B83,,Fictional
+B83-10,Jl. Pengastian,-8.345108,114.626104,B83,,Fictional
+B83-11,Jl. Dahlia,-8.346212,114.622906,B83,,Fictional
+B84-1,Perancak 5,-8.405461,114.628501,B84,,Fictional
+B84-2,Perancak 4,-8.398915,114.630681,B84,,Fictional
+B84-3,Perancak 3,-8.392342,114.628093,B84,,Fictional
+B84-4,Perancak 2,-8.383734,114.626494,B84,,Fictional
+B84-5,Perancak 1,-8.375262,114.628311,B84,,Fictional
+B84-6,Jl. Mujair,-8.377812,114.634133,B84,,Fictional
+B84-7,Loloan Timur 2,-8.36962,114.642688,B84,,Fictional
+B84-8,Ngurah Rai 3,-8.361718,114.641926,B84,,Fictional
+B84-9,Ngurah Rai 2,-8.360895,114.633243,B84,,Fictional
+B84-10,Ngurah Rai 1,-8.360841,114.632271,B84,,Fictional
+B84-11,Jl. Raya Denpasar-Gilimanuk 13,-8.367269,114.665177,B84,,Fictional
+B84-12,Jl. Raya Denpasar-Gilimanuk 14,-8.37123,114.667856,B84,,Fictional
+B84-13,Jl. Raya Denpasar-Gilimanuk 15,-8.372532,114.670754,B84,,Fictional
+B84-14,Jl. Raya Denpasar-Gilimanuk 17,-8.371022,114.67723,B84,,Fictional
+B84-15,Jl. Raya Denpasar-Gilimanuk 18,-8.374222,114.684514,B84,,Fictional
+B85-1,Jl. Raya Kerambitan 4,-8.557378,115.074096,B85,,Fictional
+B85-2,Jl. Raya Kerambitan 3,-8.546655,115.079337,B85,,Fictional
+B85-3,Jl. Pahlawan Lejeh 1,-8.544548,115.087829,B85,,Fictional
+B85-4,Jl. Pahlawan Lejeh 2,-8.547288,115.092743,B85,,Fictional
+B85-5,Jl. Garuda 2,-8.544069,115.104042,B85,,Fictional
+B85-6,Jl. Garuda 1,-8.537342,115.107184,B85,,Fictional
+B85-7,Jl. Raya Denpasar-Gilimanuk 37,-8.533779,115.111335,B85,,Fictional
+B85-8,Rumah Sakit Dharma Kerti,-8.53726,115.120118,B85,,Fictional
+B86-1,Jl. Raya Denpasar-Gilimanuk 28,-8.499476,115.034124,B86,,Fictional
+B86-2,Jl. Raya Denpasar-Gilimanuk 29,-8.496013,115.041935,B86,,Fictional
+B86-3,Jl. Raya Denpasar-Gilimanuk 30,-8.494241,115.047802,B86,,Fictional
+B86-4,Jl. Raya Denpasar-Gilimanuk 31,-8.504729,115.070118,B86,,Fictional
+B86-5,Jl. Raya Denpasar-Gilimanuk 35,-8.508291,115.076367,B86,,Fictional
+B86-6,Jl. Raya Denpasar-Gilimanuk 34,-8.508137,115.075332,B86,,Fictional
+B86-7,Jl. Raya Denpasar-Gilimanuk 32,-8.512405,115.070263,B86,,Fictional
+B86-8,Meliling 2,-8.521022,115.068329,B86,,Fictional
+B86-9,Kerambitan 1,-8.513571,115.069918,B86,,Fictional
+B86-10,Jl. Raya Denpasar-Gilimanuk 33,-8.507984,115.073488,B86,,Fictional
+B86-11,Jl. Raya Denpasar-Gilimanuk 36,-8.510163,115.082134,B86,,Fictional
+B86-12,Kerambitan 2,-8.518246,115.082189,B86,,Fictional
+B86-13,Kerambitan 3,-8.526808,115.082543,B86,,Fictional
+B86-14,Jl. Raya Kerambitan 1,-8.535199,115.083833,B86,,Fictional
+B86-15,Jl. Raya Kerambitan 2,-8.543535,115.081081,B86,,Fictional
+B86-16,Jl. Raya Kerambitan 5,-8.560271,115.072716,B86,,Fictional
+B86-17,Jl. Raya Kerambitan 6,-8.5633,115.066594,B86,,Fictional
+B87-1,Yeh Gangga 1,-8.582215,115.076494,B87,,Fictional
+B87-2,Yeh Gangga 2,-8.582703,115.08247,B87,,Fictional
+B87-3,Yeh Gangga 3,-8.577423,115.08604,B87,,Fictional
+B87-4,Yeh Gangga 4,-8.571203,115.088111,B87,,Fictional
+B87-5,Jl. Kalanganyar Sudimara,-8.569376,115.081889,B87,,Fictional
+B87-6,Sudimara 2,-8.565732,115.090854,B87,,Fictional
+B87-7,Sudimara 1,-8.560949,115.095095,B87,,Fictional
+B87-8,Gubug 1,-8.553183,115.101916,B87,,Fictional
+B87-9,Gubug 2,-8.549928,115.10624,B87,,Fictional
+B87-10,Jl. Dokter Insinyur Soekarno 1,-8.544846,115.109428,B87,,Fictional
+B87-11,SMK Bintang Persada Barat,-8.538463,115.111417,B87,,Fictional
+B87-12,Jl. Pulau Seribu,-8.536781,115.118865,B87,,Fictional
+B87-13,Jl. Kaswari,-8.535045,115.124886,B87,,Fictional
+B87-14,Jl. Gunung Agung 1,-8.520986,115.129101,B87,,Fictional
+B87-15,Jl. Gunung Agung 2,-8.514964,115.130799,B87,,Fictional
+B87-16,Jl. Tabanan III 3,-8.509349,115.132389,B87,,Fictional
+B87-17,Jl. Rajawali,-8.511311,115.128292,B87,,Fictional
+B88-1,Jl. Raya Denpasar - Singaraja 2,-8.406329,115.194142,B88,,Fictional
+B88-2,Luwus 1,-8.414439,115.194514,B88,,Fictional
+B88-3,Luwus 3,-8.422541,115.194605,B88,,Fictional
+B88-4,Perean Tengah,-8.430868,115.198756,B88,,Fictional
+B88-5,Jl. Raya Denpasar - Singaraja 3,-8.438779,115.195858,B88,,Fictional
+B88-6,Jl. Raya Denpasar - Singaraja 4,-8.445895,115.191526,B88,,Fictional
+B88-7,Jl. Raya Denpasar - Singaraja 5,-8.461311,115.186367,B88,,Fictional
+B88-8,Jl. Raya Denpasar - Singaraja 6,-8.468807,115.185658,B88,,Fictional
+B88-9,Sembung Mengwi 1,-8.474774,115.195731,B88,,Fictional
+B88-10,Sembung Mengwi 2,-8.482848,115.194005,B88,,Fictional
+B88-11,Sembung Mengwi 3,-8.490823,115.192461,B88,,Fictional
+B88-12,Sobangan 1,-8.503571,115.187421,B88,,Fictional
+B88-13,Sobangan 2,-8.512532,115.187784,B88,,Fictional
+B88-14,Baha 1,-8.528083,115.189382,B88,,Fictional
+B88-15,Baha 2,-8.537125,115.187339,B88,,Fictional
+B88-16,Jl. Badung IV 1,-8.551709,115.181217,B88,,Fictional
+B88-17,Jl. Badung IV 2,-8.55981,115.179046,B88,,Fictional
+B89-1,Jl. Raya Kapal,-8.567432,115.176585,B89,,Fictional
+B89-2,Simpang Panglan Utara,-8.568888,115.181462,B89,,Fictional
+B89-3,Jl. Raya Panglan 3,-8.563969,115.185795,B89,,Fictional
+B89-4,Jl. Raya Panglan 2,-8.558626,115.189264,B89,,Fictional
+B89-5,Jl. Raya Panglan 1,-8.55311,115.192271,B89,,Fictional
+B89-6,Jl. Raya Penarungan,-8.54943,115.196948,B89,,Fictional
+B89-7,Jl. Gunung Batur 1,-8.541863,115.203742,B89,,Fictional
+B89-8,Jl. Puspa Resti,-8.542324,115.21,B89,,Fictional
+B89-9,Jl. Raya Mambal,-8.545769,115.21515,B89,,Fictional
+B89-10,Jl. Badung V,-8.556465,115.218783,B89,,Fictional
+B89-11,Jl. Raya Sibang Kaja,-8.562803,115.22069,B89,,Fictional
+B89-12,Jl. Sibanggede V,-8.579403,115.222461,B89,,Fictional
+B89-13,Sibanggede 2,-8.57962,115.229664,B89,,Fictional
+B89-14,Jl. Raya Angantaka 1,-8.579819,115.236876,B89,,Fictional
+B89-15,Jl. Raya Angantaka 2,-8.584711,115.24,B89,,Fictional
+B89-16,Jl. Trenggana 1,-8.59849,115.233524,B89,,Fictional
+B89-17,Jl. Trenggana 2,-8.605235,115.235095,B89,,Fictional
+B89-18,Jl. Trenggana 3,-8.610561,115.239591,B89,,Fictional
+B89-19,Jl. Trenggana 4,-8.617333,115.240745,B89,,Fictional
+B90-1,Jl. Raya Payangan 6,-8.440778,115.244069,B90,,Fictional
+B90-2,Jl. Raya Payangan 5,-8.43708,115.247103,B90,,Fictional
+B90-3,Jl. Raya Kelusa 1,-8.436311,115.253288,B90,,Fictional
+B90-4,Jl. Raya Kelusa 2,-8.441248,115.256049,B90,,Fictional
+B90-5,Jl. Raya Dalem,-8.44783,115.267066,B90,,Fictional
+B90-6,Jl. Pandawa,-8.447206,115.274578,B90,,Fictional
+B90-7,Jl. I Wayan Lunga 3,-8.456212,115.278474,B90,,Fictional
+B90-8,Jl. Raya Tegallalang,-8.465461,115.276431,B90,,Fictional
+B90-9,Kepitu,-8.47708,115.278483,B90,,Fictional
+B90-10,Jl. Raya Andong,-8.499675,115.272707,B90,,Fictional
+B90-11,Cok Sudarsana,-8.509042,115.269464,B90,,Fictional
+B91-1,Pejeng 3,-8.512993,115.293052,B91,,Fictional
+B91-2,Jl. Raya Bedulu 1,-8.51972,115.292725,B91,,Fictional
+B91-3,Jl. Raya Bedulu 2,-8.525877,115.292443,B91,,Fictional
+B91-4,Jl. Raya Semebaung,-8.53142,115.300536,B91,,Fictional
+B91-5,Stadion Kapten I Wayan Dipta,-8.548698,115.306476,B91,,Fictional
+B91-6,Jl. Tolu,-8.547414,115.31713,B91,,Fictional
+B91-7,Jl. Astina Selatan 1,-8.551338,115.320836,B91,,Fictional
+B91-8,Jl. Astina Selatan 2,-8.54896,115.324859,B91,,Fictional
+B91-9,Jl. Gunung Agung 5,-8.534005,115.328728,B91,,Fictional
+B91-10,Jl. Gunung Agung 6,-8.520741,115.329873,B91,,Fictional
+B91-11,Jl. Gunung Agung 4,-8.514919,115.328447,B91,,Fictional
+B91-12,Jl. Gunung Agung 3,-8.514204,115.321862,B91,,Fictional
+B92-1,Jl. I. Gusti Ngurah Rai 6,-8.54057,115.346676,B92,,Fictional
+B92-2,Jl. Legong Keraton 2,-8.53632,115.348738,B92,,Fictional
+B92-3,Jl. Legong Keraton 1,-8.531338,115.348447,B92,,Fictional
+B92-4,Jl. Taman Bali – Sidan,-8.525958,115.348574,B92,,Fictional
+B92-5,Jl. Taman Bali 1,-8.525814,115.35614,B92,,Fictional
+B92-6,Jl. Taman Bali 2,-8.532631,115.356122,B92,,Fictional
+B92-7,Jl. Taman Bali 3,-8.539485,115.356131,B92,,Fictional
+B92-8,Jl. Taman Bali 4,-8.543797,115.359173,B92,,Fictional
+B92-9,Sidan 2,-8.544892,115.364814,B92,,Fictional
+B92-10,Banjarangkan 1,-8.544801,115.376394,B92,,Fictional
+B92-11,Jl. Raya Banda 2,-8.541637,115.380027,B92,,Fictional
+B92-12,Jl. Raya Banda 1,-8.537857,115.382988,B92,,Fictional
+B92-13,SD Negeri 1 Semarapura,-8.534864,115.400427,B92,,Fictional
+B92-14,Jl. Puputan,-8.547939,115.40287,B92,,Fictional
+B92-15,Taman Tojan,-8.5533,115.404396,B92,,Fictional
+B93-1,Pasar Tabanan,-8.538707,115.127103,B93,,Fictional
+B93-2,Jl. Pahlawan 2,-8.540515,115.135077,B93,,Fictional
+B93-3,Jl. Gatot Soebroto 2,-8.54377,115.140127,B93,,Fictional
+B93-4,Jl. Tabanan I,-8.542758,115.14465,B93,,Fictional
+B93-5,Jl. Tanah Lot 1,-8.559747,115.137884,B93,,Fictional
+B93-6,Jl. Tanah Lot 3,-8.56528,115.135686,B93,,Fictional
+B93-7,Jl. Tanah Lot 4,-8.569702,115.138565,B93,,Fictional
+B93-8,Jl. Nyambu,-8.57462,115.141807,B93,,Fictional
+B93-9,Jl. Raya Kaba Kaba 1,-8.578454,115.147266,B93,,Fictional
+B93-10,Jl. Raya Kaba Kaba 2,-8.584087,115.14446,B93,,Fictional
+B93-11,Jl. Raya Kaba Kaba 3,-8.589286,115.143297,B93,,Fictional
+B93-12,Jl. Ngurah Beng,-8.595615,115.145995,B93,,Fictional
+B93-13,Jl. Desa Cepaka,-8.59934,115.145749,B93,,Fictional
+B93-14,Jl. Raya Tumbak Bayuh 1,-8.608508,115.149573,B93,,Fictional
+B93-15,Jl. Raya Tumbak Bayuh 2,-8.61415,115.146521,B93,,Fictional
+B93-16,Jl. Raya Tumbak Bayuh 3,-8.623608,115.137357,B93,,Fictional
+B93-17,Jl. Raya Tumbak Bayuh 4,-8.629358,115.134042,B93,,Fictional
+B93-18,Vila Pererenan,-8.634684,115.133261,B93,,Fictional
+B93-19,Raya Pantai Pererenan 1,-8.641664,115.129746,B93,,Fictional
+B94-1,Jl. Wibisana Barat 1,-8.648029,115.2004,B94,,Fictional
+B94-2,Jl. Kusuma Bangsa VI,-8.644855,115.206848,B94,,Fictional
+B94-3,Gang Pudak 2,-8.630931,115.206485,B94,,Fictional
+B94-4,Kampus OTC Bali - Denpasar,-8.627848,115.208356,B94,,Fictional
+B94-5,SMK Dwijendra,-8.612405,115.213161,B94,,Fictional
+B94-6,Jl. Asta Sura,-8.611356,115.21851,B94,,Fictional
+B94-7,Jl. Antasura 2,-8.609195,115.220999,B94,,Fictional
+B94-8,Jl. Gita Sura,-8.600868,115.220291,B94,,Fictional
+B95-1,SD No. 3 Kerobokan Kelod,-8.672125,115.171953,B95,,Fictional
+B95-2,Jl. Gunung Salak,-8.674973,115.181417,B95,,Fictional
+B95-3,Jl. Gunung Soputan,-8.682215,115.182988,B95,,Fictional
+B95-4,Balai Pertemuan Bhumiku,-8.686492,115.184496,B95,,Fictional
+B95-5,Jl. Mahendradatta 2,-8.685696,115.187075,B95,,Fictional
+B95-6,Jl. Teuku Umar Barat,-8.681745,115.191962,B95,,Fictional
+B95-7,SD Negeri 2 Pemecutan,-8.6816,115.196485,B95,,Fictional
+B95-8,Teuku Umar 5,-8.680651,115.202925,B95,,Fictional
+B95-9,Bundaran Simpang Lima,-8.676275,115.206939,B95,,Fictional
+B96-1,Jl. Uluwatu 3,-8.781266,115.16752,B96,,Fictional
+B96-2,Jl. Wana Giri,-8.786528,115.158937,B96,,Fictional
+B96-3,Jl. Karang Mas,-8.790335,115.155495,B96,,Fictional
+B96-4,Jl. Jepun 1,-8.793309,115.1504,B96,,Fictional
+B96-5,Jl. Jepun 2,-8.798752,115.149764,B96,,Fictional
+B96-6,Banjar Bhuana Gubug,-8.803246,115.153842,B96,,Fictional
+B96-7,Perum Puri Gading 2,-8.803807,115.159619,B96,,Fictional
+B96-8,Jl. Raya Uluwatu 6,-8.80274,115.159955,B96,,Fictional
+B96-9,Jl. Raya Uluwatu 4,-8.813327,115.157157,B96,,Fictional
+B96-10,Jl. Ungasan Kelod,-8.820823,115.161617,B96,,Fictional
+B96-11,Jl. Toyaning II,-8.825859,115.163088,B96,,Fictional
+B96-12,Gang 2 Durian,-8.828029,115.164332,B96,,Fictional
+B96-13,Jl. Dharmawangsa 1,-8.826447,115.169064,B96,,Fictional
+B96-14,Jl. Dharmawangsa 2,-8.829412,115.174214,B96,,Fictional
+B96-15,Jl. Dharmawangsa 3,-8.82821,115.180064,B96,,Fictional
+B97-1,Jl. Kebo Iwa 1,-8.789177,115.20634,B97,,Fictional
+B97-2,Jl. Kebo Iwa 2,-8.794919,115.206385,B97,,Fictional
+B97-3,Jl. Dalem Tarukan,-8.800995,115.205386,B97,,Fictional
+B97-4,Jl. Kuruksetra,-8.800099,115.217357,B97,,Fictional
+B97-5,Nusa Dua 2,-8.789656,115.223706,B97,,Fictional
+B97-6,Jl. Nusa Dua Selatan 5,-8.80745,115.226921,B97,,Fictional
+B97-7,Jl. Nusa Dua Selatan 4,-8.812224,115.224205,B97,,Fictional
+B97-8,Jl. Desa Sawangan,-8.816637,115.218047,B97,,Fictional
+B98-1,Jl. Raya Toyapakeh 1,-8.690045,115.48832,B98,,Fictional
+B98-2,Jl. Raya Toyapakeh 2,-8.700398,115.491072,B98,,Fictional
+B98-3,Jl. Raya Senangka,-8.708011,115.495713,B98,,Fictional
+B98-4,Belebet,-8.714421,115.505304,B98,,Fictional
+B98-5,Sakti 2,-8.715615,115.513206,B98,,Fictional
+B98-6,Metakih 1,-8.719313,115.531589,B98,,Fictional
+B98-7,Metakih 2,-8.716013,115.542534,B98,,Fictional
+B98-8,Metakih 3,-8.71755,115.550563,B98,,Fictional
+B98-9,Ponjok,-8.718327,115.561871,B98,,Fictional
+B98-10,Jurangpahit,-8.701184,115.553878,B98,,Fictional
+B98-11,SMPN 3 Nusa Penida 2,-8.685913,115.552543,B98,,Fictional
+B98-12,Ketapang Kangin,-8.676356,115.567956,B98,,Fictional
+pandan,Dalung Barat,-8.632703,115.1698,LU,LU04,Fictional
+wai,Diponegoro,-8.672098,115.212598,SS,SS08,Fictional
+sulak,Ahmad Yani Barat,-8.625904,115.210899,LU,LU08,Fictional
+tonja,Tonja,-8.623897,115.222098,LU,LU10,Fictional
+penke,Penatih Timur,-8.625904,115.2502,LU,LU13,Fictional
+jeng,Pecatu Timur,-8.820497,115.135005,PK,PK29,Fictional
+sidut,Keramas Selatan,-8.593698,115.326603,PG,PG07,Fictional
+benes2,Pantai Purnama,-8.616338,115.303569,PG,PG05,Fictional
+ja,Gianyar Timur,-8.556564,115.340618,PG,PG10,Fictional
+jpak,Panji Timur,-8.136501,115.117702,SK,SK08,Fictional
+paket,Paket Agung Selatan,-8.126302,115.095204,SK,SK06,Fictional

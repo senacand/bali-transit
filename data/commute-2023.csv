@@ -1,0 +1,17 @@
+home,destination,work,school_college_or_courses,total
+Denpasar,Badung,75717,13620,89337
+Denpasar,Gianyar,5312,0,5312
+Denpasar,Tabanan,1181,0,1181
+Denpasar,Other,623,0,623
+Badung,Denpasar,32821,17880,50701
+Badung,Gianyar,5042,1651,6693
+Badung,Tabanan,2327,224,2551
+Badung,Other,545,0,545
+Tabanan,Badung,34674,4152,38826
+Tabanan,Denpasar,13695,5165,18860
+Tabanan,Gianyar,3188,532,3720
+Tabanan,Other,1209,75,1284
+Gianyar,Denpasar,22479,11055,33534
+Gianyar,Badung,13346,1544,14890
+Gianyar,Tabanan,476,0,476
+Gianyar,Other,5026,696,5722

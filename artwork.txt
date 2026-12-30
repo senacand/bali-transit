@@ -1,0 +1,7 @@
+Bali Transit
+OpenAI built-in image generation
+Header asset  docs/train.webp
+
+Original prompt
+
+Wide panoramic 3:1 editorial illustration, a compact header asset for a premium Bali transit map. Beautiful modern Japanese graphic travel poster, screen printed vector shapes, fine tactile ink grain only. On pure white, at right, a sleek white commuter subway train in three-quarter front view in motion towards the viewer and slightly to the left, very readable with midnight navy glass windshield, a single bright cobalt blue waist stripe, and tiny red marking. It glides on an elevated viaduct curving in from the right edge. Behind the train one iconic dark teal Balinese temple with many stacked meru roofs, two graceful coconut palms, layers of green rice terraces, distant pale blue volcanic Mount Agung and a small golden sun, a few geometric pale sky blue half-clouds. Gentle optimistic daylight. Bold simple silhouettes designed to read even in a small app. Composition is right-weighted. Train nose at 68% of image width. temple behind it slightly to its left, at 58%. Scene lives in the right two thirds, naturally disperses into pure white empty space on the left 40% and clear white sky along the top. Landscape can bleed right and bottom. Elegant fresh white space, limited palette of turquoise, emerald green, mint, navy, bright cornflower blue, golden yellow. ONE beautiful coherent illustration, no letters, absolutely no text, no logos, no numbers, no captions, no frame, no UI elements.

@@ -1,0 +1,241 @@
+﻿from_id,to_id,from_stop,to_stop,departure_WITA,initial_seconds,revised_seconds
+dalg,ubung,Pasar Dalung,Ubung,07:00,1650,365
+dalg,ubung,Pasar Dalung,Ubung,07:02,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:04,1515,425
+dalg,ubung,Pasar Dalung,Ubung,07:06,1395,305
+dalg,ubung,Pasar Dalung,Ubung,07:08,1275,485
+dalg,ubung,Pasar Dalung,Ubung,07:10,1650,365
+dalg,ubung,Pasar Dalung,Ubung,07:12,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:14,1410,425
+dalg,ubung,Pasar Dalung,Ubung,07:16,1550,305
+dalg,ubung,Pasar Dalung,Ubung,07:18,1430,485
+dalg,ubung,Pasar Dalung,Ubung,07:20,1310,365
+dalg,ubung,Pasar Dalung,Ubung,07:22,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:24,1410,425
+dalg,ubung,Pasar Dalung,Ubung,07:26,1290,305
+dalg,ubung,Pasar Dalung,Ubung,07:28,1581,485
+dalg,ubung,Pasar Dalung,Ubung,07:30,1461,365
+dalg,ubung,Pasar Dalung,Ubung,07:32,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:34,1515,425
+dalg,ubung,Pasar Dalung,Ubung,07:36,1395,305
+dalg,ubung,Pasar Dalung,Ubung,07:38,1275,485
+dalg,ubung,Pasar Dalung,Ubung,07:40,1650,365
+dalg,ubung,Pasar Dalung,Ubung,07:42,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:44,1410,425
+dalg,ubung,Pasar Dalung,Ubung,07:46,1550,305
+dalg,ubung,Pasar Dalung,Ubung,07:48,1430,485
+dalg,ubung,Pasar Dalung,Ubung,07:50,1310,365
+dalg,ubung,Pasar Dalung,Ubung,07:52,1530,545
+dalg,ubung,Pasar Dalung,Ubung,07:54,1410,425
+dalg,ubung,Pasar Dalung,Ubung,07:56,1290,305
+dalg,ubung,Pasar Dalung,Ubung,07:58,1770,485
+semin,sudir,Seminyak,Udayana Sudirman,07:00,1755,789
+semin,sudir,Seminyak,Udayana Sudirman,07:02,1635,969
+semin,sudir,Seminyak,Udayana Sudirman,07:04,1755,849
+semin,sudir,Seminyak,Udayana Sudirman,07:06,1635,729
+semin,sudir,Seminyak,Udayana Sudirman,07:08,1755,909
+semin,sudir,Seminyak,Udayana Sudirman,07:10,1635,789
+semin,sudir,Seminyak,Udayana Sudirman,07:12,1755,969
+semin,sudir,Seminyak,Udayana Sudirman,07:14,1635,849
+semin,sudir,Seminyak,Udayana Sudirman,07:16,1755,729
+semin,sudir,Seminyak,Udayana Sudirman,07:18,1635,909
+semin,sudir,Seminyak,Udayana Sudirman,07:20,1755,789
+semin,sudir,Seminyak,Udayana Sudirman,07:22,1635,969
+semin,sudir,Seminyak,Udayana Sudirman,07:24,1755,849
+semin,sudir,Seminyak,Udayana Sudirman,07:26,1635,729
+semin,sudir,Seminyak,Udayana Sudirman,07:28,1755,909
+semin,sudir,Seminyak,Udayana Sudirman,07:30,1635,789
+semin,sudir,Seminyak,Udayana Sudirman,07:32,1755,969
+semin,sudir,Seminyak,Udayana Sudirman,07:34,1635,849
+semin,sudir,Seminyak,Udayana Sudirman,07:36,1755,729
+semin,sudir,Seminyak,Udayana Sudirman,07:38,1635,909
+semin,sudir,Seminyak,Udayana Sudirman,07:40,1755,789
+semin,sudir,Seminyak,Udayana Sudirman,07:42,1635,969
+semin,sudir,Seminyak,Udayana Sudirman,07:44,1755,849
+semin,sudir,Seminyak,Udayana Sudirman,07:46,1635,729
+semin,sudir,Seminyak,Udayana Sudirman,07:48,1755,909
+semin,sudir,Seminyak,Udayana Sudirman,07:50,1635,789
+semin,sudir,Seminyak,Udayana Sudirman,07:52,1755,969
+semin,sudir,Seminyak,Udayana Sudirman,07:54,1635,849
+semin,sudir,Seminyak,Udayana Sudirman,07:56,1755,729
+semin,sudir,Seminyak,Udayana Sudirman,07:58,1635,909
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:00,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:02,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:04,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:06,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:08,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:10,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:12,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:14,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:16,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:18,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:20,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:22,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:24,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:26,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:28,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:30,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:32,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:34,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:36,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:38,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:40,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:42,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:44,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:46,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:48,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:50,3569,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:52,3449,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:54,3329,1786
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:56,3689,1906
+dps,ulu,Bandara I Gusti Ngurah Rai,Uluwatu,07:58,3569,1786
+kera,san,Keramas,Pelabuhan Sanur,07:00,2693,1590
+kera,san,Keramas,Pelabuhan Sanur,07:02,2573,1470
+kera,san,Keramas,Pelabuhan Sanur,07:04,2933,1350
+kera,san,Keramas,Pelabuhan Sanur,07:06,2813,1230
+kera,san,Keramas,Pelabuhan Sanur,07:08,2693,1110
+kera,san,Keramas,Pelabuhan Sanur,07:10,2573,1710
+kera,san,Keramas,Pelabuhan Sanur,07:12,2453,1590
+kera,san,Keramas,Pelabuhan Sanur,07:14,3293,1470
+kera,san,Keramas,Pelabuhan Sanur,07:16,3173,1350
+kera,san,Keramas,Pelabuhan Sanur,07:18,3053,1230
+kera,san,Keramas,Pelabuhan Sanur,07:20,2933,1110
+kera,san,Keramas,Pelabuhan Sanur,07:22,2813,1710
+kera,san,Keramas,Pelabuhan Sanur,07:24,2693,1590
+kera,san,Keramas,Pelabuhan Sanur,07:26,2573,1470
+kera,san,Keramas,Pelabuhan Sanur,07:28,2933,1350
+kera,san,Keramas,Pelabuhan Sanur,07:30,2813,1230
+kera,san,Keramas,Pelabuhan Sanur,07:32,2693,1110
+kera,san,Keramas,Pelabuhan Sanur,07:34,3053,1710
+kera,san,Keramas,Pelabuhan Sanur,07:36,2933,1590
+kera,san,Keramas,Pelabuhan Sanur,07:38,2813,1470
+kera,san,Keramas,Pelabuhan Sanur,07:40,2693,1350
+kera,san,Keramas,Pelabuhan Sanur,07:42,2573,1230
+kera,san,Keramas,Pelabuhan Sanur,07:44,2933,1110
+kera,san,Keramas,Pelabuhan Sanur,07:46,2813,1710
+kera,san,Keramas,Pelabuhan Sanur,07:48,2693,1590
+kera,san,Keramas,Pelabuhan Sanur,07:50,2573,1470
+kera,san,Keramas,Pelabuhan Sanur,07:52,2453,1350
+kera,san,Keramas,Pelabuhan Sanur,07:54,2813,1230
+kera,san,Keramas,Pelabuhan Sanur,07:56,2693,1110
+kera,san,Keramas,Pelabuhan Sanur,07:58,3053,1710
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:00,1173,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:02,1053,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:04,1138,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:06,1018,1130
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:08,1293,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:10,1173,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:12,1258,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:14,1138,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:16,1018,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:18,1293,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:20,1173,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:22,1053,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:24,1138,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:26,1018,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:28,1293,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:30,1173,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:32,1258,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:34,1138,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:36,1018,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:38,1293,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:40,1173,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:42,1053,1070
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:44,1138,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:46,1018,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:48,1293,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:50,1173,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:52,1258,1018
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:54,1138,1258
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:56,1018,1138
+dps,nusa,Bandara I Gusti Ngurah Rai,Nusa Dua,07:58,1293,1018
+sing,pup,Singaraja,Puputan Badung,07:00,2705,2730
+sing,pup,Singaraja,Puputan Badung,07:02,2585,2610
+sing,pup,Singaraja,Puputan Badung,07:04,2465,2490
+sing,pup,Singaraja,Puputan Badung,07:06,2345,2370
+sing,pup,Singaraja,Puputan Badung,07:08,2225,2250
+sing,pup,Singaraja,Puputan Badung,07:10,3905,3930
+sing,pup,Singaraja,Puputan Badung,07:12,3785,3810
+sing,pup,Singaraja,Puputan Badung,07:14,3665,3690
+sing,pup,Singaraja,Puputan Badung,07:16,3545,3570
+sing,pup,Singaraja,Puputan Badung,07:18,3425,3450
+sing,pup,Singaraja,Puputan Badung,07:20,3305,3330
+sing,pup,Singaraja,Puputan Badung,07:22,3185,3210
+sing,pup,Singaraja,Puputan Badung,07:24,3065,3090
+sing,pup,Singaraja,Puputan Badung,07:26,2945,2970
+sing,pup,Singaraja,Puputan Badung,07:28,2825,2850
+sing,pup,Singaraja,Puputan Badung,07:30,2705,2730
+sing,pup,Singaraja,Puputan Badung,07:32,2585,2610
+sing,pup,Singaraja,Puputan Badung,07:34,2465,2490
+sing,pup,Singaraja,Puputan Badung,07:36,2345,2370
+sing,pup,Singaraja,Puputan Badung,07:38,2225,2250
+sing,pup,Singaraja,Puputan Badung,07:40,3905,3930
+sing,pup,Singaraja,Puputan Badung,07:42,3785,3810
+sing,pup,Singaraja,Puputan Badung,07:44,3665,3690
+sing,pup,Singaraja,Puputan Badung,07:46,3545,3570
+sing,pup,Singaraja,Puputan Badung,07:48,3425,3450
+sing,pup,Singaraja,Puputan Badung,07:50,3305,3330
+sing,pup,Singaraja,Puputan Badung,07:52,3185,3210
+sing,pup,Singaraja,Puputan Badung,07:54,3065,3090
+sing,pup,Singaraja,Puputan Badung,07:56,2945,2970
+sing,pup,Singaraja,Puputan Badung,07:58,2825,2850
+gili,pup,Gilimanuk,Puputan Badung,07:00,3760,3760
+gili,pup,Gilimanuk,Puputan Badung,07:02,5440,5440
+gili,pup,Gilimanuk,Puputan Badung,07:04,5320,5320
+gili,pup,Gilimanuk,Puputan Badung,07:06,5200,5200
+gili,pup,Gilimanuk,Puputan Badung,07:08,5080,5080
+gili,pup,Gilimanuk,Puputan Badung,07:10,4960,4960
+gili,pup,Gilimanuk,Puputan Badung,07:12,4840,4840
+gili,pup,Gilimanuk,Puputan Badung,07:14,4720,4720
+gili,pup,Gilimanuk,Puputan Badung,07:16,4600,4600
+gili,pup,Gilimanuk,Puputan Badung,07:18,4480,4480
+gili,pup,Gilimanuk,Puputan Badung,07:20,4360,4360
+gili,pup,Gilimanuk,Puputan Badung,07:22,4240,4240
+gili,pup,Gilimanuk,Puputan Badung,07:24,4120,4120
+gili,pup,Gilimanuk,Puputan Badung,07:26,4000,4000
+gili,pup,Gilimanuk,Puputan Badung,07:28,3880,3880
+gili,pup,Gilimanuk,Puputan Badung,07:30,3760,3760
+gili,pup,Gilimanuk,Puputan Badung,07:32,5440,5440
+gili,pup,Gilimanuk,Puputan Badung,07:34,5320,5320
+gili,pup,Gilimanuk,Puputan Badung,07:36,5200,5200
+gili,pup,Gilimanuk,Puputan Badung,07:38,5080,5080
+gili,pup,Gilimanuk,Puputan Badung,07:40,4960,4960
+gili,pup,Gilimanuk,Puputan Badung,07:42,4840,4840
+gili,pup,Gilimanuk,Puputan Badung,07:44,4720,4720
+gili,pup,Gilimanuk,Puputan Badung,07:46,4600,4600
+gili,pup,Gilimanuk,Puputan Badung,07:48,4480,4480
+gili,pup,Gilimanuk,Puputan Badung,07:50,4360,4360
+gili,pup,Gilimanuk,Puputan Badung,07:52,4240,4240
+gili,pup,Gilimanuk,Puputan Badung,07:54,4120,4120
+gili,pup,Gilimanuk,Puputan Badung,07:56,4000,4000
+gili,pup,Gilimanuk,Puputan Badung,07:58,3880,3880
+tab,pup,Tabanan,Puputan Badung,07:00,1245,1245
+tab,pup,Tabanan,Puputan Badung,07:02,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:04,1605,1605
+tab,pup,Tabanan,Puputan Badung,07:06,1485,1485
+tab,pup,Tabanan,Puputan Badung,07:08,1365,1365
+tab,pup,Tabanan,Puputan Badung,07:10,1245,1245
+tab,pup,Tabanan,Puputan Badung,07:12,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:14,1120,1120
+tab,pup,Tabanan,Puputan Badung,07:16,1000,1000
+tab,pup,Tabanan,Puputan Badung,07:18,880,880
+tab,pup,Tabanan,Puputan Badung,07:20,760,760
+tab,pup,Tabanan,Puputan Badung,07:22,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:24,1265,1290
+tab,pup,Tabanan,Puputan Badung,07:26,1145,1170
+tab,pup,Tabanan,Puputan Badung,07:28,1365,1365
+tab,pup,Tabanan,Puputan Badung,07:30,1245,1245
+tab,pup,Tabanan,Puputan Badung,07:32,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:34,1605,1605
+tab,pup,Tabanan,Puputan Badung,07:36,1485,1485
+tab,pup,Tabanan,Puputan Badung,07:38,1365,1365
+tab,pup,Tabanan,Puputan Badung,07:40,1245,1245
+tab,pup,Tabanan,Puputan Badung,07:42,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:44,1120,1120
+tab,pup,Tabanan,Puputan Badung,07:46,1000,1000
+tab,pup,Tabanan,Puputan Badung,07:48,880,880
+tab,pup,Tabanan,Puputan Badung,07:50,760,760
+tab,pup,Tabanan,Puputan Badung,07:52,1125,1125
+tab,pup,Tabanan,Puputan Badung,07:54,1265,1290
+tab,pup,Tabanan,Puputan Badung,07:56,1145,1170
+tab,pup,Tabanan,Puputan Badung,07:58,1365,1365
