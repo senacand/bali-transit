@@ -41,6 +41,7 @@ function note(msg,delay=3400){
   clearTimeout(toastId);$('toast').textContent=msg;$('toast').hidden=false;toastId=setTimeout(()=>$('toast').hidden=true,delay);
 }
 function closePop(){
+  popover.style.maxHeight='';
   popover.hidden=true;openPop='';$('regionBtn').classList.remove('on');$('layersBtn').classList.toggle('on',M.opts.overlay!=='none');
 }
 function sheet(level){
@@ -272,6 +273,27 @@ function placeDetail(p){
     ${options.length?options.map(({b:s,meters:m,dur,approx})=>placeRow(s,(approx?'≈ ':'')+walkLength(m)+' · '+T.duration(dur)+' · '+s.lines.map(l=>T.code(l,s)).join(' '))).join(''):`<div class="infoNote">The closest proposed stop is ${T.kms(near[0].m)} away. Choose a closer point for directions.</div>`}
     <div class="listFooter">Distances follow mapped paths where available. Check entrances, access and crossings locally.</div>
   </div>`;
+}
+function chooseVehicle(group,station,x,y){
+  openPop='fleet';
+  const stop=station?`<button class="choice" ${act('station',station.id)}>${ico('MapPin',18)}<span class="grow"><b>${E(station.n)}</b><small>Departures at this stop</small></span>${chevron}</button>`:'';
+  const rows=group.map(v=>{
+    const {d,origin,j}=v,i=Math.min(d.len-1,j+(v.at?0:1));
+    const detail=group.some(other=>other.d===d&&other!==v)?`<small>Next · ${E(v.nxt.n)} · ${T.clock(v.eta)}</small>`:'';
+    return `<button class="choice" ${act('departure',[d.l.id,d.rev,origin,i].join('|'))}>
+      <span class="grow">${rideLabel(d.l,true)}<small>Towards ${E(T.direction(d,j))}</small>${detail}</span>${chevron}</button>`;
+  }).join('');
+  popover.innerHTML=`<div class="between"><h3>Vehicles here</h3>${iconBtn('X','Close menu','closeMenu')}</div>${stop}<div class="picker">${rows}</div>`;
+  popover.hidden=false;
+  if(Locale.current==='id')Locale.localize(popover);
+  popover.scrollTop=0;
+  const left=Math.max(12,Math.min(x-popover.offsetWidth/2,innerWidth-popover.offsetWidth-12));
+  const below=innerHeight-y-35,above=y-35;
+  const down=below>=popover.offsetHeight||below>=above;
+  popover.style.maxHeight=Math.max(130,down?below:above)+'px';
+  const top=down?y+23:y-popover.offsetHeight-23;
+  popover.style.left=left+'px';popover.style.top=Math.max(12,top)+'px';
+  Q('button.choice',popover)?.focus({preventScroll:true});
 }
 function selectVehicle(v){
   v={d:v.d,origin:v.origin,boardIndex:v.boardIndex??Math.min(v.d.len-1,Math.max(0,v.j||0)+(v.at?0:1))};
@@ -838,7 +860,7 @@ function openMenu(kind,force=false){
       ${isTrip?'':`<div class="picker"><small>Simulation speed</small><div class="modePills">${[1,5,15,30,60].map(v=>pill(v+'×','speed',v,rate===v)).join('')}</div></div>`}
       ${isTrip?(!synchronized?`<button class="textBtn" ${act('useMapTime')}>Use map time · ${T.clock(seconds)}</button>`:''):`<button class="textBtn" ${act('rush')}>${ico('Sun',16)}Morning rush · 07:30 at 5×</button>`}
       <div class="flex" style="margin-top:12px"><button class="secondary grow" ${act(isTrip?'leaveNow':'now')}>${isTrip?'Leave now':'Bali now'}</button><button class="primary grow" ${act(isTrip?'applyLeave':'applyTime')}>Apply</button></div>
-      <p>${isTrip?'“Leave now” uses the current time in Bali, even if the map clock has changed.':'A fictional weekday. Vehicles and arrivals are simulated. Some symbols are hidden at wider zoom levels.'}</p>`;
+      <p>${isTrip?'“Leave now” uses the current time in Bali, even if the map clock has changed.':'Vehicles and arrivals are simulated. Small arrows show direction. Tap a numbered marker to see the vehicles there.'}</p>`;
   }else if(kind==='regions'){
     align=$('regionBtn');title='Explore Bali';
     content=Object.entries(M.atlas).map(([id,a])=>choice('region',id,a.n,id==='bali'?'Globe':'MapPin',id===M.stage().region)).join('');
@@ -882,6 +904,8 @@ function setTime(s,real=false){
   stopTour(true);synchronized=real;
   if(real){rate=1;running=!reduced}
   seconds=s;lastTick=performance.now();updateTime(true);closePop();
+  // A time jump changes which platforms are occupied. Refit their labels.
+  M.invalidate();
 }
 function refreshPlanTime(){
   const now=Math.floor(baliNow()),minute=Math.floor(now/60);
@@ -925,7 +949,8 @@ function tick(now){
   if(running&&!document.hidden)seconds=synchronized?baliNow():seconds+Math.max(0,now-lastTick)*rate/1000;
   lastTick=now;if(!$('diagram').open)updateTime();requestAnimationFrame(tick);
 }
-function onMove(){
+function onMove(moved=true){
+  if(moved&&openPop==='fleet')closePop();
   const st=M.stage();
   if(st.region)region=st.region;
   else{
@@ -947,7 +972,7 @@ function pinAt(point){
   const p={n:'Pin in '+name,x:Math.round(point.x),y:Math.round(point.y),k:'pin',id:'pin_'+Math.round(point.x)+'_'+Math.round(point.y)};
   cachePlaces[p.id]=p;return p;
 }
-function mapClick({p,v,l,area,point,direct}){
+function mapClick({p,v,l,area,point,direct,group,station,x,y}){
   if(openPop){closePop();return}
   if(activeField)blurField();
   if(pinMode){
@@ -956,6 +981,7 @@ function mapClick({p,v,l,area,point,direct}){
     return;
   }
   if(p){addRecent(p);selectPoint(p);return}
+  if(group){chooseVehicle(group,station,x,y);return}
   if(v){selectVehicle(v);return}
   if(l){selectLine(l);return}
   if(Number.isFinite(area)){selectArea(area);return}

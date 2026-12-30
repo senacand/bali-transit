@@ -13,6 +13,7 @@ Bali Transit is a design exercise for a weekday in Bali. All routes, stations, v
 Open `docs/index.html` in a current browser. For a local server, run `python -m http.server 8000 --directory docs --bind 127.0.0.1` from the project root, then visit [the local map](http://127.0.0.1:8000/). No package installation or API key is needed to use the map. The basemap, names, graph and timetable are bundled. Location permission is optional. Saved places, route history, recent searches and language preferences use local browser storage where available. Links to sources need an internet connection.
 
 * On the map, vehicles use their route color. Look for the front of a train, the side of a bus or an anchor for a boat. **Layers** shows a key to all three symbols.
+* In crowded areas, small arrows show the location and direction of travel. Tap a numbered marker to choose between overlapping services. Select a vehicle to keep it highlighted while you pan and zoom.
 * Search for a banjar, village, landmark, line or station code. Both “Pesisir Gianyar Line” and “Jalur Pesisir Gianyar” find PG. BA01, PK18 and UB01 all lead to Bandara I Gusti Ngurah Rai. Paste latitude and longitude to route from a pin. Google Maps URLs containing coordinates work too.
 * In **Directions**, set **Depart at** or **Arrive by**. The planner includes waits, walking and transfers. When a pin is involved, **Stops** lets you choose a pickup or drop-off and supply a known walking time. The street trace remains the modelled route. Use **Other boarding stops** to compare pickups that catch the same vehicle.
 * Select **Simulate this trip** to play a journey. **Leave now** always uses the current Bali clock. The map's simulation clock can be paused, accelerated or set independently. The morning preset starts at 07:30 WITA.
@@ -71,6 +72,8 @@ The Singaraja express assumes about 30 km of base tunnel through the mountains. 
 **Walking and privacy.** Access routing uses an offline OpenStreetMap network. A blue route follows mapped streets with short endpoint connectors. Brown dotted lines show a fallback estimate. Crossings, sidewalks and entrances need field verification. No coordinates entered by the user are included in this repository.
 
 ## Working with the source
+
+The optional browser test checks that simulated vehicles remain visible and selectable while the map moves. With Playwright and its browser binaries installed, run `node tools/check-vehicles.cjs chromium` or `node tools/check-vehicles.cjs firefox`. Each run checks desktop and touch layouts at a fixed morning rush hour.
 
 In the project root, run `node tools/check-network.cjs` to validate codes, paths, scheduled movements, connections and travel from each stop. Run `node tools/tables.cjs` to recreate the line, coverage, service and reference tables. Use Node.js 22 or later. The map and its data are already built. The large JavaScript assets contain compact arrays or compressed geographic layers. The original GIS data downloads are available from the source links.
 

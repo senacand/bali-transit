@@ -269,7 +269,8 @@ Morning rush · 07:30 at 5×|Jam sibuk pagi · 07:30 pada 5×
 Leave now|Sekarang
 Bali now|Waktu Bali
 “Leave now” uses the current time in Bali, even if the map clock has changed.|“Sekarang” mengikuti waktu Bali saat ini meskipun jam simulasi sudah diubah.
-A fictional weekday. Vehicles and arrivals are simulated. Some symbols are hidden at wider zoom levels.|Simulasi hari kerja. Pergerakan dan waktu tiba kendaraan adalah rekaan. Sebagian simbol disembunyikan saat peta diperkecil.
+Vehicles here|Kendaraan di sini
+Vehicles and arrivals are simulated. Small arrows show direction. Tap a numbered marker to see the vehicles there.|Pergerakan dan waktu tiba kendaraan adalah simulasi. Panah kecil menunjukkan arah perjalanan. Ketuk penanda bernomor untuk melihat daftar kendaraan di sana.
 Explore Bali|Jelajahi Bali
 Moving vehicles|Kendaraan bergerak
 Train|Kereta

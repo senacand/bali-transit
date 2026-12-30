@@ -84,9 +84,8 @@ function bound(){
   view.x=clamp(view.x,-63600-hx,78900+hx);
   view.y=clamp(view.y,6400-hy,95600+hy);
 }
-function fly(x,y,z,time=460,custom=false){
+function fly(x,y,z,time=460){
   const id=++flyToken,ctx={...view};
-  if(!custom)follow=null;
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)time=0;
   let start=performance.now();
   z=clamp(z,minZ,940);
@@ -431,9 +430,9 @@ function buildLines(){
   }
 }
 function included(l,z){
-  if(opts.focus||opts.trip)return true;
+  if(opts.focus||opts.trip||l===opts.hover)return true;
   if(opts.filter!=='all')return opts.filter===l.mode;
-  return l.mode!=='bus'||(opts.buses&&z>=30);
+  return l.mode!=='bus'||(opts.buses&&z>18);
 }
 function mwidth(l,z,focus){
   const extra=focus?1.35:0;
@@ -476,7 +475,8 @@ function railbed(z,b){
       c.globalAlpha=.84;c.setLineDash([]);c.lineWidth=clamp(z*.32,.9,2.15)*px;
       c.strokeStyle=l.color;c.stroke(g.p);continue;
     }
-    let strength=bus&&filter!=='bus'?(z<54?.37:z<102?.59:.8):1;
+    let strength=1;
+    if(bus&&filter!=='bus'&&!selected)strength=.37*smooth((z-18)/13)+.43*smooth((z-45)/64);
     if(opts.overlay!=='none')strength*=bus?.42:.79;
     if(!selected&&primary)strength*=opts.hover?.33:.20;
     if(trip)strength=routed.has(l)?.36:.12;
@@ -561,8 +561,10 @@ function word(s,name,sz,weight,color,rad=8,level=0,bold=false,pref=null,enter=tr
   const preferredSide=pref||preferred[s.id];
   let positions=['r','l','a','b','ar','al','br','bl'];
   if(preferredSide)positions.unshift(preferredSide);
-  for(const which of positions){
-    const [dx,dy]=places[which],cx=x+dx,cy=y+dy;
+  // A vehicle at the platform can be larger than the stop ring. Retry a
+  // little farther out before giving up the station name.
+  for(const offset of s.lines?[0,7,14]:[0])for(const which of positions){
+    const [dx,dy]=places[which],cx=x+dx+Math.sign(dx)*offset,cy=y+dy+Math.sign(dy)*offset;
     const rect=screenBox(cx,cy,W/2+3,H*.62+2);
     if(!free(rect,level)||rect[0]<1-ox||rect[2]>w-1+ox||rect[1]<2-oy||rect[3]>h-2+oy)continue;
     ink(name,cx,cy,color,'#fffffff5',bold?4.5:3.7);
@@ -866,11 +868,17 @@ function draw(){
   paintingMap=true;
   railbed(view.z,bounds);
   const drawn=markers(view.z);
+  const fleet=vehicleFrame(dayTime);
+  // Give labels the chance to choose another side of the track.
+  for(const {x,y,r,group} of fleet)if(r>=7){
+    reserve(screenBox(x,y,r+1,r+1),2);
+    if(group)reserve(screenBox(x+r*.84,y-r*.84,7,7),2);
+  }
   spaceForControls();cityText(view.z,drawn);
   shadePins();updateScale();if(!panFast||!mini.dataset.next)updateMini();
   paintingMap=false;
   snapshot=baseReady?{...world(-ox,-oy),z:view.z}:null;
-  paintId++;drawVehicles(dayTime,true);
+  paintId++;drawVehicles(dayTime,true,fleet);
 }
 function invalidate(fast=false){
   if(fast){panFast=true;clearTimeout(settle);settle=setTimeout(()=>{panFast=false;invalidate()},110)}
@@ -913,88 +921,152 @@ function iconFor(l,active=false){
 function vehicleSymbol(mode){
   return iconFor({id:'key-'+mode,mode,color:'#405b7e'});
 }
-let lastNow=0,vehiclesCache=[],vehicleChoice=[],vehicleLayout='',lastStamp=-1;
-function drawVehicles(t,force=false){
+// Every active run has a marker. Use a compact arrow in tight spaces and
+// expand it into a mode icon as the available space grows. Neither the
+// screen edges nor the placement of place names decide which runs exist.
+const smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)};
+function arrowFor(l){
+  const key=l.id+'-arrow';
+  if(sprites.has(key))return sprites.get(key);
+  const cvs=document.createElement('canvas');cvs.width=cvs.height=48;
+  const v=cvs.getContext('2d');v.translate(24,24);v.scale(3,3);
+  v.beginPath();v.moveTo(6,0);v.lineTo(-4.8,-5);v.lineTo(-3.1,0);v.lineTo(-4.8,5);v.closePath();
+  v.lineJoin='round';v.strokeStyle='#fff';v.lineWidth=2.6;v.stroke();v.fillStyle=l.color;v.fill();
+  sprites.set(key,cvs);return cvs;
+}
+function countSymbol(n){
+  const key='count-'+n;
+  if(sprites.has(key))return sprites.get(key);
+  const cvs=document.createElement('canvas');cvs.width=cvs.height=48;
+  const v=cvs.getContext('2d');v.scale(3,3);
+  circle(v,8,8,6.8,'#20385a','#fff',1.35);
+  v.fillStyle='#fff';v.textAlign='center';v.textBaseline='middle';
+  v.font='750 '+(n>9?8:9.5)+'px Inter,sans-serif';v.fillText(n,8,8.3);
+  sprites.set(key,cvs);return cvs;
+}
+// Inspect the centre cell first. Once the closest run is inside the
+// compact radius, inspecting more neighbours cannot change the result.
+const neighborCells=[0,1,-1,8192,-8192,8191,-8191,8193,-8193];
+function iconSpace(bins,key,x,y,gap){
+  let dist2=gap*gap;
+  const compact2=(gap*.48)**2;
+  for(const offset of neighborCells){
+    const bucket=bins.get(key+offset);if(!bucket)continue;
+    for(const q of bucket){
+      const d=(x-q.x)**2+(y-q.y)**2;
+      if(d<=compact2)return 0;
+      if(d<dist2)dist2=d;
+    }
+  }
+  return smooth((Math.sqrt(dist2)/gap-.48)/.52);
+}
+function vehicleFrame(t){
+  const {trip,focus,filter,hover}=opts;
+  if(!opts.vehicles&&!follow&&!opts.replay)return [];
+  const z=view.z,main=!trip&&!focus&&filter==='all';
+  const travel=trip?.legs.find(leg=>leg.start<=t&&leg.end>t);
+  const marked=follow&&T.vehicle(follow.d,follow.origin,t)||travel?.d&&T.vehicle(travel.d,travel.origin,t);
+  const priority=[];
+  if(marked)priority.push(marked);
+  if(trip&&opts.vehicles&&!opts.replay){
+    for(const leg of trip.legs)if(leg.d){
+      const run=T.approach(leg.d,leg.i,t);
+      if(run.v&&!priority.some(v=>v.d===run.v.d&&v.origin===run.v.origin))priority.push({...run.v,approach:run});
+    }
+  }
+  const active=l=>{
+    if(trip)return trip.legs.some(leg=>leg.d?.l===l);
+    if(focus)return l===focus;
+    if(filter!=='all')return filter===l.mode;
+    return opts.buses||l.mode!=='bus';
+  };
+  const gap=main?clamp(82-z*.52,25,81):focus?23:clamp(41-z*.21,24,39);
+  const pool=[];
+  function add(v,pinned){
+    const [x,y]=screen(v);
+    // Include neighbours just outside the window so panning has no effect
+    // on the size of a marker that stays in view.
+    if(!inScreen(x,y,gap+24))return;
+    const l=v.d.l,bus=l.mode==='bus';
+    // Break ties by scheduled run so the order survives every redraw.
+    const seed=(l.order*3877+v.d.rev*1303+Math.floor(T.mod(v.origin,T.day)/43)*1987)%3817;
+    const rank=pinned?(v===marked?-3:-2):hover===l?-1:(main&&bus?.32:0)+seed/3817;
+    pool.push({v,x,y,rank,pinned});
+  }
+  for(const v of priority)add(v,true);
+  if(opts.vehicles)for(const v of T.vehicles(t,active)){
+    if(!priority.some(p=>p.d===v.d&&p.origin===v.origin))add(v,false);
+  }
+  pool.sort((a,b)=>a.rank-b.rank);
+  // Only the distance to a higher priority run matters. An icon growing at
+  // one end of a line cannot make a different one disappear down the line.
+  const bins=new Map(),covers=new Map(),entries=[];
+  const size=trip?27.7:focus?32*clamp(.66+z*.011,.76,1.06):main?32*clamp(.82+(z-32)*.00185,.75,1.08):30.7;
+  const small=main?clamp(6+z*.082,6,15.5):14;
+  const busDetail=main?smooth((z-5)/18):1;
+  const muted=main?1-smooth((z-21)/70):0;
+  for(const m of pool){
+    const {x,y,v,pinned}=m,l=v.d.l,bus=l.mode==='bus';
+    const i=Math.floor(x/gap),j=Math.floor(y/gap);
+    const key=i*8192+j;
+    const factor=bus&&l!==hover?busDetail:1;
+    m.detail=pinned?1:factor?factor*iconSpace(bins,key,x,y,gap):0;
+    if(!bins.has(key))bins.set(key,[]);
+    bins.get(key).push(m);
+    if(!inScreen(x,y,24))continue;
+    m.size=pinned?(v.approach?37.4:44):size;
+    m.small=small;
+    m.r=Math.max(small*.4,m.size*.36*m.detail);
+    m.opacity=pinned?1:trip?.72:hover&&l!==hover?.44:1-(1-m.detail)*(bus?.62:.5)*muted;
+    // Keep co-located services accessible under the foremost symbol.
+    const owner=covers.get(gridKey(x,y))?.find(q=>(x-q.x)**2+(y-q.y)**2<=(q.r+1)**2);
+    if(owner){
+      (owner.group??=[owner.v]).push(v);
+      m.owner=owner;
+    }else if(m.r>=7){
+      cells(screenBox(x,y,m.r+1,m.r+1),key=>{
+        if(!covers.has(key))covers.set(key,[]);
+        covers.get(key).push(m);
+      });
+    }
+    entries.push(m);
+  }
+  return entries.reverse();
+}
+let lastNow=0,lastStamp=-1;
+function drawVehicles(t,force=false,fleet=null){
   dayTime=t;if(!u||!baseReady)return;
   const ts=performance.now();
-  if(!force&&(ts-lastVehicle<32||lastNow===dayTime&&paintId===lastStamp))return;
+  // At island scale a vehicle needs several ticks to move a fraction of
+  // a pixel. Always refresh for a gesture, a clock change or a new second.
+  if(!force&&(raf||ts-lastVehicle<32||paintId===lastStamp&&Math.floor(t)===Math.floor(lastNow)&&Math.abs(t-lastNow)<Math.min(.25,2/view.z)))return;
   lastVehicle=ts;lastNow=dayTime;lastStamp=paintId;
   u.setTransform(ratio,0,0,ratio,0,0);u.clearRect(0,0,w,h);
-  vehicleHits=[];if(!opts.vehicles&&!follow&&!opts.replay)return;
-  const z=view.z,exclusive=opts.focus||opts.hover;
-  const focused=follow&&T.vehicle(follow.d,follow.origin,t);
-  const currentKey=[paintId,Math.floor(t/(z<44?24:z<108?14:7)),!!follow].join('-');
-  const anchor=(x,y)=>motion?[(x-motion.a)/motion.q,(y-motion.b)/motion.q]:[x,y];
-  const underLabel=(x,y,pad)=>{const [a,b]=anchor(x,y);return textBoxes.some(r=>inside(a,b,r,pad))};
-  const main=opts.filter==='all'&&!exclusive&&!opts.trip;
-  if(vehicleLayout!==currentKey){
-    const available=new Set(visibleLines.map(r=>r.l));
-    const ok=l=>{
-      if(opts.trip)return opts.trip.legs.some(x=>x.d?.l===l);
-      if(!available.has(l))return false;
-      if(exclusive)return l===exclusive;
-      if(opts.filter!=='all')return l.mode===opts.filter;
-      if(l.mode==='bus')return opts.buses&&z>=28;
-      return l.mode!=='metro'||z>12;
-    };
-    vehiclesCache=T.vehicles(t,ok);
-    const pool=[];
-    for(const v of vehiclesCache){
-      const [x,y]=screen(v);
-      if(!inScreen(x,y,30))continue;
-      const bus=v.d.l.mode==='bus';
-      const seed=(v.d.l.order*3877+v.d.rev*1303+Math.floor(v.origin/43)*1987)%3817;
-      const rank=(main&&bus?.11:0)+seed/3817;
-      pool.push({d:v.d,origin:v.origin,x,y,bus,rank});
-    }
-    const mobile=w<740;
-    pool.sort((a,b)=>a.rank-b.rank);
-    const chosen=[];
-    for(const item of pool){
-      const {x,y,d,bus}=item;
-      const g=main?clamp(115-z*.62,24,mobile?66:93):exclusive?clamp(69-z*1.44,27,63):clamp(76-z*.39,24,71);
-      if(chosen.some(b=>Math.abs(x-b.x)<g&&Math.abs(y-b.y)<g&&Math.hypot(x-b.x,y-b.y)<g))continue;
-      if(underLabel(x,y,7))continue;
-      if(!exclusive&&z<90){
-        const [sx,sy]=anchor(x,y);
-        if(stationHits.some(b=>b.big&&Math.abs(sx-b.x)<12&&Math.hypot(sx-b.x,sy-b.y)<12))continue;
-      }
-      chosen.push(item);
-    }
-    vehicleChoice=chosen;vehicleLayout=currentKey;
+  vehicleHits=fleet||vehicleFrame(t);
+  for(const {v,x,y,small,detail,opacity} of vehicleHits){
+    if(detail===1)continue;
+    const side=small*(1+detail*.5),a=ratio*Math.cos(v.angle),b=ratio*Math.sin(v.angle);
+    u.globalAlpha=opacity*(1-detail);
+    u.setTransform(a,b,-b,a,x*ratio,y*ratio);
+    u.drawImage(arrowFor(v.d.l),-side/2,-side/2,side,side);
   }
-  const travel=opts.trip?.legs.find(leg=>leg.start<=t&&leg.end>t);
-  const nearby=[];
-  if(opts.trip&&opts.vehicles&&!opts.replay){
-    for(const leg of opts.trip.legs)if(leg.d){
-      const run=T.approach(leg.d,leg.i,t);
-      if(run.v&&inScreen(...screen(run.v),32))nearby.push({...run.v,approach:run});
-    }
-  }
-  let marked=focused||travel?.d&&T.vehicle(travel.d,travel.origin,t);
-  const priority=marked?[...nearby.filter(n=>n.d!==marked.d||n.origin!==marked.origin),marked]:nearby;
-  const entries=priority.length?[...vehicleChoice.filter(n=>!priority.some(v=>n.d===v.d&&n.origin===v.origin)),...priority]:vehicleChoice;
-  for(const item of entries){
-    const isFocused=item===marked||!!item.approach;
-    const now=isFocused?item:T.vehicle(item.d,item.origin,t);
-    if(!now)continue;
-    let [x,y]=screen(now);if(!inScreen(x,y,24))continue;
-    const l=now.d.l,bus=l.mode==='bus';
-    if(!isFocused&&opts.station&&Math.hypot(now.x-opts.station.x,now.y-opts.station.y)*scale()<14)continue;
-    const factor=isFocused?(item.approach?1.17:1.38):opts.trip?.865:exclusive?clamp(.66+z*.011,.73,1.06):main?clamp(.82+(z-32)*.00185,.75,1.08):.96;
-    const sz=32*factor;
-    if(!isFocused&&underLabel(x,y,3))continue;
-    if(opts.trip&&!isFocused)u.globalAlpha=.72;
+  u.setTransform(ratio,0,0,ratio,0,0);u.globalAlpha=1;
+  for(const {v:item,x,y,r,group,size,opacity,detail,pinned:isFocused} of vehicleHits){
+    if(!detail)continue;
+    const l=item.d.l,bus=l.mode==='bus',z=view.z,exclusive=opts.focus||opts.hover===l;
+    const sz=size*(.6+.4*detail),factor=sz/32;
+    u.globalAlpha=opacity*detail;
     if(item.approach){
       circle(u,x,y,17.2,'#ffffffec',l.color,2);
     }
     if(z>=75||exclusive||isFocused){
-      u.save();u.translate(x,y);u.rotate(now.angle);u.scale(factor,factor);
+      u.save();u.translate(x,y);u.rotate(item.angle);u.scale(factor,factor);
       u.beginPath();u.moveTo(8,-4);u.lineTo(15,0);u.lineTo(8,4);u.lineWidth=2.5;u.strokeStyle='white';u.stroke();u.fillStyle=l.color;u.fill();u.restore();
     }
-    if(bus&&Math.cos(now.angle)<0){u.save();u.translate(x,y);u.scale(-1,1);u.drawImage(iconFor(l,isFocused),-sz/2,-sz/2,sz,sz);u.restore()}
+    if(bus&&Math.cos(item.angle)<0){u.save();u.translate(x,y);u.scale(-1,1);u.drawImage(iconFor(l,isFocused),-sz/2,-sz/2,sz,sz);u.restore()}
     else u.drawImage(iconFor(l,isFocused),x-sz/2,y-sz/2,sz,sz);
     u.globalAlpha=1;
+    if(group)u.drawImage(countSymbol(group.length),x+r*.84-8,y-r*.84-8,16,16);
     if(item.approach&&z>=33){
       const routeTag=l.code+' · '+(item.approach.atStop?(document.documentElement.lang==='id'?'Kini':'Now'):item.approach.minutes+(document.documentElement.lang==='id'?' mnt':' min'));
       u.font='690 11px Inter,sans-serif';
@@ -1007,9 +1079,9 @@ function drawVehicles(t,force=false){
         u.fillStyle='#fff';u.textAlign='center';u.textBaseline='middle';u.fillText(routeTag,a+width/2,b+9.8);
       }
     }
-    vehicleHits.push({v:now,x,y,r:sz*.36});
   }
-  if(travel?.kind==='walk'&&opts.replay){
+  const travel=opts.replay&&opts.trip?.legs.find(leg=>leg.start<=t&&leg.end>t);
+  if(travel?.kind==='walk'){
     const f=(t-travel.start)/(travel.end-travel.start);
     const [x,y]=travel.path?screen(T.atPath(travel.path,f)):project(travel.a.x*(1-f)+travel.b.x*f,travel.a.y*(1-f)+travel.b.y*f);
     circle(u,x,y,9,'#205be7','#ffffff',3);
@@ -1033,8 +1105,28 @@ function hit(x,y,accurate=false){
   };
   const mark=circleHit(stationHits.filter(s=>s.score>200),10);if(mark)return {p:mark.s};
   const st=circleHit(stationHits,accurate?10:6);
-  const vehicle=circleHit(vehicleHits,8);
-  if(vehicle&&(!st||Math.hypot(vehicle.x-x,vehicle.y-y)<Math.hypot(st.x-x,st.y-y)+1))return {v:vehicle.v};
+  const nearest=circleHit(vehicleHits,5);
+  const direct=nearest&&Math.hypot(nearest.x-x,nearest.y-y)<Math.min(4,nearest.r);
+  const badge=!direct&&vehicleHits.find(m=>m.group&&Math.hypot(m.x+m.r*.84-x,m.y-m.r*.84-y)<=7);
+  const closest=badge||nearest;
+  const vehicle=closest?.owner||closest;
+  if(vehicle&&(badge||!st||Math.hypot(closest.x-x,closest.y-y)<Math.hypot(st.x-x,st.y-y)+1)){
+    let group=vehicle.group;
+    // Compact arrows can share a platform too. Resolve these on demand,
+    // avoiding a second layer of count badges across a zoomed-out city.
+    if(!group&&vehicle.r<7){
+      const near=vehicleHits.filter(m=>!m.owner&&m.r<7&&Math.hypot(vehicle.x-m.x,vehicle.y-m.y)<vehicle.r);
+      if(near.length>1)group=near.map(m=>m.v);
+    }
+    // A few screen pixels may be kilometres apart on the overview.
+    // Offer a station only when a run is actually at its platform.
+    let station;
+    if(group)for(const run of group){
+      const stop=run.at||run.f<.5?run.prev:run.nxt;
+      if(T.dist(stop,run)<=20){station=stop;break}
+    }
+    return {v:vehicle.v,group,station,x:vehicle.x,y:vehicle.y};
+  }
   if(st)return {p:st.s};
   const poiHit=circleHit(poiHits,8);if(poiHit)return {p:poiHit.s};
   const label=hitLabels.find(a=>inside(x,y,a.b,0));if(label)return {p:label.s};
@@ -1058,7 +1150,7 @@ function hit(x,y,accurate=false){
 }
 function installEvents(){
   const pts=new Map(),tip=document.getElementById('hint');
-  let lastWheel=0,lastTap=0,mouseTimer=0;
+  let lastWheel=0,lastTap=0,mouseTimer=0,groupTap=null;
   function reset(){
     const arr=[...pts.values()];if(!arr.length){gesture=null;return}
     const p=arr[0],q=arr[1]||p,mid={x:(p.x+q.x)/2,y:(p.y+q.y)/2};
@@ -1068,7 +1160,7 @@ function installEvents(){
   wrap.addEventListener('pointerdown',e=>{
     if(e.button!==0)return;
     if(e.target!==layer&&e.target!==canvas&&e.target!==wrap)return;
-    closeTip();++flyToken;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    groupTap=null;closeTip();++flyToken;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
     wrap.setPointerCapture(e.pointerId);reset();wrap.classList.add('dragging');
   });
   wrap.addEventListener('pointermove',e=>{
@@ -1080,7 +1172,7 @@ function installEvents(){
       const v=result.v,p=result.p,l=result.l;
       wrap.style.cursor=p||l||v?'pointer':'grab';
       if(v||p||l)mouseTimer=setTimeout(()=>{
-        tip.textContent=v?(v.d.l.code+'  ·  '+v.d.target):p?p.n+(p.rail?' · '+T.codes(p).join(' '):''):(l.code+'  ·  '+l.name);
+        tip.textContent=result.group?[...new Set(result.group.map(a=>a.d.l.code))].join(' · '):v?(v.d.l.code+'  ·  '+v.d.target):p?p.n+(p.rail?' · '+T.codes(p).join(' '):''):(l.code+'  ·  '+l.name);
         tip.hidden=false;tip.style.left=clamp(x+10,5,w-tip.offsetWidth-7)+'px';tip.style.top=Math.max(5,y-45)+'px';
       },140);
       return;
@@ -1090,7 +1182,7 @@ function installEvents(){
     const point={x:(p.x+q.x)/2,y:(p.y+q.y)/2};
     gesture.drag ||= T.dist(gesture.start,point)>4||pts.size>1;
     if(!gesture.drag)return;
-    viewId=null;follow=null;
+    viewId=null;
     view.z=clamp(gesture.z*(pts.size>1?T.dist(p,q)/gesture.r:1),minZ,940);
     view.x=gesture.pivot.x-(point.x-ctr.x)/scale();view.y=gesture.pivot.y-(point.y-ctr.y)/scale();
     bound();invalidate(true);
@@ -1100,18 +1192,25 @@ function installEvents(){
     const click=gesture&&!gesture.drag&&e.type==='pointerup';
     pts.delete(e.pointerId);reset();
     if(!pts.size){
-      wrap.classList.remove('dragging');invalidate();moveFn();
+      wrap.classList.remove('dragging');invalidate();moveFn(!click);
       if(click){
         if(motion){cancelAnimationFrame(raf);panFast=false;draw()}
         const now=performance.now(),x=e.clientX,y=e.clientY;
         if(lastTap&&now-lastTap<290&&Math.hypot(lastTap.x-x,lastTap.y-y)<25){clearTimeout(lastTap.timer);zoom(1.65,x,y);lastTap=null;return}
         const r=hit(x,y,true);
         if(r.point){const timer=setTimeout(()=>clickFn(r),280);lastTap={timer,x,y,valueOf(){return now}}}
+        else if(r.group){lastTap=null;groupTap=r}
         else{lastTap=null;clickFn(r)}
       }
     }
   }
   wrap.addEventListener('pointerup',end);wrap.addEventListener('pointercancel',end);
+  // Open the picker on click. Opening it on pointerup would let the same
+  // touch activate a newly inserted service button in Firefox.
+  wrap.addEventListener('click',e=>{
+    if(!groupTap)return;
+    const r=groupTap;groupTap=null;e.stopPropagation();clickFn(r);
+  });
   wrap.addEventListener('pointerleave',closeTip);
   wrap.addEventListener('wheel',e=>{
     e.preventDefault();closeTip();
