@@ -46,7 +46,8 @@ const scale=()=>view.z/1000;
 const project=(x,y)=>[ctr.x+(x-view.x)*scale(),ctr.y+(y-view.y)*scale()];
 const world=(x,y)=>({x:view.x+(x-ctr.x)/scale(),y:view.y+(y-ctr.y)/scale()});
 const screen=a=>project(a.x,a.y);
-const inScreen=(x,y,p=0)=>x>=-p&&y>=-p&&x<=w+p&&y<=h+p;
+let ox=0,oy=0,snapshot=null,motion=null,paintingMap=false;
+const inScreen=(x,y,p=0)=>paintingMap?x>=-ox-p&&y>=-oy-p&&x<=w+ox+p&&y<=h+oy+p:x>=-p&&y>=-p&&x<=w+p&&y<=h+p;
 const hitPad=()=>window.matchMedia('(pointer:coarse)').matches?8:0;
 let minZ=3;
 function layout(){
@@ -54,9 +55,15 @@ function layout(){
   w=Math.round(box.width);h=Math.round(box.height);
   ratio=Math.min(devicePixelRatio||1,w<800?2.25:2);
   if(w<1||h<1)return;
+  const margin=clamp((Math.sqrt(6200000/(w*h*ratio**2))-1)*.5,0,.195);
+  ox=Math.ceil(w*margin*ratio)/ratio;oy=Math.ceil(h*margin*ratio)/ratio;
+  snapshot=null;
   for(const el of [canvas,layer]){
-    if(el.width!==Math.round(w*ratio)||el.height!==Math.round(h*ratio)){
-      el.width=Math.round(w*ratio);el.height=Math.round(h*ratio);
+    const dx=el===canvas?ox:0,dy=el===canvas?oy:0;
+    const width=Math.round((w+2*dx)*ratio),height=Math.round((h+2*dy)*ratio);
+    if(el.width!==width||el.height!==height){
+      el.width=width;el.height=height;
+      if(el===canvas)Object.assign(el.style,{left:-dx+'px',top:-dy+'px',right:'auto',bottom:'auto',width:(w+2*dx)+'px',height:(h+2*dy)+'px',transformOrigin:'0 0'});
     }
   }
   rootScale=clamp(parseFloat(getComputedStyle(document.documentElement).fontSize)/16,.9,1.4);
@@ -123,12 +130,13 @@ function go(p,z=135,time=420){viewId=null;fly(p.x,p.y,z,time)}
 async function decode(base){
   const a=atob(base),src=new Uint8Array(a.length);
   for(let i=0;i<a.length;i++)src[i]=a.charCodeAt(i);
-  if(!window.DecompressionStream)throw new Error('A modern browser is required for offline street data.');
+  if(!self.DecompressionStream)throw new Error('A modern browser is required for offline street data.');
   const stream=new Blob([src]).stream().pipeThrough(new DecompressionStream('gzip'));
   return new Uint8Array(await new Response(stream).arrayBuffer());
 }
 async function unpack(data){return JSON.parse(new TextDecoder().decode(await decode(data)))}
-function parseGeo(arr){
+function parseGeo(arr,scene=baseScene()){
+  const {land,coarse,neighbours,areas,groups}=scene;
   let i=0;
   function read(){let v=0,bit=0,num;do{num=arr[i++];v|=(num&127)<<bit;bit+=7}while(num&128);return v}
   const val=()=>{const a=read();return (a>>1)^(-(a&1))};
@@ -171,7 +179,9 @@ async function loadData(){
     relief.src=window.TerrainSrc||'relief.webp';
     parseGeo(await decode(coast));
     parseGeo(await decode(arterials));
-    baseReady=true;invalidate();
+    await relief.decode().then(()=>{hasRelief=true}).catch(()=>{});
+    baseReady=true;previewIsland();invalidate();
+    const background=prepareBackground();
     parseGeo(await decode(districts));
     const pop=new Uint16Array((await decode(popgrid)).buffer),[, ,dx,dy,W,H]=popdef;
     popCanvas=document.createElement('canvas');popCanvas.width=W;popCanvas.height=H;
@@ -205,8 +215,7 @@ async function loadData(){
         const s={id:'geo'+i,n,k,x,y,estimate};decorate(s,loc);gazetteer.push(s);
       });
     }
-    await idle();parseGeo(await decode(green));invalidate();
-    await idle();parseGeo(await decode(streets));invalidate();
+    await background;
     if(window.walkgraph){
       await idle();
       Walking.init(await decode(walkgraph));
@@ -216,11 +225,17 @@ async function loadData(){
   }catch(e){console.error(e);document.getElementById('loadError').hidden=false}
 }
 function geoVisible(g,b){return g.x1>b.x0&&g.x0<b.x1&&g.y1>b.y0&&g.y0<b.y1}
-function base(c,z,b){
-  const k=scale(),px=1/k;
-  c.fillStyle='#a7d7f8';c.fillRect(0,0,w,h);
-  if(!baseReady)return;
-  c.save();c.translate(ctr.x-view.x*k,ctr.y-view.y*k);c.scale(k,k);
+
+// Cached terrain and street layers share one renderer. The worker receives only
+// the bundled map geometry and a local viewport; no map service is contacted.
+function picture(c,frame,scene){
+  const {x,y,z,width,height,res}=frame;
+  const k=z/1000,px=1/k;
+  const b={x0:x-px*30,y0:y-px*30,x1:x+px*(width/res+30),y1:y+px*(height/res+30)};
+  const {land,neighbours,coarse,groups,relief,reliefDef}=scene;
+  c.fillStyle='#a7d7f8';c.fillRect(0,0,width,height);
+  c.save();c.scale(k*res,k*res);c.translate(-x,-y);
+  const hasRelief=!!relief;
   c.lineCap=c.lineJoin='round';
   let shape=z<13?coarse:land;
   const lines=(p,col,str)=>{c.strokeStyle=col;c.lineWidth=str*px;c.stroke(p)};
@@ -245,7 +260,7 @@ function base(c,z,b){
     for(const g of groups[type]||[])if(g.bucket>=min&&geoVisible(g,b))c.stroke(g.p);
   }
   let min=z<11?3:z<29?2:z<90?1:0;
-  if(!panFast||z>20){
+  {
     polygons(2,'#d4ebce99',Math.max(min,z<100?2:0));
     polygons(3,'#b6dfbcba',min);
     polygons(7,'#e9ebefad',min);
@@ -260,12 +275,12 @@ function base(c,z,b){
   }
   polygons(6,'#9dd3ef',min);
   if(z>7)stroke(13,'#a5d3ec',clamp(z*.014,1.1,9),0);
-  if(z>39&&!panFast)stroke(14,'#b4daed',clamp(z*.006,.8,3));
+  if(z>39)stroke(14,'#b4daed',clamp(z*.006,.8,3));
   if(z>24)stroke(15,'#b6c0d2',clamp(z*.023,1.4,17));
   stroke(12,'#a7b2c6',clamp(z*.084,2.4,63));
   if(z>=11){
     const rw=clamp((z/34)**.62,.55,7);
-    if(!panFast){
+    {
       if(z>154)stroke(26,'#ffffffad',Math.max(1.2,rw*.64));
       if(z>45)stroke(25,'#ffffffda',Math.max(1,rw*.88));
       if(z>100)stroke(24,'#d7dbe1',rw*1.5+.74);
@@ -281,6 +296,103 @@ function base(c,z,b){
   }else{
     stroke(22,'#ffffffc4',.78);stroke(21,'#ffffffef',1.25);stroke(20,'#fffdf4',1.85);
   }
+  c.restore();
+}
+function backgroundThread(){
+  let scene,ctx;
+  self.onmessage=async({data})=>{
+    try{
+      if(data.shape){
+        scene={groups:{},areas:[],land:new Path2D(),coarse:new Path2D(),neighbours:new Path2D(),relief:data.relief,reliefDef:data.reliefDef};
+        for(const raw of data.shape)parseGeo(await decode(raw),scene);
+        self.postMessage({ready:true});
+        return;
+      }
+      const {width,height}=data;
+      if(!ctx||ctx.canvas.width!==width||ctx.canvas.height!==height){
+        ctx=new OffscreenCanvas(width,height).getContext('2d',{alpha:false});
+      }
+      picture(ctx,data,scene);
+      const raster=ctx.canvas.transferToImageBitmap();
+      self.postMessage({raster,...data},[raster]);
+    }catch(e){self.postMessage({failure:e.message})}
+  };
+}
+let worker=null,painting=false,buffer=null,scenery=null,groundReady=false,localGround=false;
+const baseScene=()=>({land,coarse,neighbours,groups,areas,relief:hasRelief?relief:null,reliefDef});
+function previewIsland(){
+  // A small, always available underlay also fills the margins of long pans.
+  const raster=document.createElement('canvas'),f={x:-85200,y:-3500,z:12,width:2220,height:1320,res:1,raster};
+  raster.width=f.width;raster.height=f.height;
+  picture(raster.getContext('2d',{alpha:false}),f,baseScene());scenery=f;
+}
+async function localBackground(){
+  if(localGround)return;
+  localGround=true;worker?.terminate();worker=null;painting=false;
+  await idle();parseGeo(await decode(green));
+  await idle();parseGeo(await decode(streets));
+  groundReady=true;invalidate();
+}
+async function prepareBackground(){
+  if(!window.OffscreenCanvas||!window.Worker||!window.createImageBitmap)return localBackground();
+  let bitmap,url;
+  try{
+    const source=["'use strict'; const clamp="+clamp.toString()+";",decode,parseGeo,geoVisible,picture,'('+backgroundThread+')()'].join('\n');
+    url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
+    worker=new Worker(url);
+    worker.onerror=e=>{e.preventDefault();localBackground()};
+    worker.onmessage=({data})=>{
+      if(data.failure){localBackground();return}
+      if(data.ready){groundReady=true;requestBackground();return}
+      painting=false;
+      if(buffer?.raster?.close)buffer.raster.close();
+      buffer=data;
+      if(!raf)raf=requestAnimationFrame(draw);
+    };
+    if(hasRelief)bitmap=await createImageBitmap(relief);
+    worker.postMessage({shape:[coast,arterials,green,streets],relief:bitmap,reliefDef},bitmap?[bitmap]:[]);
+  }catch(e){bitmap?.close();return localBackground()}
+  finally{if(url)URL.revokeObjectURL(url)}
+}
+function onScreen(f){
+  const [x,y]=project(f.x,f.y),k=view.z/f.z/f.res;
+  return {x,y,width:f.width*k,height:f.height*k};
+}
+function requestBackground(){
+  if(!groundReady||painting||!w||!h)return;
+  const res=Math.min(ratio,Math.sqrt(5700000/(w*h)));
+  const pad=Math.max(0,Math.min(.21,(Math.sqrt(6500000/(w*h*res*res))-1)*.5));
+  const dx=Math.ceil(w*pad*res),dy=Math.ceil(h*pad*res);
+  if(buffer){
+    const s=onScreen(buffer),q=view.z/buffer.z;
+    const fill=Math.min(-s.x,-s.y,s.width+s.x-w,s.height+s.y-h);
+    if(panFast&&q>.65&&q<1.64&&fill>=0)return;
+    if(!panFast&&Math.abs(q-1)<.00001&&Math.abs(buffer.res-res)<.001&&fill>=Math.min(dx,dy)/res*.38-1)return;
+    if(panFast&&!worker)return;
+  }
+  const f={...world(-dx/res,-dy/res),z:view.z,width:Math.round(w*res)+dx*2,height:Math.round(h*res)+dy*2,res};
+  if(worker){painting=true;worker.postMessage(f);return}
+  const raster=document.createElement('canvas');raster.width=f.width;raster.height=f.height;
+  picture(raster.getContext('2d',{alpha:false}),f,baseScene());
+  buffer={...f,raster};
+}
+function putFrame(c,f,s){
+  const same=Math.abs(view.z-f.z)<.00001&&Math.abs(f.res-ratio)<.001;
+  const x=same?Math.round(s.x*ratio)/ratio:s.x,y=same?Math.round(s.y*ratio)/ratio:s.y;
+  c.drawImage(f.raster,x,y,s.width,s.height);
+}
+function base(c,z,b){
+  requestBackground();
+  const s=buffer&&onScreen(buffer);
+  if(!s||s.x>-ox||s.y>-oy||s.width+s.x<w+ox||s.height+s.y<h+oy){
+    c.fillStyle='#a7d7f8';c.fillRect(-ox,-oy,w+2*ox,h+2*oy);
+    if(scenery)putFrame(c,scenery,onScreen(scenery));
+  }
+  if(buffer)putFrame(c,buffer,s);
+  if(!baseReady||opts.overlay!=='population'&&opts.area==null)return;
+  const k=scale(),px=1/k,shape=z<13?coarse:land;
+  c.save();c.translate(ctr.x-view.x*k,ctr.y-view.y*k);c.scale(k,k);
+  const lines=(p,col,str)=>{c.strokeStyle=col;c.lineWidth=str*px;c.stroke(p)};
   if(opts.overlay==='population'&&popCanvas){
     const [x,y,dx,dy,W,H]=popdef;
     c.save();c.clip(shape);c.imageSmoothingEnabled=z<10;c.drawImage(popCanvas,x,y,dx*W,dy*H);c.restore();
@@ -307,7 +419,14 @@ function buildLines(){
       }
       each.push(sub);
     }
-    const s={l,p,x0,x1,y0,y1,each};
+    const segments=l.paths.map(pts=>{
+      let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+      for(let i=0;i<pts.length;i+=2){
+        x0=Math.min(x0,pts[i]);x1=Math.max(x1,pts[i]);y0=Math.min(y0,pts[i+1]);y1=Math.max(y1,pts[i+1]);
+      }
+      return {pts,x0,x1,y0,y1};
+    });
+    const s={l,p,x0,x1,y0,y1,each,segments};
     routes.push(s);lineById.set(l.id,s);
   }
 }
@@ -338,15 +457,15 @@ function railbed(z,b){
     const weight=mwidth(l,z,foc),bus=l.mode==='bus',boat=l.mode==='ferry',regional=l.mode==='rail';
     c.globalAlpha=fr;
     c.setLineDash([]);
-    if(!bus||foc||z>75||filter==='bus'){
+    if(!bus||foc||!panFast&&(z>75||filter==='bus')){
       c.lineWidth=(weight+(foc?4.8:bus?2.2:2.9))*px;
       c.strokeStyle=bus?'#ffffffdd':'#fffffffa';c.stroke(p);
     }
     c.lineWidth=weight*px;c.strokeStyle=l.color;
-    if(bus&&!foc)c.setLineDash([3*px,3.2*px]);
+    if(bus&&!foc&&!panFast)c.setLineDash([3*px,3.2*px]);
     if(boat)c.setLineDash([6*px,5.3*px]);
     c.stroke(p);
-    if(regional&&weight>=3.1&&z>=4){
+    if(regional&&weight>=3.1&&z>=4&&(!panFast||foc)){
       c.lineWidth=weight*.31*px;c.strokeStyle='#ffffffdc';c.lineCap='butt';c.setLineDash([5*px,5*px]);c.stroke(p);c.lineCap='round';
     }
   }
@@ -361,7 +480,21 @@ function railbed(z,b){
     if(opts.overlay!=='none')strength*=bus?.42:.79;
     if(!selected&&primary)strength*=opts.hover?.33:.20;
     if(trip)strength=routed.has(l)?.36:.12;
-    draw(g.p,l,selected,strength);
+    if(panFast&&!selected){
+      // Cull segments outside the padded view before the canvas tessellates them.
+      let path,first=true;
+      for(const part of g.segments){
+        if(!geoVisible(part,b)){first=true;continue}
+        const pts=part.pts;path??=new Path2D();
+        if(first){path.moveTo(pts[0],pts[1]);first=false}
+        let prev=0;
+        for(let i=2;i<pts.length;i+=2){
+          if(i<pts.length-2&&Math.abs(pts[i]-pts[prev])+Math.abs(pts[i+1]-pts[prev+1])<px*.85)continue;
+          path.lineTo(pts[i],pts[i+1]);prev=i;
+        }
+      }
+      if(path)draw(path,l,false,strength);
+    }else draw(g.p,l,selected,strength);
   }
   if(trip){
     for(const leg of trip.legs){
@@ -431,7 +564,7 @@ function word(s,name,sz,weight,color,rad=8,level=0,bold=false,pref=null,enter=tr
   for(const which of positions){
     const [dx,dy]=places[which],cx=x+dx,cy=y+dy;
     const rect=screenBox(cx,cy,W/2+3,H*.62+2);
-    if(!free(rect,level)||rect[0]<1||rect[2]>w-1||rect[1]<2||rect[3]>h-2)continue;
+    if(!free(rect,level)||rect[0]<1-ox||rect[2]>w-1+ox||rect[1]<2-oy||rect[3]>h-2+oy)continue;
     ink(name,cx,cy,color,'#fffffff5',bold?4.5:3.7);
     if(enter)hitLabels.push({b:rect,s});
     textBoxes.push(rect);reserve(rect,3);return true;
@@ -526,6 +659,7 @@ function cityText(z,drawn){
   for(const a of drawn){
     const {s,r,big,bus,has}=a;if(done.has(s.id)||seen.has(s.n.toLowerCase()))continue;
     if(!has){
+      if(panFast&&!s.p&&!big)continue;
       if(z<11||z<21&&s.p<2||z<28&&!s.p&&!big)continue;
       if(z<49&&!s.p&&!big&&opts.filter==='all')continue;
       if(bus&&z<133&&opts.filter!=='bus'&&s.p<1)continue;
@@ -700,21 +834,47 @@ function spaceForControls(){
     if(inScreen(x,y,40))reserve([x-17,y-43,x+17,y-3],5);
   }
 }
+// Move the existing cartography with the compositor during gestures. A margin
+// hides the edge on a normal drag. A long drag or large zoom repaints in place.
+// The vehicle canvas remains at screen resolution and follows the live projection.
+function movePicture(){
+  if(!panFast||!snapshot)return false;
+  const q=view.z/snapshot.z;
+  const [x,y]=project(snapshot.x,snapshot.y);
+  if(q>1.58||x>.01||y>.01||x+(w+2*ox)*q<w-.01||y+(h+2*oy)*q<h-.01)return false;
+  const a=x+ox*q,b=y+oy*q;
+  motion={a,b,q};
+  canvas.style.transform=`translate3d(${x+ox}px,${y+oy}px,0) scale(${q})`;
+  return true;
+}
+function restoreSurface(){
+  if(!motion)return;
+  canvas.style.transform='';motion=null;
+}
 function draw(){
   raf=0;if(!c||!w)return;
-  c.setTransform(ratio,0,0,ratio,0,0);c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';
+  if(movePicture()){
+    requestBackground();updateScale();
+    paintId++;drawVehicles(dayTime,true);
+    return;
+  }
+  restoreSurface();
+  c.setTransform(ratio,0,0,ratio,ox*ratio,oy*ratio);c.textAlign='center';c.textBaseline='middle';c.lineJoin='round';
   stationHits=[];hitLabels=[];vehicleHits=[];poiHits=[];grid={};textBoxes=[];reserved=[];lineLabels=[];
-  const a=world(-26,-26),b=world(w+26,h+26),bounds={x0:a.x,y0:a.y,x1:b.x,y1:b.y};
+  const a=world(-26-ox,-26-oy),b=world(w+ox+26,h+oy+26),bounds={x0:a.x,y0:a.y,x1:b.x,y1:b.y};
   base(c,view.z,bounds);
+  paintingMap=true;
   railbed(view.z,bounds);
   const drawn=markers(view.z);
   spaceForControls();cityText(view.z,drawn);
   shadePins();updateScale();if(!panFast||!mini.dataset.next)updateMini();
+  paintingMap=false;
+  snapshot=baseReady?{...world(-ox,-oy),z:view.z}:null;
   paintId++;drawVehicles(dayTime,true);
 }
 function invalidate(fast=false){
   if(fast){panFast=true;clearTimeout(settle);settle=setTimeout(()=>{panFast=false;invalidate()},110)}
-  else if(!gesture)panFast=false;
+  else if(!gesture){clearTimeout(settle);panFast=false}
   if(!raf)raf=requestAnimationFrame(draw);
 }
 function inside(x,y,b,pad=0){return x>=b[0]-pad&&x<=b[2]+pad&&y>=b[1]-pad&&y<=b[3]+pad}
@@ -768,6 +928,8 @@ function drawVehicles(t,force=false){
   const z=view.z,exclusive=opts.focus||opts.hover;
   const focused=follow&&T.vehicle(follow.d,follow.origin,t);
   const currentKey=[paintId,Math.floor(t/(z<44?24:z<108?14:7)),!!follow].join('-');
+  const anchor=(x,y)=>motion?[(x-motion.a)/motion.q,(y-motion.b)/motion.q]:[x,y];
+  const underLabel=(x,y,pad)=>{const [a,b]=anchor(x,y);return textBoxes.some(r=>inside(a,b,r,pad))};
   const main=opts.filter==='all'&&!exclusive&&!opts.trip;
   if(vehicleLayout!==currentKey){
     const available=new Set(visibleLines.map(r=>r.l));
@@ -796,8 +958,11 @@ function drawVehicles(t,force=false){
       const {x,y,d,bus}=item;
       const g=main?clamp(115-z*.62,24,mobile?66:93):exclusive?clamp(69-z*1.44,27,63):clamp(76-z*.39,24,71);
       if(chosen.some(b=>Math.abs(x-b.x)<g&&Math.abs(y-b.y)<g&&Math.hypot(x-b.x,y-b.y)<g))continue;
-      if(textBoxes.some(r=>inside(x,y,r,7)))continue;
-      if(!exclusive&&z<90&&stationHits.some(b=>b.big&&Math.hypot(x-b.x,y-b.y)<12))continue;
+      if(underLabel(x,y,7))continue;
+      if(!exclusive&&z<90){
+        const [sx,sy]=anchor(x,y);
+        if(stationHits.some(b=>b.big&&Math.abs(sx-b.x)<12&&Math.hypot(sx-b.x,sy-b.y)<12))continue;
+      }
       chosen.push(item);
     }
     vehicleChoice=chosen;vehicleLayout=currentKey;
@@ -822,7 +987,7 @@ function drawVehicles(t,force=false){
     if(!isFocused&&opts.station&&Math.hypot(now.x-opts.station.x,now.y-opts.station.y)*scale()<14)continue;
     const factor=isFocused?(item.approach?1.17:1.38):opts.trip?.865:exclusive?clamp(.66+z*.011,.73,1.06):main?clamp((bus?.81:.82)+(z-32)*.00185,.75,1.08):.96;
     const sz=32*factor;
-    if(!isFocused&&textBoxes.some(b=>inside(x,y,b,3)))continue;
+    if(!isFocused&&underLabel(x,y,3))continue;
     if(opts.trip&&!isFocused)u.globalAlpha=.72;
     if(item.approach){
       circle(u,x,y,17.2,'#ffffffec',l.color,2);
@@ -884,6 +1049,8 @@ function hit(x,y,accurate=false){
   let found=null;
   for(let i=visibleLines.length-1;i>=0;i--){
     const g=visibleLines[i];if(opts.focus&&g.l!==opts.focus||opts.trip)continue;
+    const r=c.lineWidth;
+    if(worldPt.x<g.x0-r||worldPt.x>g.x1+r||worldPt.y<g.y0-r||worldPt.y>g.y1+r)continue;
     if(c.isPointInStroke(g.p,worldPt.x,worldPt.y)){found={l:g.l,point:worldPt};break}
   }
   c.restore();
@@ -910,7 +1077,7 @@ function installEvents(){
   });
   wrap.addEventListener('pointermove',e=>{
     if(!pts.has(e.pointerId)||!gesture){
-      if(e.pointerType!=='mouse'||e.target!==layer)return;
+      if(panFast||e.pointerType!=='mouse'||e.target!==layer)return;
       const x=e.clientX,y=e.clientY;
       if(mouseXY&&Math.hypot(mouseXY.x-x,mouseXY.y-y)<2)return;
       mouseXY={x,y};const result=hit(x,y);closeTip();
@@ -939,6 +1106,7 @@ function installEvents(){
     if(!pts.size){
       wrap.classList.remove('dragging');invalidate();moveFn();
       if(click){
+        if(motion){cancelAnimationFrame(raf);panFast=false;draw()}
         const now=performance.now(),x=e.clientX,y=e.clientY;
         if(lastTap&&now-lastTap<290&&Math.hypot(lastTap.x-x,lastTap.y-y)<25){clearTimeout(lastTap.timer);zoom(1.65,x,y);lastTap=null;return}
         const r=hit(x,y,true);
@@ -978,7 +1146,7 @@ function init(onClick,onMove,onReady){
   wrap=document.getElementById('map');canvas=document.getElementById('geo');layer=document.getElementById('vehicles');mini=document.getElementById('mini');
   c=canvas.getContext('2d',{alpha:false});u=layer.getContext('2d');buildLines();installEvents();layout();loadData();document.fonts.ready.then(()=>invalidate());
 }
-function set(incoming){Object.assign(opts,incoming);invalidate()}
+function set(incoming){snapshot=null;Object.assign(opts,incoming);invalidate()}
 function setFollow(v){follow=v;invalidate()}
 function stage(){return {view:{...view},port:{...port},region:viewId,ready:loadingDone,follow}}
 return {init,layout,invalidate,drawVehicles,region,fit,go,stage,zoom,set,setFollow,opts,atlas,ll,pos,project,screen,isLand,areaAt,poi,gazetteer,villages:villagesList,streets:streetsText,jobs,schools,areaColors,pointTint,hit};

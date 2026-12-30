@@ -125,7 +125,7 @@ function mobileBar(){
   return `<div class="mobileBar"><button class="flex grow" ${act('grip')}><h2 style="text-align:left">${page==='lines'?'Bali Transit':page==='saved'?'Saved':'Directions'}</h2>${page==='lines'?'<span class="count">'+T.lines.length+' lines</span>':''}</button>${page==='lines'?iconBtn('Waypoints','Rail diagram','diagram'):''}${iconBtn('BookOpen','Network research','research','network')}${page==='lines'?iconBtn('Search','Search','mobileSearch'):iconBtn('X','Close','home')}</div>`;
 }
 function foot(){
-  return `<footer class="panelFoot"><button ${act('research','network')}>${ico('BookOpen',18)}Why these lines?</button><button class="note" ${act('research','sources')}>Data &amp; sources ${ico('Info',15)}</button></footer>`;
+  return `<footer class="panelFoot"><button ${act('research','network')}>${ico('BookOpen',18)}<span>Methodology · Why these lines?</span></button><button class="note" ${act('research','sources')}>Data &amp; sources ${ico('Info',15)}</button></footer>`;
 }
 function endpoints(l){
   const concise=p=>p.id==='dps'?'Bandara Ngurah Rai':p.n;
@@ -286,9 +286,9 @@ function switchRun(delta){
   const origin=delta==='nextNow'?T.next(d,item.boardIndex,seconds):T.offsetStart(d,item.origin,Number(delta));
   item={...item,origin};
   const v=T.vehicle(d,origin,seconds);
-  M.setFollow(v?item:null);
   if(v)M.go(v,Math.max(62,M.stage().view.z));
   else M.go(d.seq[item.boardIndex],Math.max(70,M.stage().view.z));
+  M.setFollow(item);
   render();
 }
 function rideTimeTabs(v){
