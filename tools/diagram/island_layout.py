@@ -1,6 +1,7 @@
 """Island overview in diagram units. Place the towns against a simplified shoreline.
 Secondary stops appear in the northern inset or on the urban sheet."""
 from diagram_layout import *
+from island_coast import COAST, validate_coast
 from collections import defaultdict
 import csv
 # Map coastal nodes to the nearest straight or 45 degree corridor.
@@ -12,7 +13,7 @@ sumb:8.85:21.55 mela:12.4:25.1 cand:15.6:28.3 baliw:18.9:31.6 nega2:21.5:31.6 ne
 undi:59.5:16.25 suka:59.5:19.25 luw:64.3:35.6 meng:64.3:46.4 ubung:67.55:52.45 pup:67.55:55.5
 kam:69.7:55.5 batu:72:53.2 suka2:74.7:50.5 gian:78:47.2 banja:80.95:47.2 klung:83.9:47.2 kus:86.75:47.2 bai:89.75:47.2 mangg:92.2:44.75 candi:94.8:42.15 bugb:96.3:40.65
 dps:63.65:61.65 spk:65.95:59.35 ubud:71.5:43.6 teg:71.5:39.2 pay:68.35:38.55 sayan:68.35:43.6 tir:75.65:36.85 bang:80.4:39.4
-san:72:56.75 kera:78:51.65 nyuh:88.6:57.05 jung:85.5:56.5
+san:72:56.75 kera:78:51.65 nyuh:89.65:57.4 jung:83.95:55.42
 """.split():
     key,x,y=ent.split(':');P[key]=(float(x),float(y))
 assert set(P)<=set(stops)
@@ -42,24 +43,27 @@ mainPath('R10','pesi@0,.96 tab@0,.96 meng@-.96,.96 64.3,49.2@-.96,.4 ubung pup@-
 mainPath('R6','dps spk 65.95,58.25 kam@-.3,-.65 batu@-.5,-.5 ubud teg')
 mainPath('R7','meng@.38,-.56 66.54,43.6 sayan ubud 74.4,43.6 gian 80.4,44.8 bang')
 mainPath('R12','pay sayan@.2,-.52 ubud@0,-.52 74.12,43.08 75.65,41.55 tir')
-mainPath('R11','san 72.9,56.75 kera gian',(.5,.5))
-mainPath('F1','san 83.2,56.75 85.5,59.05 86.6,59.05 nyuh')
-mainPath('F2','san 73.45,55.3 84.3,55.3 jung')
+# Three distinct exits at Pelabuhan Sanur keep the boat strokes clear of PG.
+mainPath('R11','san@0,-.61 75.65,56.14 78.5,53.29 kera@.5,0 gian@.5,0')
+mainPath('F1','san@0,.61 75.71,57.36 78.75,60.4 86.65,60.4 nyuh')
+mainPath('F2','san 76,56.75 77.33,55.42 jung')
 assert set(P)==set(hits)
 metrics={row['code']:row for row in csv.DictReader((DIST/'lines.csv').read_text('utf-8-sig').splitlines())}
 def overview_art(a):
     a.rect(0,0,W,H,0,white)
     a.rect(0,4.6,W,70.25,0,'#e5f5fc')
-    shore=json.loads((D/'island-shore.json').read_text('utf8'))
-    for ring in shore:
-        cmd=tidy(ring,.37,True)+[('Z',)]
-        a.path(cmd,'#d0ecf8',.79,'#ffffff')
-        a.path(cmd,'#b5dbea',.105,'#fffefd')
+    paths={k:tidy([p for _,p in route],.78) for k,route in mainRoutes.items()}
+    validate_coast(P,hits,paths)
+    for name,cmd in COAST.items():
+        a.write(f'<g class="d-shore" data-island="{name}" aria-hidden="true">')
+        a.path(cmd,'#cceaf8',.56,'#ffffff')
+        a.path(cmd,'#a8d5e7',.11,'#fffefd')
+        a.done()
     a.group('d-substrate')
     # North arrow, ocean and island names provide orientation at a glance.
     a.path([('M',106.45,8.68),('L',105.61,11.27),('L',106.45,10.79),('L',107.29,11.27),('Z',)],fill=navy)
     a.text(106.45,7.63,'U',.87,navy,790)
-    for x,y,t,r in [(37,10.2,'L A U T   B A L I',0),(59,66.2,'S A M U D R A   H I N D I A',0),(82.7,60.7,'S E L A T   B A D U N G',0),(106.3,35.8,'S E L A T   L O M B O K',-90)]:
+    for x,y,t,r in [(37,10.2,'L A U T   B A L I',0),(63.4,72.27,'S A M U D R A   H I N D I A',0),(80.65,63.35,'S E L A T   B A D U N G',0),(108.03,35.8,'S E L A T   L O M B O K',-90)]:
         a.text(x,y,t,.69,'#6899b4',620,ang=r)
     for x,y,t in [(25.4,24.4,'J E M B R A N A'),(58.98,26.6,'B U L E L E N G'),(55.1,38.2,'T A B A N A N'),(86,34.8,'K A R A N G A S E M'),(79,27,'B A N G L I'),(92.4,62.8,'N U S A   P E N I D A')]:
         a.text(x,y,t,.69,'#91a4b0',700)
@@ -77,7 +81,7 @@ def overview_art(a):
         l=lines[line];boat=line[0]=='F'; w=.42 if line in ('R1','R2','R3','R4','R5') else .29
         if line=='R10':w=.27
         a.group('d-line',line,l['code']+' · '+l['name'])
-        cmd=tidy([p for _,p in pts],.78)
+        cmd=paths[line]
         a.path(cmd,white,w+.19)
         a.path(cmd,l['color'],w,dash=[.51,.53] if boat else None)
         a.done()
@@ -105,40 +109,44 @@ def overview_art(a):
     def above(k,y,sz=.86,wt=620):pin(k,P[k][0],y,'center',sz,wt)
     def side(k,dx,dy=0,sz=.85,wt=620):
         x,y=P[k];pin(k,x+dx,y+dy,'right' if dx<0 else 'left',sz,wt)
-    pin('gili',8.85,15.54,'center',1.46,790)
+    pin('gili',9.97,15.54,'center',1.46,790)
     for k,y in [('klamp',19.05),('goris',14.5),('pemu',17.65),('grok',21.22),('celukb',18.15),('seri',21.34),('lov',18.88),('banyu',12.08),('pena',9.52),('kubu',12.55),('air',9.48),('bon',15.63),('teja',12.65),('les',18.55),('temb',15.68)]:
         above(k,y)
-    pin('sing',59.5,7.64,'center',1.55,790)
-    a.path([('M',59.5,8.78),('L',59.5,12.41)],'#6985a3',.101)
-    side('undi',1.18);side('suka',1.12);side('tian',1.18,-.23)
-    side('kubu2',1.2,-.34);side('tula',1.16,-.27);side('amed',1.16,.06,1.01,700)
+    pin('sing',58.84,7.26,'center',1.55,790)
+    a.path([('M',59.5,8.37),('L',59.5,12.41)],'#6985a3',.101)
+    side('undi',1.18);side('suka',1.12);side('tian',-1.18,.23)
+    side('kubu2',-1.2,.32);side('tula',-1.16,.28);side('amed',1.06,.15,.96,700)
     side('culik',-1.12);side('abang',1.15)
-    side('amla',1.3,.33,1.21,790)
-    side('sumb',1.23);side('mela',1.23,-.11,.94,700);side('cand',-1.23,.37)
-    side('baliw',-1.11,.83);pin('nega2',20.65,29.87,'center',.76,620)
+    side('amla',-1.35,-.58,1.21,790)
+    side('sumb',1.23);side('mela',1.23,-.11,.94,700);side('cand',1.23,-.29)
+    pin('baliw',18.70,33.33);pin('nega2',20.65,29.87,'center',.76,620)
     above('neg',33.65,1.16,790);pin('neg3',27.07,33.42,'left',.78);above('mend',29.97,.94,700)
     pin('yeh',33.06,36.09);above('mede',33);side('peku',1.37,-.15,1.02,700)
-    pin('selem',46,44.63);above('baj',41.38,.94,700);pin('kram',53.68,47.92)
+    pin('selem',47.74,44.76);above('baj',41.38,.94,700);pin('kram',53.68,47.92)
     pin('pesi',58.12,44.14,'center',.78)
     pin('tab',61.06,42.92,'center',1.05,790);a.line(61,43.9,61,45.06,slate,.08)
     side('luw',-1.15,.05,1,700);side('meng',1.19,.91,.97,700)
     side('ubung',-1.92,.52);side('pup',-2.03,.18,1.11,790)
-    pin('kam',69.6,59.45);a.line(69.64,58.7,69.7,57.55,slate,.08)
-    side('batu',1.75,.74,.83);pin('suka2',73.82,48.97,'center',.75);pin('gian',77.91,43.21,'center',1.05,790);a.line(78,44.12,78,46.22,slate,.08)
-    above('banja',48.85,.72);above('klung',45.63,.85,700);pin('kus',86.55,48.86,'center',.78)
-    pin('bai',91.89,48.88,'center',.97,700)
-    side('mangg',-1.04,-.29);side('candi',1.09,.62);side('bugb',-1.16,-.33,.77)
+    pin('kam',69.38,59.45,'center',.815);a.line(69.38,58.7,69.7,57.55,slate,.08)
+    side('batu',1.49,.76,.778);pin('suka2',73.82,48.97,'center',.75);pin('gian',77.91,43.21,'center',1.05,790);a.line(78,44.12,78,46.22,slate,.08)
+    pin('banja',81.57,48.85,'center',.72);above('klung',45.63,.85,700);pin('kus',86.14,48.86,'center',.746)
+    pin('bai',90.88,48.82,'center',.945,700)
+    side('mangg',-1.04,-.29);side('candi',-1.18,-.05);side('bugb',-1.16,-.33,.77)
     pin('dps',62.95,63.38,'center',1.02,790,'Bandara I Gusti Ngurah Rai');side('spk',-1.06,.02)
     pin('ubud',72.19,45.23,'left',1.05,790);above('teg',37.74,.8)
     pin('pay',68.61,36.16,'center',.82);side('sayan',-1.0,-.97,.79);above('tir',35.46);side('bang',1.07,0,.97,700)
-    pin('san',76.96,57.94,'center',.86,700);side('kera',1.38,.47)
-    side('nyuh',1.26,0,.91,700);pin('jung',85.49,53.86,'center',.91,700)
+    pin('san',73.88,58.85,'center',.82,700,('Pelabuhan','Sanur'))
+    pin('kera',79.44,50.97,'left',.79)
+    side('nyuh',1.19,0,.91,700);pin('jung',84.36,52.14,'center',.91,700)
+    a.line(83.95,52.83,83.95,54.55,slate,.08)
     assert set(tags)==set(P)
     for k,(x,y,alignment,sz,wt,sub) in tags.items():
         a.group('d-name',k,stops[k][0])
-        a.text(x,y,sub or stops[k][0],sz,ink,wt,alignment,halo=.205)
+        rows=sub if isinstance(sub,tuple) else [sub or stops[k][0]]
+        for j,row in enumerate(rows):
+            a.text(x,y+j*sz*1.16,row,sz,ink,wt,alignment,halo=.205)
         a.done()
-    for line,x,y in [('R4',30,16.05),('R4',49,19.75),('R5',69,11),('R5',84.36,17.1),('R5',97.65,37.93),('R3',85.27,47.2),('R3',73.36,51.84),('R2',64.3,29.45),('R2',64.3,40.61),('R1',45.78,39.63),('R9',43.59,41.34),('R6',71.5,47.58),('R7',80.4,42.35),('R10',67.03,54.31),('R12',75.65,39.72),('R11',78.5,50.37),('F1',81.82,56.75),('F2',79.86,55.3)]:
+    for line,x,y in [('R4',30,16.05),('R4',49,19.75),('R5',69,11),('R5',84.36,17.1),('R5',97.65,37.93),('R3',85.27,47.2),('R3',73.36,51.84),('R2',64.3,29.45),('R2',64.3,40.61),('R1',45.78,39.63),('R9',43.59,41.34),('R6',71.5,47.58),('R7',80.4,42.35),('R10',67.03,54.31),('R12',75.65,39.72),('R11',78.5,50.37),('F1',80.52,60.4),('F2',79.08,55.42)]:
         if line in ('R9','R1'):
             end={(45.78,39.63):(44.59,39.51),(43.59,41.34):(44.48,40.39)}[x,y]
             a.line(x,y,*end,lines[line]['color'],.11)

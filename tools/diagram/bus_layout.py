@@ -1,6 +1,33 @@
 """Spread dense stops while keeping the route order and the coastline recognisable."""
 from scheme_layout import *
 from scipy.spatial import cKDTree
+def coastal_envelope(rings,positions):
+    # Expanding dense stops can push a symbol past a simplified shore. Pad the
+    # corresponding island only, retaining narrow straits and existing bridges.
+    islands=[s.Polygon(r) for r in rings]
+    coast=[[] for _ in islands]
+    for x,y in positions.values():
+        pt=s.Point(x,y)
+        nearby=sorted((g.distance(pt),i) for i,g in enumerate(islands))
+        i=nearby[0][1]
+        radius=min(.33,.60*nearby[1][0])
+        if pt.distance(islands[i].boundary)<radius or not islands[i].covers(pt):
+            coast[i].append(pt.buffer(radius))
+    result=[]
+    for island,marks in zip(islands,coast):
+        if marks:
+            others=s.union_all([other for other in islands if other is not island])
+            # A soft shoulder along served stretches also clears the bends in bus lines.
+            stretch=s.union_all(marks).buffer(1.3)
+            margin=island.buffer(.36,quad_segs=5).intersection(stretch).difference(others.buffer(.412))
+            grown=s.union_all([island,margin,*marks])
+            island=grown.buffer(.17,quad_segs=4).buffer(-.17,quad_segs=4).difference(others.buffer(.035)).simplify(.01)
+        result.append(np.array(island.exterior.coords).round(3).tolist())
+    collection=s.MultiPolygon([s.Polygon(r) for r in result])
+    assert collection.is_valid, 'Schematic shores overlap'
+    assert collection.contains(s.MultiPoint(list(positions.values())).buffer(.05)), 'A bus stop is offshore'
+    return result
+
 def busLayout():
     buses=[line for line in net['lines'] if line['mode']=='bus']
     ids=list(dict.fromkeys(k for l in buses for k in l['stops']))
@@ -44,4 +71,4 @@ def busLayout():
         for a,b in zip(poly,np.roll(poly,-1,axis=0)):
             pts.extend(np.linspace(a,b,max(int(np.linalg.norm(a-b)/480),1),endpoint=False))
         return np.array(s.Polygon(proj(np.array(pts))).simplify(.067).exterior.coords).round(3).tolist()
-    return {'nodes':placed,'shore':[polygon(poly) for poly in source],'labels':labels}
+    return {'nodes':placed,'shore':coastal_envelope([polygon(poly) for poly in source],placed),'labels':labels}

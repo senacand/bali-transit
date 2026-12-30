@@ -24,7 +24,7 @@ Open `docs/index.html` in a current browser. For a local server, run `python -m 
 
 ## Reading the diagrams
 
-The overview preserves the broad shape of the island. The city diagram gives more space to the Denpasar and Badung corridors. The distance and minute labels on the overview use the proposed track paths and the simulated stopping pattern. For instance, EG from Gilimanuk to Puputan Badung covers about 109 km in 63 minutes. ES from Singaraja covers 64 km in 38 minutes. Waiting adds time to both journeys.
+The overview keeps Bali’s broad shape and bends the coast around the rail corridors. The two ferry links cross the water to separate islands. The city diagram gives more space to the Denpasar and Badung corridors. The distance and minute labels on the overview use the proposed track paths and the simulated stopping pattern. For instance, EG from Gilimanuk to Puputan Badung covers about 109 km in 63 minutes. ES from Singaraja covers 64 km in 38 minutes. Waiting adds time to both journeys.
 
 The bus schematic spreads out dense stops while preserving service order and transfer IDs. B54's school stop connects to the campus side of the waterway. The nearby junction on the other side is a separate stop, Simpang Tunjung Biru. Access estimates follow the mapped walking network when possible.
 
