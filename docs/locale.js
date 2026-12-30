@@ -1,7 +1,18 @@
 'use strict';
 const Locale=(()=>{
  const dictionary=new Map(Object.entries(self.articlesID||{}));
- for(const l of T.lines)if(self.lineCopyID?.[l.id])dictionary.set(l.reason,lineCopyID[l.id]);
+ // Only rider-facing train labels use a qualifier. Keep names and station codes intact.
+ const serviceLabel=l=>l.mode==='rail'||l.mode==='metro'?l.name+' Line':l.name;
+ const aliases=new Map();
+ for(const l of T.lines){
+   if(self.lineCopyID?.[l.id])dictionary.set(l.reason,lineCopyID[l.id]);
+   const label=serviceLabel(l);
+   if(label===l.name)continue;
+   const local='Jalur '+l.name;
+   dictionary.set(label,local);
+   aliases.set(l,[l.aliases,label,local,l.code+' '+label,l.code+' '+local].join(' '));
+ }
+ const searchAliases=p=>aliases.get(p)||p.aliases||'';
  const entries=`
 Filter departures|Saring keberangkatan
 Previous departure|Keberangkatan sebelumnya
@@ -261,7 +272,7 @@ Bali now|Waktu Bali
 A fictional weekday. Vehicles and arrivals are simulated. Some symbols are hidden at wider zoom levels.|Simulasi hari kerja. Pergerakan dan waktu tiba kendaraan adalah rekaan. Sebagian simbol disembunyikan saat peta diperkecil.
 Explore Bali|Jelajahi Bali
 Moving vehicles|Kendaraan bergerak
-Round trains · yellow buses|Kereta bulat · bus kuning
+Train|Kereta
 Local bus routes|Rute bus lokal
 Visible at closer zooms|Terlihat saat peta diperbesar
 Sources & map data|Sumber & data peta
@@ -383,5 +394,5 @@ let lang='en';
    try{localStorage.setItem('bt3language',key)}catch{}
    apply();
  }
- return {choose,apply,translate,localize,get current(){return lang}};
+ return {choose,apply,translate,localize,serviceLabel,searchAliases,get current(){return lang}};
 })();

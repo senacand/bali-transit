@@ -233,6 +233,9 @@ nav.mainTabs button:hover{color:var(--blue)}
 #popover>.between:first-child{height:33px;margin:0 0 9px 4px}
 .choice{display:flex;align-items:center;gap:11px;width:100%;padding:10px;border-radius:12px;font-size:.9rem;line-height:1.3;text-align:left}
 .choice small{display:block;font-size:.77rem;margin-top:2px;font-weight:470}
+.choice .vehicleKey{display:flex;flex-wrap:wrap;align-items:center;gap:2px 7px;margin:4px -4px 0;font-size:.73rem;color:var(--muted)}
+.vehicleKey span{display:inline-flex;align-items:center;gap:1px}
+.vehicleKey canvas{width:24px;height:24px}
 .choice:hover,.choice.pressed{color:#155bd6;background:#f1f6ff}
 .choice .ico:not(:first-child){margin-left:auto}
 .choice .switcher{width:34px;min-width:34px;height:20px;border-radius:18px;background:#d2dae6;position:relative;margin-left:auto}
@@ -575,7 +578,6 @@ html[lang=id] .options [data-action=stops]{font-size:.77rem}
 .rideGroup{gap:2px}
 .rideGroup>.ico{color:#748297}
 .rideTag{gap:4px;border-radius:6px;font-size:.715rem;color:#2f4472;font-weight:620;background:#e9efff;white-space:nowrap;padding:3px 3px 3px 5px;line-height:1}
-.rideTag.bus{background:#fff0c6;color:#6e4904}
 .rideTag.metro{background:#daF5eb;color:#00644c}
 .rideTag.ferry{background:#daf3ff;color:#075f81}
 .rideTag .badge.smallBadge{font-size:.71rem;line-height:1;min-width:25px;height:19px;padding:2px 5px;border-radius:5px}
@@ -743,8 +745,12 @@ html[lang=id] .options [data-action=stops]{font-size:.77rem}
 }
 .rideStrip .rideTag{padding-right:6px;white-space:normal;line-height:1.2}
 .rideStrip .rideGroup{min-width:0;max-width:100%}
+.rideStrip:has(.rideGroup:nth-child(3)){column-gap:0}
+.rideStrip:has(.rideGroup:nth-child(3)) .rideGroup{gap:1px}
+.rideStrip:has(.rideGroup:nth-child(3)) .rideTag{gap:3px;padding-inline:4px}
+.rideStrip:has(.rideGroup:nth-child(3)) .rideGroup>.ico{width:10px}
 .rideGroup .ico,.rideGroup .badge{flex:none}
-.rideTag span:last-child{overflow-wrap:anywhere}
+.rideTag span:last-child{overflow-wrap:anywhere;text-wrap:balance}
 .legService .nameTag{font-size:.875rem!important}
 .legService:hover .nameTag,.lineRun:hover .nameTag{box-shadow:inset 0 0 0 1px currentColor}
 .panelFoot{padding-inline:15px;gap:10px}

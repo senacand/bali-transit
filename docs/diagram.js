@@ -212,7 +212,7 @@ const Diagram=(()=>{
    for(const p of opts){
      const name=p.mode?p.name:p.n;
      const codes=p.mode?[p.code]:T.codes(p);
-     const n=trim(name),c=codes.map(trim),alias=trim(p.aliases||'');
+     const n=trim(name),c=codes.map(trim),alias=trim(Locale.searchAliases(p));
      const rank=!key?1:c.includes(key)?0:n===key?1:n.startsWith(key)?2:c.some(k=>k.startsWith(key))?3:n.includes(key)?4:alias.includes(key)?5:7;
      if(rank<7)arr.push({p,name,rank,codes});
    }

@@ -223,7 +223,7 @@ function serviceTabs(s){
   const lines=s.lines;
   return `<div class="stationServices" role="group" aria-label="Filter departures">
     ${lines.length>1?`<button ${act('boardLine')} aria-pressed="${!stationFilter}">All</button>`:''}
-    ${lines.map(l=>`<button ${act('boardLine',l.id)} aria-pressed="${stationFilter===l.id}" title="${E(l.name)}">${roundel(l,s)}<span>${E(l.name)}</span></button>`).join('')}
+    ${lines.map(l=>`<button ${act('boardLine',l.id)} aria-pressed="${stationFilter===l.id}" title="${E(Locale.serviceLabel(l))}">${roundel(l,s)}<span>${E(Locale.serviceLabel(l))}</span></button>`).join('')}
     </div>`;
 }
 function departRows(s){
@@ -232,7 +232,7 @@ function departRows(s){
     const l=d.l,routeName=T.direction(d,i);
     const cols=[0,1,2].map(n=>{
       const o=T.offsetStart(d,origin,n),t=o+d.dep[i];
-      return `<button ${act('departure',[l.id,d.rev,o,i].join('|'))} class="schedTime" title="${E(l.name)} · ${T.clock(t)}">${T.clock(t)}${dayOffset(t)?'<sup>+1</sup>':''}</button>`;
+      return `<button ${act('departure',[l.id,d.rev,o,i].join('|'))} class="schedTime" title="${E(Locale.serviceLabel(l))} · ${T.clock(t)}">${T.clock(t)}${dayOffset(t)?'<sup>+1</sup>':''}</button>`;
     }).join('');
     return `<div class="scheduleLine"><button class="row departRow" ${act('departure',[l.id,d.rev,origin,i].join('|'))}><span class="grow">
       <span class="lineRun">${rideLabel(l,true)}</span><span class="boardTowards"><span>${vehicleName[l.mode]}</span> · <span>Towards ${E(routeName)}</span></span></span>
@@ -368,7 +368,7 @@ function initIndex(){
     const isLine=!!p.mode,name=norm(short(p));
     const numbers=p.boards?T.codes(p).join(' ').toLowerCase():'';
     const extra={forest:'Wenara Wana Monkey Forest Ubud Mandala Suci',dps:'bali airport DPS bandara denpasar ngurah rai international',pup:'Denpasar alun alun puputan badung',dub:'',benua:'Benoa port pelabuhan',san:'sanur harbor harbour',double:'Double Six beach',sun:'Sunset Road',beach:'Kuta beach',ubi:'',sing:'singa raja buleleng'}[p.id]||'';
-    const alias=norm((p.aliases||'')+' '+extra+' '+(p.src||'')+(p.k==='street'?' '+p.n.replace(/^Jl\./,'Jalan'):'')+(isLine?' '+p.code+' '+p.id+' '+T.modes[p.mode]+' '+endpoints(p):' '+numbers));
+    const alias=norm(Locale.searchAliases(p)+' '+extra+' '+(p.src||'')+(p.k==='street'?' '+p.n.replace(/^Jl\./,'Jalan'):'')+(isLine?' '+p.code+' '+p.id+' '+T.modes[p.mode]+' '+endpoints(p):' '+numbers));
     const score=isLine?25:p.rail?27+6*p.p:p.boards?18+p.p*3:p.src?17:p.k==='banjar'?17:p.k==='village'?16:['hamlet','neighbourhood','suburb','town'].includes(p.k)?12:p.k==='hotel'?0:6;
     if(!p.boards&&!p.mode)cachePlaces[p.id]=p;
     const combined=name+' '+alias+' '+norm(p.area)+' '+(p.k==='village'?'desa kelurahan ':p.k==='hamlet'?'banjar dusun ':p.k==='banjar'?'banjar balai bale ':'');
@@ -412,6 +412,7 @@ function search(text,placesOnly){
     let priority=score+(name===q?180:p.rail&&alias.includes(q)&&q.length>=4?117:name.startsWith(q)?95:(' '+name).includes(' '+q)?75:name.includes(q)?47:alias.startsWith(q)?35:0);
     if(words.length>1&&words.every(w=>name.includes(w)))priority+=32;
     if((p.k==='banjar'||p.k==='hamlet')&&words.includes('banjar'))priority+=14;
+    if(p.mode&&words.length>1&&(' '+alias+' ').includes(' '+q+' '))priority+=85;
     if(p.mode&&[p.id,p.code].some(v=>v.toLowerCase()===q))priority+=270;
     if(numbers&&numbers.split(' ').includes(q))priority+=340;
     if(q.length===1&&p.mode)priority+=25;
@@ -507,8 +508,9 @@ function transportIcon(m,size=16){
   return `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" style="--i:${size}px"><path d="M4 18H2V6q0-2 2-2h13q2 0 3 3l2 6v5h-2M8 18h8M2 12h19M8 5v7m6-7v7"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/></svg>`;
 }
 function rideLabel(l,full=false){
-  const name=full||l.mode!=='bus'?l.name:vehicleName.bus;
-  return `<span class="rideTag ${l.mode} ${full?'nameTag':''}" title="${E(vehicleName[l.mode]+' · '+l.name)}">${transportIcon(l.mode,full?17:15)}${badge(l,'smallBadge')}<span>${E(name)}</span></span>`;
+  const label=Locale.serviceLabel(l);
+  const name=full||l.mode!=='bus'?label:vehicleName.bus;
+  return `<span class="rideTag ${l.mode} ${full?'nameTag':''}" title="${E(vehicleName[l.mode]+' · '+label)}">${transportIcon(l.mode,full?17:15)}${badge(l,'smallBadge')}<span>${E(name)}</span></span>`;
 }
 function rideStrip(p){
   const stages=p.legs.filter(x=>x.d);
@@ -843,13 +845,24 @@ function openMenu(kind,force=false){
   }else if(kind==='layers'){
     align=$('layersBtn');title='Map layers';
     content=layerRows.map(([id,title,n])=>choice('layer',id,title,n,M.opts.overlay===id)).join('')+
-      `<div class="picker">${choice('toggle','vehicles','Moving vehicles','TramFront',M.opts.vehicles,'Round trains · yellow buses',true)}${choice('toggle','buses','Local bus routes','BusFront',M.opts.buses,'Visible at closer zooms',true)}</div>
+      `<div class="picker">${choice('toggle','vehicles','Moving vehicles','TramFront',M.opts.vehicles,'',true)}${choice('toggle','buses','Local bus routes','BusFront',M.opts.buses,'Visible at closer zooms',true)}</div>
       <div class="picker">${choice('diagram','','Network diagrams','Waypoints')}${choice('research','network','Network research','BookOpen')}${choice('credits','','Sources & map data','Info')}</div>`;
   }
   if(!align)return;
   openPop=kind;popover.innerHTML=`<div class="between"><h3>${title}</h3>${iconBtn('X','Close menu','closeMenu')}</div>${content}`;
   if(kind==='regions')$('regionBtn').classList.add('on');
-  if(kind==='layers')$('layersBtn').classList.add('on');
+  if(kind==='layers'){
+    $('layersBtn').classList.add('on');
+    const key=document.createElement('small');
+    key.className='vehicleKey';
+    for(const [mode,label] of [['rail','Train'],['bus','Bus'],['ferry','Boat']]){
+      const entry=document.createElement('span'),symbol=M.vehicleSymbol(mode);
+      symbol.setAttribute('aria-hidden','true');
+      entry.append(symbol,label);
+      key.append(entry);
+    }
+    popover.querySelector('[data-id="vehicles"] .grow').append(key);
+  }
   positionMenu(align,right);
 }
 function positionMenu(align,right){

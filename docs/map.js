@@ -887,35 +887,31 @@ function iconFor(l,active=false){
   v.shadowColor='#0e294868';v.shadowBlur=6;v.shadowOffsetY=3;
   const fill=l.color;
   if(active)circle(v,0,0,14,fill+'39');
-  if(bus){
-    // A small yellow city bus seen in profile, with an unmistakable wheelbase.
-    box(v,-12.5,-7.9,25,14.8,3.8,'#ffce49','#ffffff',3);
-    v.shadowColor='transparent';
-    for(const x of [-7.6,7.6])circle(v,x,6,3.8,'#fff','#fff',1.6);
-    box(v,-12.3,-7.9,24.6,14.1,3.4,'#ffd046','#263b51',1.45);
-    for(const x of [-10.3,-5.32,-.34])box(v,x,-5.9,3.92,5.6,.85,'#243d58');
-    box(v,5.15,-5.9,5.44,7.7,1,'#243d58');
-    box(v,-10.4,1.5,14.4,1.75,.6,fill);
-    box(v,9.4,2.7,2.1,1.8,.6,'#fff');
-    for(const x of [-7.6,7.6]){circle(v,x,6,3.15,'#1a324a');circle(v,x,6,1.14,'#fff')}
-    sprites.set(id,cvs);return cvs;
-  }
-  else{circle(v,0,0,10.4,fill,'#fff',2)}
+  circle(v,0,0,10.4,fill,'#fff',2);
   v.shadowColor='transparent';
-  if(ferry){pic(v,'Port',0,0,14,'#fff')}
-  else{
-    const width=bus?10:10.5;
-    box(v,-width/2,-6,width,10,2.75,'#fff');
-    box(v,-width/2+1.6,-4.2,width-3.2,4,1,fill);
-    circle(v,-2.85,2,1,fill);circle(v,2.85,2,1,fill);
-    if(!bus){
-      v.beginPath();v.moveTo(-2,4);v.lineTo(-4,6);v.moveTo(2,4);v.lineTo(4,6);
-      v.strokeStyle='#fff';v.lineWidth=1.45;v.lineCap='round';v.stroke();
-    }else{
-      box(v,-4,3,2.5,2.8,1,'white');box(v,1.5,3,2.5,2.8,1,'white');
+  if(bus){
+    // A side view keeps the wheels and long windows distinct from a train cab at map scale.
+    box(v,-7,-4.7,14,8.4,1.8,'#fff');
+    box(v,-5.6,-3.2,3,3.6,.5,fill);
+    box(v,-1.45,-3.2,3,3.6,.5,fill);
+    box(v,2.7,-3.2,2.95,4.8,.6,fill);
+    for(const x of [-4,4]){
+      circle(v,x,3.7,2.22,fill);
+      circle(v,x,3.7,1.43,'#fff');
     }
+  }else if(ferry){
+    pic(v,'Port',0,0,14,'#fff');
+  }else{
+    box(v,-5.25,-6,10.5,10,2.75,'#fff');
+    box(v,-3.65,-4.2,7.3,4,1,fill);
+    circle(v,-2.85,2,1,fill);circle(v,2.85,2,1,fill);
+    v.beginPath();v.moveTo(-2,4);v.lineTo(-4,6);v.moveTo(2,4);v.lineTo(4,6);
+    v.strokeStyle='#fff';v.lineWidth=1.45;v.lineCap='round';v.stroke();
   }
   sprites.set(id,cvs);return cvs;
+}
+function vehicleSymbol(mode){
+  return iconFor({id:'key-'+mode,mode,color:'#405b7e'});
 }
 let lastNow=0,vehiclesCache=[],vehicleChoice=[],vehicleLayout='',lastStamp=-1;
 function drawVehicles(t,force=false){
@@ -985,14 +981,14 @@ function drawVehicles(t,force=false){
     let [x,y]=screen(now);if(!inScreen(x,y,24))continue;
     const l=now.d.l,bus=l.mode==='bus';
     if(!isFocused&&opts.station&&Math.hypot(now.x-opts.station.x,now.y-opts.station.y)*scale()<14)continue;
-    const factor=isFocused?(item.approach?1.17:1.38):opts.trip?.865:exclusive?clamp(.66+z*.011,.73,1.06):main?clamp((bus?.81:.82)+(z-32)*.00185,.75,1.08):.96;
+    const factor=isFocused?(item.approach?1.17:1.38):opts.trip?.865:exclusive?clamp(.66+z*.011,.73,1.06):main?clamp(.82+(z-32)*.00185,.75,1.08):.96;
     const sz=32*factor;
     if(!isFocused&&underLabel(x,y,3))continue;
     if(opts.trip&&!isFocused)u.globalAlpha=.72;
     if(item.approach){
       circle(u,x,y,17.2,'#ffffffec',l.color,2);
     }
-    if(!bus&&(z>=75||exclusive||isFocused)){
+    if(z>=75||exclusive||isFocused){
       u.save();u.translate(x,y);u.rotate(now.angle);u.scale(factor,factor);
       u.beginPath();u.moveTo(8,-4);u.lineTo(15,0);u.lineTo(8,4);u.lineWidth=2.5;u.strokeStyle='white';u.stroke();u.fillStyle=l.color;u.fill();u.restore();
     }
@@ -1149,5 +1145,5 @@ function init(onClick,onMove,onReady){
 function set(incoming){snapshot=null;Object.assign(opts,incoming);invalidate()}
 function setFollow(v){follow=v;invalidate()}
 function stage(){return {view:{...view},port:{...port},region:viewId,ready:loadingDone,follow}}
-return {init,layout,invalidate,drawVehicles,region,fit,go,stage,zoom,set,setFollow,opts,atlas,ll,pos,project,screen,isLand,areaAt,poi,gazetteer,villages:villagesList,streets:streetsText,jobs,schools,areaColors,pointTint,hit};
+return {init,layout,invalidate,drawVehicles,vehicleSymbol,region,fit,go,stage,zoom,set,setFollow,opts,atlas,ll,pos,project,screen,isLand,areaAt,poi,gazetteer,villages:villagesList,streets:streetsText,jobs,schools,areaColors,pointTint,hit};
 })();
