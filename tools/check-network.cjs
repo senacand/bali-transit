@@ -8,10 +8,35 @@ console.log('Unsnapped',stations.filter(s=>!Walking.snap(s)).map(s=>s.n).join(',
 console.log('Stops with no way to reach themselves',stations.filter(s=>!T.accessOptions(s).some(w=>w.b===s)).map(s=>s.n).join(','));
 assert.equal(new Set(stations.map(p=>p.n)).size,stations.length);assert.equal(new Set(lines.map(l=>l.code)).size,lines.length);
 assert.equal(stations.filter(s=>s.rail).length,256);assert.equal(Object.keys(schematic.nodes).length,258);
+for(const [key,layer] of Object.entries(schematic.sheets)){
+ for(const [id,[x,y]] of Object.entries(layer.nodes)){
+   assert(S[id]&&x>0&&y>0&&x<schematic.W&&y<schematic.H&&schematic.grid[id]);
+   assert(layer.svg.includes('class="d-name" data-key="'+id+'"'));
+ }
+ console.log('Diagram',key,Object.keys(layer.nodes).length,'locations');
+}
+const busStops=new Set(stations.filter(s=>s.lines.some(l=>l.mode==='bus')).map(s=>s.id));
+assert.deepEqual(new Set(Object.keys(schematic.bus.nodes)),busStops);
+assert.equal(busStops.size,1727);
+for(const [k,[x,y]] of Object.entries(schematic.bus.nodes)){
+ assert(S[k]&&Number.isFinite(x)&&Number.isFinite(y)&&x>0&&y>0&&x<schematic.W&&y<schematic.H);
+}
+assert.equal(L.R10.name,'Lintas Tengah');
+let checks=0;
+for(const d of T.dirs)for(let day=-1;day<2;day++)for(const n of [0,Math.floor(d.starts.length/2),d.starts.length-1]){
+ const origin=day*T.day+d.starts[n];
+ for(let delta=-3;delta<4;delta++){
+   const next=T.offsetStart(d,origin,delta);
+   assert.equal(T.offsetStart(d,next,-delta),origin);
+   assert.equal(T.next(d,0,next),next);
+   assert.equal(Math.sign(next-origin),Math.sign(delta));checks++;
+ }
+}
+console.log('Checked',checks,'timetable offsets and',busStops.size,'bus stops');
 for(const l of lines){
  assert(lineCopyID[l.id]);assert(l.reason&&l.stops.length>1&&l.code&&!l.name.includes('Sarbagita'));
  for(const s of l.nodes){
-   if(l.mode!=='bus'){assert(schematic.nodes[s.id]);assert(schematic.svg.includes(s.n.replaceAll('&','&amp;').split(' ')[0]))}
+   if(l.mode!=='bus'){assert(schematic.nodes[s.id]);assert(Object.values(schematic.sheets).some(x=>x.nodes[s.id]&&x.lines.includes(l.id)&&x.svg.includes('class="d-stop" data-key="'+s.id+'"')&&x.svg.includes('class="d-line" data-key="'+l.id+'"')))}
  }
  for(const d of l.dirs){
   assert(d.starts.length);assert.equal(d.pieces.length,d.len);

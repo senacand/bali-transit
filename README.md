@@ -1,6 +1,6 @@
 # Bali Transit
 
-[Explore the map](https://balitransit.sena.dev/) · [Bahasa Indonesia](https://balitransit.sena.dev/?lang=id) · [Rail diagram](https://balitransit.sena.dev/?view=diagram) · [Print map and index](https://balitransit.sena.dev/bali-transit.pdf)
+[Explore the map](https://balitransit.sena.dev/) · [Bahasa Indonesia](https://balitransit.sena.dev/?lang=id) · [All Bali](https://balitransit.sena.dev/?view=diagram) · [Inner City](https://balitransit.sena.dev/?view=city) · [Bus](https://balitransit.sena.dev/?view=bus) · [Rail PDF](https://balitransit.sena.dev/bali-transit.pdf) · [Bus PDF](https://balitransit.sena.dev/bali-transit-bus.pdf)
 
 ![Bali Transit showing the proposed rail network between Denpasar, Kuta and Sanur](images/bali-transit.png)
 
@@ -10,18 +10,26 @@ Bali Transit is a design exercise for a weekday in Bali. All routes, stations, v
 
 ## Using the map
 
-Open `docs/index.html` in a current browser. For a local server, run `python -m http.server 8000 --directory docs --bind 127.0.0.1` from the project root, then visit [the local map](http://127.0.0.1:8000/). No package installation or API key is needed to use the map. The basemap, names, graph and timetable are bundled. Location permission is optional. Saved places, recent searches and language preferences use local browser storage where available. Links to sources need an internet connection.
+Open `docs/index.html` in a current browser. For a local server, run `python -m http.server 8000 --directory docs --bind 127.0.0.1` from the project root, then visit [the local map](http://127.0.0.1:8000/). No package installation or API key is needed to use the map. The basemap, names, graph and timetable are bundled. Location permission is optional. Saved places, route history, recent searches and language preferences use local browser storage where available. Links to sources need an internet connection.
 
 * Search for a banjar, village, landmark, line or station code. BA01, PK18 and UB01 all lead to Bandara I Gusti Ngurah Rai. Paste latitude and longitude to route from a pin. Google Maps URLs containing coordinates work too.
 * In **Directions**, set **Depart at** or **Arrive by**. The planner includes waits, walking and transfers. When a pin is involved, **Stops** lets you choose a pickup or drop-off and supply a known walking time. The street trace remains the modelled route. Use **Other boarding stops** to compare pickups that catch the same vehicle.
 * Select **Simulate this trip** to play a journey. **Leave now** always uses the current Bali clock. The map's simulation clock can be paused, accelerated or set independently. The morning preset starts at 07:30 WITA.
-* Open **Diagram** for the railway and fast boats. Zoom by pinching or scrolling. Choose a station, a line, or a preset area. The A1 PDF has a station index on its second page. The street map contains the feeder bus detail.
-* **Layers** shows population density, selected workplaces, and schools and campuses. Select a district away from a station marker to inspect its data. **Why these lines?** contains the methods and references.
-* The address bar supports `?lang=id`, `?view=diagram`, `?line=TG` or `?trip=sing,kam`. The last form uses the stable stop IDs in the CSV file.
+* Compare suggested journeys by departure, duration, walking and number of changes. Select one to draw the path. Each vehicle row in the itinerary shows the service name and direction. Select the green arrival indicator to see the next vehicle at that boarding point in the current simulation. You can remove an individual journey or clear recent journeys in Directions.
+* Select a station or bus stop, then pick a line to filter the departure board. Choose a departure to see the time at each stop, previous stops, and nearby departures. These are simulated times in WITA.
+* Open **Diagram**. **All Bali** shows the regional routes with a Singaraja inset. **Inner City** shows all rail stops in the south. **Bus** has its own diagram with a reversible stop list and direct links to transfers. Use the geographic map for actual distances. On the rail or bus tab, **PDF** downloads the corresponding Indonesian guide.
+* **Layers** shows population density, selected workplaces, and schools and campuses. Select a district away from a station marker to inspect its data. **Methodology · Why these lines?** contains the methods and references.
+* The address bar supports `?lang=id`, `?view=diagram`, `?view=city`, `?view=bus&line=B54`, `?view=bus&stop=batu`, `?line=TG` or `?trip=sing,kam`. The stop and trip examples use the stop IDs in the CSV file.
+
+## Reading the diagrams
+
+The overview preserves the broad shape of the island. The city diagram gives more space to the Denpasar and Badung corridors. The distance and minute labels on the overview use the proposed track paths and the simulated stopping pattern. For instance, EG from Gilimanuk to Puputan Badung covers about 109 km in 63 minutes. ES from Singaraja covers 64 km in 38 minutes. Waiting adds time to both journeys.
+
+The bus schematic spreads out dense stops while preserving service order and transfer IDs. B54's school stop connects to the campus side of the waterway. The nearby junction on the other side is a separate stop, Simpang Tunjung Biru. Access estimates follow the mapped walking network when possible.
 
 ## Design in numbers
 
-The network has 13 metro lines, 12 regional lines, 98 bus routes and two fast-boat links. There are 1,761 unique boarding locations, including 256 rail stations. The 258 symbols on the diagram include two boat-only destinations. Line kilometres sum services, so shared corridors count more than once.
+The network has 13 metro lines, 12 regional lines, 98 bus routes and two fast-boat links. There are 1,761 unique boarding locations, including 256 rail stations. The rail index includes two additional boat-only destinations. The bus diagram covers 1,727 stops, including shared stations. Line kilometres sum services, so shared corridors count more than once.
 
 The [BPS 2023 commuter survey](https://www.bps.go.id/id/publication/2024/04/02/00111d1f245ec1f724f646de/statistik-komuter-sarbagita-hasil-survei-komuter-sarbagita-2023.html) estimated 75,717 residents of Denpasar commuting to Badung for work and 32,821 in the reverse direction. For education, 34,100 crossed into Denpasar from other parts of the four-area survey region. These are people grouped by home and destination jurisdictions. They cannot identify station-to-station demand. The project treats both sides of the urban boundary as important destinations.
 
@@ -39,7 +47,9 @@ The Singaraja express assumes about 30 km of base tunnel through the mountains. 
 | `docs/stops.csv` | Stop IDs, names, coordinates, services, and public station codes |
 | `docs/lines.csv` | Distances, times, service intervals, catchments and design notes in both languages |
 | `docs/transit.js`, `docs/walk.js` | Timetables, vehicle positions, transit routing and walks on the street graph |
-| `docs/map.js`, `docs/diagram.js` | Geographic and schematic map interactions |
+| `docs/map.js`, `docs/diagram.js`, `docs/busDiagram.js` | Geographic and schematic map interactions |
+| `docs/bali-transit.pdf` | Two A1 rail diagrams and an alphabetical station index with page and grid references |
+| `docs/bali-transit-bus.pdf` | Two linked index pages and one A4 page for each of 98 bus routes, with travel times in both directions |
 | `docs/research.js`, `docs/locale.js` | Research, source links and language handling |
 | `data/references.csv` | Source directory with links |
 | `data/worldpop-bali-2025.npz`, `data/population.geojson` | WorldPop grid clipped to Bali and the district boundaries used to measure access |
@@ -69,7 +79,7 @@ Use Python 3.11 or later with NumPy, SciPy and Shapely 2 to run `python tools/ch
 
 Run `python tools/standalone.py` for a single offline file at `out/Bali Transit.html`. This uses only the standard library and the files in `docs/`. The single file also supports local data exports without a server.
 
-The diagram is a fixed layout with programmatically placed labels. See `tools/diagram/README.md` for the build instructions. The PDF uses Indonesian station names. On the web, diagram controls and the rest of the interface can be switched between English and Indonesian.
+The rail diagrams combine hand-placed routes with automatically positioned labels. The bus diagram adjusts labels as you zoom. See `tools/diagram/README.md` for the build instructions. Both PDFs use Indonesian and Balinese names. On the web, diagram controls and the rest of the interface can be switched between English and Indonesian.
 
 ## Publishing
 

@@ -13,12 +13,12 @@ def data(n):
 def as_script(js):
     return '<script>\n'+re.sub(r'</script',lambda m:'<\\/script',js,flags=re.I)+'\n</script>'
 def asjson(v):return json.dumps(v,separators=(',',':'),ensure_ascii=False).replace('</','<\\/')
-html=read('index.html')
+html=re.sub(r'\?v=[0-9a-f]{12}(?=")','',read('index.html'))
 css=read('style.css')
 for filename in ['train.webp','inter.woff2','jakarta.woff2']:
     css=css.replace(filename,data(filename))
 html=html.replace('<link rel="stylesheet" href="style.css">','<style>\n'+css+'\n</style>')
-embed='self.TerrainSrc='+asjson(data('relief.webp'))+';\nself.filesForExport='+asjson({k:read(k) for k in ['network.geojson','stops.csv','lines.csv']})+';'
+embed='self.busPdf='+asjson(base64.b64encode((DIST/'bali-transit-bus.pdf').read_bytes()).decode('ascii'))+';\nself.TerrainSrc='+asjson(data('relief.webp'))+';\nself.filesForExport='+asjson({k:read(k) for k in ['network.geojson','stops.csv','lines.csv']})+';'
 licenses={p.stem:p.read_text('utf8') for p in DIST.glob('*-license.txt')}
 html=html.replace('</head>',as_script(embed)+'<script type="application/json" id="licenses">'+asjson(licenses)+'</script>\n</head>')
 html=re.sub(r'<script src="([a-zA-Z0-9_.-]+\.js)"></script>',lambda m:as_script(read(m[1])),html)

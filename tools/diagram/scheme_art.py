@@ -10,9 +10,9 @@ from contextlib import contextmanager
 import sys
 TMP=ROOT/'tmp'/'pdfs';TMP.mkdir(exist_ok=True,parents=True)
 for weight in (450,530,620,700,790):
-    where=TMP/('InterAtlas-'+str(weight)+'.ttf')
+    where=TMP/('InterAtlas-v2-'+str(weight)+'.ttf')
     if not where.exists():
-        f=TT(str(D/'inter.ttf'))
+        f=TT(str(D/'inter.ttf'),recalcTimestamp=False)
         instantiateVariableFont(f,{'wght':weight,'opsz':14},inplace=True)
         for rec in f['name'].names:
             if rec.nameID in (1,3,4,6,16):
@@ -54,7 +54,7 @@ def tidy(pts,r=.57,closed=False):
 class Art:
     def __init__(self,file):
         self.out=[]
-        self.pdf=canvas.Canvas(str(file),pagesize=(841/25.4*72,594/25.4*72),pageCompression=1)
+        self.pdf=canvas.Canvas(str(file),pagesize=(841/25.4*72,594/25.4*72),pageCompression=1,invariant=1)
         self.pdf.setTitle('Bali Transit | Peta jaringan kereta')
         self.pdf.setAuthor('Bali Transit · Konsep independen')
         self.R=841/25.4*72/W

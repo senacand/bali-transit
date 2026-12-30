@@ -172,7 +172,7 @@ function lineDetail(l){
   const d=l.dirs[rev],headway=T.interval(l,seconds);
   const nodes=d.seq;
   const dest=l.loop?d.target:'To '+d.target;
-  return `${head(T.modes[l.mode]+' line',(l.mode==='bus'?'':iconBtn('Waypoints','Rail diagram','diagram',l.id))+savedButton(l))}
+  return `${head(T.modes[l.mode]+' line',iconBtn('Waypoints',l.mode==='bus'?'Bus diagram':'Rail diagram','diagram',l.id)+savedButton(l))}
     <div class="scroller detailBody"><div class="cover">
     <div class="flex">${badge(l,'heroBadge')}<div class="grow"><h2>${E(l.name)}</h2><div class="mini">${E(endpoints(l))}</div></div></div>
     <div class="infoGrid"><div><b>${l.stops.length}</b><small>Stops</small></div><div><b>${T.kms(l.meters)}</b><small>Length</small></div><div><b>${T.duration(d.duration)}</b><small>End to end</small></div></div>
@@ -248,7 +248,7 @@ function changeBoard(id){
 function stationDetail(s){
   const modes=[...new Set(s.lines.map(l=>T.modes[l.mode]))];
   const near=M.poi.filter(p=>T.dist(p,s)<500).sort((a,b)=>T.dist(a,s)-T.dist(b,s)).slice(0,5);
-  return `${head(typ(s),((s.rail||s.lines.some(l=>l.mode==='ferry'))?iconBtn('Waypoints','Rail diagram','diagram',s.id):'')+savedButton(s))}<div class="scroller detailBody">
+  return `${head(typ(s),((s.rail||s.lines.some(l=>l.mode==='ferry'))?iconBtn('Waypoints','Rail diagram','diagram',s.id):'')+(s.lines.some(l=>l.mode==='bus')?iconBtn('BusFront','Bus diagram','busDiagram',s.id):'')+savedButton(s))}<div class="scroller detailBody">
     <div class="cover"><h2>${E(s.n)}</h2><div class="mini">${s.area?E(s.area)+' · ':''}${modes.join(' · ')}${s.lines.length>1?' interchange':''}</div>
     ${stationNav(s)}</div>
     ${serviceTabs(s)}
@@ -844,7 +844,7 @@ function openMenu(kind,force=false){
     align=$('layersBtn');title='Map layers';
     content=layerRows.map(([id,title,n])=>choice('layer',id,title,n,M.opts.overlay===id)).join('')+
       `<div class="picker">${choice('toggle','vehicles','Moving vehicles','TramFront',M.opts.vehicles,'Round trains · yellow buses',true)}${choice('toggle','buses','Local bus routes','BusFront',M.opts.buses,'Visible at closer zooms',true)}</div>
-      <div class="picker">${choice('diagram','','Rail diagram','Waypoints')}${choice('research','network','Network research','BookOpen')}${choice('credits','','Sources & map data','Info')}</div>`;
+      <div class="picker">${choice('diagram','','Network diagrams','Waypoints')}${choice('research','network','Network research','BookOpen')}${choice('credits','','Sources & map data','Info')}</div>`;
   }
   if(!align)return;
   openPop=kind;popover.innerHTML=`<div class="between"><h3>${title}</h3>${iconBtn('X','Close menu','closeMenu')}</div>${content}`;
@@ -986,6 +986,7 @@ function handle(button){
     case 'language':openMenu('language');break;
     case 'setLanguage':closePop();Locale.choose(id);M.layout();M.invalidate();break;
     case 'diagram':showDiagram(id);break;
+    case 'busDiagram':showDiagram(id,'bus');break;
     case 'grip':toggleSheet();break;
     case 'home':home();break;
     case 'reset':home(true);break;
@@ -1075,10 +1076,10 @@ function handle(button){
     case 'export':Research.exportFile(id);break;
   }
 }
-function showDiagram(id=''){
+function showDiagram(id='',requested){
   closeModal();closePop();stopTour(true);
   const current=id?get(id):['line','station'].includes(page)?item:null;
-  Diagram.open({ico,E,badge,roundel,openDirections,selectLine,selectPoint,language:()=>document.documentElement.lang},current);
+  Diagram.open({ico,E,badge,roundel,openDirections,selectLine,selectPoint,language:()=>document.documentElement.lang},current,requested);
 }
 function setup(){
   Locale.apply();
@@ -1091,7 +1092,11 @@ function setup(){
   const testParams=new URLSearchParams(location.search), stops=(testParams.get('trip')||'').split(',');
   if(stops.length===2&&stops.every(k=>Object.hasOwn(T.S,k)))openDirections(T.S[stops[0]],T.S[stops[1]]);
   else if(testParams.has('line'))selectLine(T.lines.find(l=>[l.code,l.id].includes(testParams.get('line').toUpperCase())));
-  if(testParams.get('view')==='diagram')showDiagram();
+  const diagramView=testParams.get('view');
+  if(['diagram','bali','city','bus'].includes(diagramView)){
+    const stop=testParams.get('stop');
+    showDiagram(stop&&Object.hasOwn(T.S,stop)?stop:'',diagramView==='diagram'?undefined:diagramView);
+  }
   updateTime(true);requestAnimationFrame(tick);
   document.addEventListener('click',e=>{
     const button=e.target.closest('[data-action]');

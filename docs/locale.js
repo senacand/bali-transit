@@ -276,6 +276,8 @@ These coordinates are outside Bali.|Koordinat ini berada di luar Bali.
 This point is off the mapped shoreline. Pick a point on land in Bali.|Titik ini berada di luar garis pantai pada peta. Pilih titik di daratan Bali.
 Diagram|Diagram
 Rail diagram|Diagram kereta
+Bus diagram|Diagram bus
+Network diagrams|Diagram jaringan
 Now|Kini
 min|mnt
 Bali time (WITA)|Waktu Bali (WITA)
